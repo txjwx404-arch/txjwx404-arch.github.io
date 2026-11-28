@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "date": "2026-10-08",
@@ -3820,6 +3820,76 @@
    "src": "中国政府采购网",
    "url": "http://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261126_27759826.htm",
    "added": "2026-11-28"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "西班牙加泰罗尼亚公布未来5年门诊血透大合同授标",
+   "summary": "卫生部门将18个标包中的16个授予传统运营商（含Diaverum等），低价企业Avericum出局，另有标包因程序问题被申诉法庭暂停。",
+   "src": "Govern.cat",
+   "url": "https://govern.cat/gov/notes-premsa/897657/salut-adjudica-serveis-dhemodialisi-ambulatoria-als-propers-5-anys-catalunya",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "景宁县人民医院血透水处理机公开招标，预算70万元",
+   "summary": "不接受进口产品，投标截止2026年12月21日，数量1台。",
+   "src": "乙方宝",
+   "url": "https://m.yfbzb.com/inviteBid/detail/20261127_651813425.html",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "灌云县中医院血透中心水处理系统竞争性磋商，预算30万元",
+   "summary": "采购1套透析用水处理设备，不接受进口，要求合同签订后30天内安装调试，响应截止12月14日。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261127_652027076.html",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "瑞安市人民医院血透水处理系统合同公告，金额109.8万元",
+   "summary": "中标合同于11月27日公示，中标单位为杭州某公司。",
+   "src": "水滴标讯",
+   "url": "https://biaoxun.shuidi.cn/detail/237dd47a5c27c46ab1860bb1a72ed075",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "富顺县中医医院血透制水设备等医疗设备第三次招标，预算198.2万元",
+   "summary": "项目含血液透析用制水设备，因多次招标，投标截止12月21日。",
+   "src": "智疗标讯",
+   "url": "https://sc.zhiliaobiaoxun.com/article/121159257",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "Rockwell Medical拟收购Vantive血透资产的交易受关注",
+   "summary": "交易于11月3日公布，预计2027年中完成，需监管批准；Rockwell体量远小于所收购资产。",
+   "src": "Business News Today",
+   "url": "https://business-news-today.com/a-25m-company-is-buying-125m-in-dialysis-assets-can-rockwell-medical-make-the-numbers-work/",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "突尼斯CNSS医院血透科采购专用水处理装置",
+   "summary": "招标11月28日发布，截止12月29日。",
+   "src": "TendersArabia",
+   "url": "https://www.tendersarabia.com/tenders/tunisia/acquisition-of-a-special-water-treatment-plant-for-the-44bc9564/",
+   "added": "2026-11-29"
   }
  ]
 }
