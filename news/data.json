@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
   {
    "date": "2026-10-08",
@@ -52,16 +52,6 @@
    "region": "中国大陆"
   },
   {
-   "date": "2026-10-01",
-   "cat": "研究进展",
-   "title": "维生素 E 涂层聚砜膜 + 后稀释在线 HDF 缓解难治性不宁腿",
-   "summary": "日本原田医院 2 例报告，发表于 Journal of Artificial Organs，作者称为该组合的首个相关报道，需更大样本验证。",
-   "src": "Bioengineer",
-   "url": "https://bioengineer.org/vitamin-e-dialysis-membrane-eases-restless-legs-in-two-kidney-patients/",
-   "added": "2026-10-11",
-   "region": "全球"
-  },
-  {
    "date": "2026-10-08",
    "cat": "研究进展",
    "title": "FDA 受理拜耳非奈利酮用于非糖尿病 CKD 的补充申请",
@@ -100,16 +90,6 @@
    "src": "CSA / Skybear",
    "url": "https://www.skybearstandards.com/documents/csa-z23500-226-preparation-and-quality-management-of-fluids-for-haemodialysis-and-related-therapies-part-2-water-treatment-equipment-for-haemodialysis-applications-and-related-therapies/",
    "added": "2026-10-11"
-  },
-  {
-   "date": "2026-10-01",
-   "cat": "维修案例",
-   "region": "日本",
-   "title": "日机装血液净化装置 TR-2020 自主改修（Class II，489 台）",
-   "summary": "医院报告设备插着市电却切换到电池运行；调查发现断路器开关与内部电源线接触不良、端子烧蚀，强振动后可能导致治疗中断。厂家对 2019-2025 年出货的 489 台逐台改修，暂无健康损害报告。",
-   "src": "PMDA",
-   "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-12980",
-   "added": "2026-10-12"
   },
   {
    "date": "2026-10-07",
@@ -3930,6 +3910,116 @@
    "src": "Catalunya Press",
    "url": "https://www.catalunyapress.es/articulo/saladeespera/2026-11-29/6111560-salut-adjudica-hemodialisis-ambulatoria-cataluna-cinco-anos-mejoras-pacientes",
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "河南大学淮河医院血透水处理设备中标：费森尤斯AquaBplus，230万元",
+   "summary": "河南九州通医疗服务公司以230万元中标1套血液透析用水处理设备，品牌为费森尤斯 AquaBplus B2 2000，质保3年，60个工作日内交付。",
+   "src": "河南省公共资源交易中心",
+   "url": "http://hnsggzyjy.henan.gov.cn/jyxx/002002/002002003/20261130/60066365-f3c6-432a-853d-d37e45c93ea2.html",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "南充某医院血透室纯水设备维修及耗材更换，控价4.95万元",
+   "summary": "项目含水处理设备故障维修、报警解除、软件升级，并更换石英砂、活性炭、阳树脂及5支陶氏/海德能反渗透膜，产水须符合YY 0572-2015。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261130_652290327.html",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "印度Covestro出资14万卢比为政府医院建RO水处理厂以支持透析",
+   "summary": "Covestro承诺出资14万卢比，在泰米尔纳德邦Virudhachalam政府医院安装反渗透水处理装置，重点支持透析科扩容。",
+   "src": "Indian Chemical News",
+   "url": "https://www.indianchemicalnews.com/general/covestro-commits-rs-14-lakh-to-support-dialysis-care-at-virudhachalam-32856",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "台湾",
+   "title": "台湾媒体：把关透析水质看两点——双RO与80℃热消毒",
+   "summary": "高雄诊所医师介绍，透析用水需经双RO纯化、无蓄水桶直输循环设计、每月送验细菌与内毒素，并以80℃以上热水每日消毒管路防生物膜，以降低内毒素引起的发炎与贫血。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7266/9911951",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-23",
+   "cat": "召回与安全警示",
+   "region": "中国大陆",
+   "title": "宝莱特子公司天津挚信被药监局飞检，血透A粉停产整改",
+   "summary": "国家药监局飞检发现该公司枸橼酸根离子浓度检验未实际开展、检验记录被编造修改，被责令暂停生产，整改复查合格后方可复产；涉事产品为血液透析A粉，占公司营收约3.77%。",
+   "src": "腾讯新闻/财闻",
+   "url": "https://news.qq.com/rain/a/20261123A0APN900",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-18",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun Dialog+ Streamline血路管动脉端连接处粘接不良，FDA I类召回",
+   "summary": "Streamline血路管套装动脉管与透析器接头粘接可能不足，在预充或治疗中出现脱开、分离或漏血，FDA列为I类召回。",
+   "src": "The Clinical Times",
+   "url": "https://theclinicaltimes.com/safety",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "东京女子医大等研究：透析中肾脏康复运动与生存率提高相关",
+   "summary": "研究发表于美国专业期刊，首次显示透析期间进行以运动为主的肾脏康复与患者生存期延长相关；墨田区的诊所已13年坚持每次20分钟的透析中运动。",
+   "src": "47NEWS",
+   "url": "https://www.47news.jp/15085679.html",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "岐阜多治见「幸クリニック」运营法人破产，设有15张透析床",
+   "summary": "运营人工透析有床诊所的医疗法人玲仁会11月18日被名古屋地裁裁定破产，负债未明，患者转院与事业承接情况尚未确认。",
+   "src": "JC-NET",
+   "url": "https://n-seikei.jp/2026/11/reijinkai-saiwai-clinic-tajimi-toyohashi-hasan-2026.html.html",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "明基透析与陞醫生技合作，将透析器中空纤维膜技术拓展至外泌体纯化",
+   "summary": "佳世达旗下明基透析的切向流过滤设备与中空纤维膜过滤器导入陞醫外泌体纯化工艺，并将于12月3日至6日台湾医疗科技展展出。",
+   "src": "经济日报",
+   "url": "https://money.udn.com/money/story/5612/9910212",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "Vantive完成出售拉美肾脏护理诊所业务",
+   "summary": "Vantive已将拉丁美洲Renal Care Services诊所业务出售给Nefrouros，转向专注家庭透析与ICU器官支持技术。",
+   "src": "Vantive",
+   "url": "https://www.vantive.com/news/press-releases/vantive-completes-sale-latin-america-clinic-business-sharpening-focus-across-chronic-disease-management",
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "阿根廷约200家透析机构威胁12月30日起停收PAMI新患者",
+   "summary": "全国透析诊所联盟Cadra致函PAMI，要求调整每次透析支付标准（称今年实际下调约8%），限十天答复，否则不再接收新增PAMI患者。",
+   "src": "Particle News",
+   "url": "https://particle.news/story/dialysis-centers-threaten-to-stop-accepting-new-pami-patients-from-december-30",
+   "added": "2026-12-01"
   }
  ]
 }
