@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "date": "2026-10-08",
@@ -72,16 +72,6 @@
    "region": "全球"
   },
   {
-   "date": "2026-09-30",
-   "cat": "召回与安全警示",
-   "region": "日本",
-   "title": "扶桑药品「Kindaly 透析剂 5E」Class II 自主回收",
-   "summary": "稳定性试验第 18 个月发现葡萄糖分解物 5-HMF 超出批准规格，2024-08 至 2025-06 出货的多个批次被回收。厂家称未见健康损害、风险低，已逐一通知交货机构。",
-   "src": "PMDA / Pharma Works",
-   "url": "https://pharma-works.com/news/recall/b7d71c639101fbe197bf70c0c349385309de64ba",
-   "added": "2026-10-11"
-  },
-  {
    "date": "2026-10-10",
    "cat": "政策与招采",
    "region": "日本",
@@ -99,26 +89,6 @@
    "summary": "台湾提出 2035 年居家透析比例达 18%。台中荣总腹膜透析患者自 2024 年起年增逾 10%，现照护 302 人，并导入远程监测系统实时掌握透析数据。",
    "src": "台湾人民报",
    "url": "https://www.peponews.tw/2026/10/07/287540/",
-   "added": "2026-10-11"
-  },
-  {
-   "date": "2026-09-30",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "辽宁电力中心医院招标更换费森尤斯 AquaB plus 2500 预处理滤材",
-   "summary": "最高限价 7.4 万元，内容含石英砂、椰壳活性炭、软化树脂更换，旧料清运、系统冲洗、化学消毒、整机调试和水质检测，出水须符合 YY 0572-2015。可作为预处理滤材更换的工作范围参考。",
-   "src": "检测招标网",
-   "url": "https://www.jiancezhaobiao.com/news-8829995d9e42a139d003dace8d9bf850/",
-   "added": "2026-10-11"
-  },
-  {
-   "date": "2026-09-30",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "克拉玛依独山子人民医院血透水处理反渗膜采购（二次竞价）",
-   "summary": "采购 RO 反渗膜 5 根，预算 4.75 万元。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-c647d25a6ae6714b1fd5e6e4ce255d05/",
    "added": "2026-10-11"
   },
   {
@@ -670,16 +640,6 @@
    "src": "Healio",
    "url": "https://www.healio.com/news/nephrology/20261016/vascular-access-infection-rates-greater-with-home-vs-incenter-hemodialysis",
    "added": "2026-10-17"
-  },
-  {
-   "date": "2026-09-30",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "费森尤斯 Combiset 血液透析血路管（含预冲装置与压力传感器）发出 IFU 提醒，Class II",
-   "summary": "FDA 记录显示，费森尤斯 Renal Therapies Group 对 Combiset 血液透析血路管套件发出通告，提示临床重新阅读使用说明，并严格按步骤完成治疗准备与操作。分级为 Class II，在美国全国范围销售。",
-   "src": "FDA / The Clinical Times",
-   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99700",
-   "added": "2026-10-18"
   },
   {
    "date": "2026-10-17",
@@ -3890,6 +3850,86 @@
    "src": "TendersArabia",
    "url": "https://www.tendersarabia.com/tenders/tunisia/acquisition-of-a-special-water-treatment-plant-for-the-44bc9564/",
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo 电源线再现过热：原装与2024年替换线均受影响",
+   "summary": "FDA早期预警称，Outset已于11月10日通知客户，每次治疗前需检查电源线（料号PN-0005746、PN-0008460）。接头松动导致电阻升高发热，设备无需撤出使用。",
+   "src": "All Things Medtech",
+   "url": "https://www.allthingsmedtech.com/news/outset-medical-tablo-power-cord-overheating-early-alert-replacement-cord",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "巴西索罗卡巴医院血透系统确认内毒素水平异常",
+   "summary": "10月19-20日血透出现6起不良事件，含3例死亡，被定性为疫情暴发；其中一套系统10月23日被隔离送供应商评估，氟化物复检阴性。",
+   "src": "TVS+",
+   "url": "https://www.tvsmais.com.br/alteracao-nos-niveis-de-endotoxinas-em-sistema-de-hemodialise-do-chs-e-confirmada/",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "通辽市人民医院血液净化设备中标：费森尤斯4008S与5008S共15台",
+   "summary": "中标金额259.9万元，含4008S V10血透机5台（单价11.98万）和5008S血滤机10台（单价20万）。",
+   "src": "剑鱼标讯",
+   "url": "https://neimenggu.jianyu360.cn/jybx/20261128_261127108740543.html",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "富阳区中医院血透装置开标：日机装15台，单价8.6万",
+   "summary": "杭州予捷医疗科技以129万元中标，设备为日机装血液透析装置15台。",
+   "src": "医械网",
+   "url": "https://www.yixie.net/mobile/news/show-3338.html",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "浙大一院余杭院区二期医用纯水系统中标：杭州天创380万",
+   "summary": "项目中标总价约380万元，中标方为杭州天创环境科技股份有限公司。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261128_27777704.htm",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "武汉市第三医院血透机合同公示：35台，合同157.5万元",
+   "summary": "合同期2026年11月26日至2029年11月25日，中标方湖北楚越通科技有限公司。",
+   "src": "智料标讯",
+   "url": "https://hub.zhiliaobiaoxun.com/article/121219704",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-29",
+   "cat": "行业动态",
+   "region": "中国大陆",
+   "title": "山外山加速布局血液净化全产业链，蒸汽灭菌透析器获注册证",
+   "summary": "文章称国产企业竞争由单品转向设备、耗材协同，山外山已从设备延伸到耗材并取得自研透析器注册证。",
+   "src": "新浪财经",
+   "url": "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakyke8579215.shtml",
+   "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-29",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "加泰罗尼亚公布5年门诊血透合同授标：16个标段",
+   "summary": "总预算4.15亿欧元，由Diaverum、费森尤斯、贝朗Avitum等中标，另有2个标段暂缓。",
+   "src": "Catalunya Press",
+   "url": "https://www.catalunyapress.es/articulo/saladeespera/2026-11-29/6111560-salut-adjudica-hemodialisis-ambulatoria-cataluna-cinco-anos-mejoras-pacientes",
+   "added": "2026-11-30"
   }
  ]
 }
