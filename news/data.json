@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "items": [
   {
    "date": "2026-10-08",
@@ -4020,6 +4020,136 @@
    "src": "Particle News",
    "url": "https://particle.news/story/dialysis-centers-threaten-to-stop-accepting-new-pami-patients-from-december-30",
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "加拿大卫生部发布B. Braun血液透析管路I类召回",
+   "summary": "涉及B3-4630M4705与B3-3632M3705两个型号共6个批次，投诉调查发现泵段粘接处可能渗漏血液，多发生在肝素管粘接点。",
+   "src": "Health Canada",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/hemodialysis-blood-tubing-set",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "AmeriWater获FDA 510(k)：Vitalis Fusion Central一体化透析水处理与热消毒系统",
+   "summary": "新系统把中央RO与管路热消毒集成在同一平台，比分开安装节省约32%占地，可供约55名患者用水，并免去化学消毒。",
+   "src": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/ameriwater-receives-fda-510k-clearance-to-launch-the-ameriwater-vitalis-fusion-central-a-compact-all-in-one-dialysis-water-purification-and-heat-disinfection-system-302954086.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "横滨市立大学开发LIFT法：用常规检验与体重数据估算透析患者体液量",
+   "summary": "研究用透析前后血检、体重和透析条件推算细胞外液量与适宜体重，在61名患者中与费森尤斯BCM的细胞外液量高度相关，但能否替代BCM仍需验证。成果发表于Kidney360。",
+   "src": "横滨市立大学",
+   "url": "https://www.yokohama-cu.ac.jp/res-portal/news/2026/20261202shibata.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "霓普洛（Nipro）SOLACEA ダイアライザ H eco系列获医保S型功能分类并上市",
+   "summary": "该透析器采用非对称结构ATA膜，减少凝血相关蛋白附着，不使用PVP与双酚A，自12月1日起分批供货，是Nipro首款S型透析器。",
+   "src": "日本经济新闻（企业新闻稿）",
+   "url": "https://www.nikkei.com/article/DGXZRSP716080_R01C26A2000000/",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "桃园某教学医院3名离职医护被诉：下载51名洗肾患者病历",
+   "summary": "检方指控医师与两名透析室护理人员利用旧院名义和预设密码登入台湾肾脏医学会平台下载病历，涉违反个资法，被告否认犯行。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7321/9913615",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "国卫院：以心肾肝代谢整合思路预测肾功能恶化与走向透析的高风险族群",
+   "summary": "团队称台湾约有9万多名透析患者，每年相关健保支出约460亿元，拟用健检数据建立模型，提前找出1～2年内肾功能快速恶化的人群。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7266/9914271",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "雄县医院透析中心设备招标：透析机、水处理与CDDS，最高限价625.7万元",
+   "summary": "招标范围含血液过滤透析一体机、透析水处理系统和透析液集中供液系统，投标截止12月22日。",
+   "src": "雄安新区公共资源交易中心",
+   "url": "https://ggzyfw.beijing.gov.cn/xtggxazbgg/20261201/5808004.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "黄石市中医医院血透制水设备竞争性谈判，预算28万元",
+   "summary": "要求整机质保不少于5年，交货期30天，响应截止12月7日。",
+   "src": "乙方宝",
+   "url": "https://m.yfbzb.com/inviteBid/detail/20261201_652824844.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "军队医院采购血液透析水处理装置：双级RO、产水≥3600 L/h，预算62万元",
+   "summary": "需求公示至12月8日，系统含预处理、双级反渗透、化学消毒和输送管道，要求有效医疗器械注册证。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261201_652699502.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "血液透析用制水设备等医疗设备采购（三次），预算198.2万元",
+   "summary": "项目已是第三次公开招标，投标截止12月21日，包含透析制水设备。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-652325049.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "南宁市邕宁区人民医院血透科水处理系统升级改造市场调研，估价19.5万元",
+   "summary": "项目处于市场调研阶段，报名截止12月10日。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-652992698.html",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "行业动态",
+   "region": "中国大陆",
+   "title": "天益医疗血液透析浓缩物（A液+B粉）获NMPA三类注册证",
+   "summary": "产品为A浓缩液加联机B干粉的组合，注册证有效期至2031年11月24日。",
+   "src": "深交所公告",
+   "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-02/132eb339-3ce7-4118-b62d-46b019653b86.PDF",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "Diaverum法国Épinay-sur-Seine透析中心迁入新址，床位由18增至24",
+   "summary": "新中心11月26日启用，19名医护可服务最多96名患者。",
+   "src": "Diaverum",
+   "url": "https://news.cision.com/diaverum/r/diaverum-expands-renal-care-access-in-france-with-new-epinay-centre,c4431952",
+   "added": "2026-12-03"
   }
  ]
 }
