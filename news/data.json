@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
   {
    "date": "2026-10-08",
@@ -4150,6 +4150,146 @@
    "src": "Diaverum",
    "url": "https://news.cision.com/diaverum/r/diaverum-expands-renal-care-access-in-france-with-new-epinay-centre,c4431952",
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA早期预警：Outset Medical要求所有Tablo血液透析机主机在继续使用前完成三项纠正",
+   "summary": "涉及超滤器管理、反渗透膜和内部接头配件三个问题，均可能导致血流感染或热原反应，并造成治疗延误。截至11月10日厂家未报告严重伤害或死亡。",
+   "src": "newsroomamerica.com（转载FDA）",
+   "url": "https://newsroomamerica.com/a/GSoyLpXTNdXLlXnFf9h8KBUCZ5f/outset_medical_has_told_customers_to_have_all_tablo_hemodialysis_system_consoles_corrected_before_continued_use_citing_three_issues_that_may_cause_bloodstream_infection_or_pyrogenic_reaction.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun Dialog+用Streamline血路管召回被FDA定为I类",
+   "summary": "因组装时漏做粘接溶剂步骤，透析器端接头可能脱落或渗漏，造成失血或进气。截至11月23日厂家报告17例严重伤害、无死亡，美国流通约6.6万件。",
+   "src": "MDSpire",
+   "url": "https://news.mdspire.com/internal-medicine/articles/fda-classifies-b-braun-hemodialysis-tubing-recall-as-class-i/",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "日本研究：透析中进行肾脏康复运动与患者生存率提高相关",
+   "summary": "东京女子医科大学等团队在国际期刊发表结果，是首个显示以运动为核心的肾脏康复与透析患者生存延长相关的研究；日本自2022年起对透析中运动指导给予医保加算。",
+   "src": "ニュースプレミア（共同通信）",
+   "url": "https://newspremier.com/news/20261201-7c15b09c7994/",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "大阪大学：小林制药红曲保健品致肾损伤者，约1年半后仅约三成肾小球滤过功能基本恢复",
+   "summary": "分析190例患者，肾小管功能多数4个月内恢复正常，但滤过功能约2个月后改善停滞；恶化至终末期肾衰者极少。",
+   "src": "日本经济新闻（共同）",
+   "url": "https://www.nikkei.com/article/DGXZQOUD02CKX0S6A201C2000000/",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "林口长庚完成透析服务碳足迹查证：每次血液透析约17.77公斤CO₂e",
+   "summary": "经第三方依ISO 14067查证，热点为患者交通、用电和医疗耗材；按每周3次估算，一名患者一年约2.77吨。",
+   "src": "太报",
+   "url": "https://www.taisounds.com/news/content/92/313266",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "阳春市人民医院透析水处理系统等设备招标，预算463.33万元",
+   "summary": "广东阳春市12月3日发布招标公告，12月24日开标，含透析水处理系统等设备。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261203_27811160.htm",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "河南省直三院郑东社区中心血透设备招标：单泵机10台、双泵滤过机8台、水处理1套，预算482万元",
+   "summary": "分3包，其中水处理系统包预算150万元，12月25日截止投标。",
+   "src": "河南省公共资源交易中心",
+   "url": "http://hnsggzyjy.henan.gov.cn/jyxx/002002/002002001/20261203/f7ef2589-bde1-45d9-a315-3f08850569a1.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "福建某院2套DWA nephroTP3透析水处理设备更换预处理填料和反渗膜并维保，预算70万元",
+   "summary": "需求公示期12月3日至9日，含填料、反渗膜更换及两年维保。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-653172442.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "深圳宝安区人民医院血透用水处理设备合同公示，金额88.78万元",
+   "summary": "合同12月1日公示，中标方为湖南企业（名称遮蔽）。",
+   "src": "水滴标讯",
+   "url": "https://biaoxun.shuidi.cn/detail/461e7a9f9fcc5a08540f912582ac451c",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "南宁市第二人民医院透析机、供液系统与水处理系统采购中标，总价404.74万元",
+   "summary": "项目含血液透析滤过机、血液透析机、集中供液及透析用水处理系统。",
+   "src": "十环招标网（广西政府采购网）",
+   "url": "https://bid.10huan.com/2026/zb/1201/zb1796103486367403.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "昌江县采购单泵血液透析机14台，威高SWS-6000A，单价1.36万元",
+   "summary": "合同总额19.04万元，12月3日公告；单价明显偏低，可作为县级采购价格参考。",
+   "src": "千里马招标网",
+   "url": "http://hain.qianlima.com/zbcontent-653590399.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "海南省卫健委集采：血透用水处理设备（二）20万元，型号DKL-CH1-G",
+   "summary": "优透医疗科技（海南）中标，设备用于乐东县。",
+   "src": "有标了",
+   "url": "https://www.yobest.cn/bid/3569007.html",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "水处理设备",
+   "region": "台湾",
+   "title": "高雄诊所医师谈透析水质：双RO加热消毒、每月验水样检测细菌与内毒素",
+   "summary": "一次4小时透析接触约120～150升透析液；该诊所采用双RO、无储水桶循环管路，并强调定期更换RO滤材和内毒素过滤器。",
+   "src": "元气网（联合报）",
+   "url": "https://health.udn.com/health/story/5975/9910220",
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "英国JBDS-IP更新透析合并糖尿病指南：1型及每日多次胰岛素的2型患者应使用持续血糖监测",
+   "summary": "10月修订版强调可穿戴糖尿病技术，以降低低血糖风险。",
+   "src": "The Diabetes Times",
+   "url": "https://diabetestimes.co.uk/updated-dialysis-guideline-recommends-wider-use-of-continuous-glucose-monitoring/",
+   "added": "2026-12-04"
   }
  ]
 }
