@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
   {
    "date": "2026-10-08",
@@ -79,16 +79,6 @@
    "summary": "台湾提出 2035 年居家透析比例达 18%。台中荣总腹膜透析患者自 2024 年起年增逾 10%，现照护 302 人，并导入远程监测系统实时掌握透析数据。",
    "src": "台湾人民报",
    "url": "https://www.peponews.tw/2026/10/07/287540/",
-   "added": "2026-10-11"
-  },
-  {
-   "date": "2026-10-05",
-   "cat": "水处理设备",
-   "region": "全球",
-   "title": "加拿大 CSA 采纳 ISO 23500-2:2024 透析水处理设备标准",
-   "summary": "CSA Z23500-2:26 取代 2020 版，等同采用 ISO 23500-2 第二版（2024），对透析水处理设备的设计与性能提出更新要求。",
-   "src": "CSA / Skybear",
-   "url": "https://www.skybearstandards.com/documents/csa-z23500-226-preparation-and-quality-management-of-fluids-for-haemodialysis-and-related-therapies-part-2-water-treatment-equipment-for-haemodialysis-applications-and-related-therapies/",
    "added": "2026-10-11"
   },
   {
@@ -4290,6 +4280,96 @@
    "src": "The Diabetes Times",
    "url": "https://diabetestimes.co.uk/updated-dialysis-guideline-recommends-wider-use-of-continuous-glucose-monitoring/",
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "《2026台湾肾病年报》发布：新发透析发生率自2018年降12.1%，透析人口逾9.7万",
+   "summary": "台湾肾脏医学会与国卫院发布年报，首次整合透析前CKD、透析与移植全病程数据。年龄标准化新发透析率由每百万315人降至277人，透析盛行率年变化首度转负；但仍约48%早期患者属高风险，血压达标率仅32.6%。",
+   "src": "三立新闻网",
+   "url": "https://www.setn.com/news/1949609",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "亚洲大学PD Care AI：腹透患者上传导管出口照片，AI初筛感染风险再由医师确认",
+   "summary": "该平台已在中国医药大学附设医院试行逾一年，用影像记录取代患者主观描述，以便及早发现出口感染。团队获创新创业竞赛金奖，并计划拓展泰国、韩国。",
+   "src": "Yes新闻网/life.tw",
+   "url": "https://life.tw/article/%E6%99%BA%E6%85%A7-%E5%8D%B3%E6%99%82pd-care-ai%E8%AE%93%E8%85%B9%E8%86%9C%E9%80%8F%E6%9E%90%E5%B1%85%E5%AE%B6%E7%85%A7%E8%AD%B7%E6%9B%B4%E5%AE%89%E5%BF%83-3246710",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "屏东基督教医院洗肾室研发“拟真瘘管模组”，获高雄国际发明展金牌",
+   "summary": "模组兼具真实血管触感与立体结构，可让护理人员反复练习瘘管触诊、血管定位与穿刺，成本较低，用于血液透析护理技能训练。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7266/9919909",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "印度喀拉拉邦：政府医院将免费提供透析器、血路管等耗材，并增设透析单元",
+   "summary": "卫生部长称现有112个透析单元，另有28家医院将开设；透析每月自费约3万卢比，2026-27年度已拨约13亿卢比强化透析设施。",
+   "src": "ETHealthworld",
+   "url": "https://health.economictimes.indiatimes.com/news/policy/keralam-govt-to-ensure-free-dialysis-supplies-in-hospitals-recruit-staff-for-new-units-minister/136410738",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "开化县人民医院血液透析水处理系统中标，金额30.16万元",
+   "summary": "浙江开化县医共体强基工程项目于12月4日公布成交结果，成交金额301,600元，品牌型号见附件。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-654262496.html",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "玉林市第三人民医院透析成套采购成交113.47万元：启诚ME4-2000水处理＋供液系统＋透析滤过机",
+   "summary": "水处理系统单价45.2万元（启诚ME4-2000），集中供液系统28.57万元（启诚QC-CCDS-A/B），另含威高透析滤过机，预算114.8万元。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-653299197.html",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "重庆大足区中医院血透室水处理系统维保服务成交，24.3万元",
+   "summary": "该项目由启点（重庆）医疗设备维修公司中标，成交价243,000元，属透析水处理设备的第三方维保采购。",
+   "src": "智疗标讯",
+   "url": "https://cq.zhiliaobiaoxun.com/article/121908321",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "烟台莱阳中心医院血液透析机/透析滤过机采购中标102.6万元",
+   "summary": "A包血透机与血液透析滤过机由山东扬禾经贸中标，金额1,026,000元；整体医疗设备第二批总中标235.4万元。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261203_27806226.htm",
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "血液透析（滤过）机及水处理维保项目合同公告，金额58.5万元",
+   "summary": "某市医院的透析机与水处理设备维保项目于12月4日签约公告，合同金额585,000元；此前经历过废标与竞争性磋商。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-654234705.html",
+   "added": "2026-12-05"
   }
  ]
 }
