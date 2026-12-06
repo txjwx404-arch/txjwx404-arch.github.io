@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
   {
    "date": "2026-10-08",
@@ -89,16 +89,6 @@
    "summary": "日本 One Step 公司公布熊本地震时向 3 家透析诊所紧急送去充气式储水罐的经历，指出断水时即使有供水车，诊所缺乏储水容器也难接收足够透析用水，建议医疗机构把储水纳入断水预案。",
    "src": "产经新闻/PR TIMES",
    "url": "https://www.sankei.com/pressrelease/prtimes/Z46LGIKTZ5NKFOHMDD4LS75KFM/",
-   "added": "2026-10-12"
-  },
-  {
-   "date": "2026-10-06",
-   "cat": "政策与招采",
-   "region": "日本",
-   "title": "东京医科齿科大学招标采购日机装 DBB-200Si 个人用透析装置 2 台",
-   "summary": "一般竞争招标，10 月 19 日截止、10 月 27 日开标。名古屋医疗中心同期也在招标个人用多用途透析装置。",
-   "src": "N-Search 招标信息",
-   "url": "https://nsearch.jp/nyusatsu_ankens/6ac5191b4746bc7c457cd919",
    "added": "2026-10-12"
   },
   {
@@ -4370,6 +4360,156 @@
    "src": "千里马招标网",
    "url": "https://www.qianlima.com/bid-654234705.html",
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "尼普洛发售首款“功能分类S型”透析器SOLACEA H eco",
+   "summary": "尼普洛的中空纤维透析器SOLACEA H eco系列已于10月1日获得特定保险医疗材料“S型”医保适用，12月1日上市。采用非对称三醋酸纤维素膜，不使用PVP和双酚A，外壳为聚丙烯。",
+   "src": "薬事日報",
+   "url": "https://www.yakuji.co.jp/entry142490.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "尼普洛上市国产首款逆行型带涵管透析导管“UKシンレトロ”",
+   "summary": "11月30日起销售，是日本国产逆行型带涵管导管中的首款（尼普洛称），可在留置时调整出口位置，参考价4.5万日元（不含税）。老年透析患者增多使涵管导管需求上升。",
+   "src": "STELLANEWS.LIFE",
+   "url": "https://stellanews.life/medicaldevice/14426/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本分析：Vantive血透业务售予Rockwell，日本透析宣传由谁承接受关注",
+   "summary": "文章梳理Rockwell以约1.25亿美元收购Vantive机构血透业务的资金安排（80%为卖方融资）和后续业绩对价，并联系到日本“透析病院.com”等居家透析宣传。",
+   "src": "ありものリンク",
+   "url": "https://arimono.link/vantive-hemodialysis-sale/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "科威特卫生部首次规范私营部门居家血液透析",
+   "summary": "卫生部长第392号决定规定居家血透须使用经FDA批准的设备，并由专业护士监督；同时收紧医院病房内物品与活动限制。",
+   "src": "Kuwait Times",
+   "url": "https://kuwaittimes.com/article/55026/kuwait/other-news/moh-expands-home-dialysis-tightens-hospital-safety-rules/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "林口长庚完成血液透析碳足迹盘查：每次约17.77公斤CO2e",
+   "summary": "盘查显示每次血透约排放17.77公斤二氧化碳当量，每周3次一年约2.77吨；热点为患者交通、设备用电和耗材，与居家透析方向呼应。",
+   "src": "Yahoo奇摩新闻",
+   "url": "https://tw.news.yahoo.com/%E6%AC%A1%E6%B4%97%E8%85%8E%E6%8E%92%E7%A2%B317-77%E5%85%AC%E6%96%A4-%E6%9E%97%E5%8F%A3%E9%95%B7%E5%BA%9A%E9%A6%96%E6%8F%AD%E9%80%8F%E6%9E%90%E7%A2%B3%E6%8E%92%E5%9C%B0%E5%9C%96-%E4%BA%A4%E9%80%9A%E4%B9%9F%E6%98%AF%E9%97%9C%E9%8D%B5-050916994.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "昕力资讯协助医学中心完成血透碳足迹，通过ISO 14067第三方查验",
+   "summary": "台湾尚无血液透析服务的产品类别规则（PCR），项目自建涵盖原料、医疗服务到废弃物处理的盘查边界，9月通过第三方查证，为国内大型医学中心首例。",
+   "src": "镜周刊",
+   "url": "https://www.mirrormedia.mg/external/mirrordaily_101905",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "《2026台湾肾病年报》补充：透析人口逾9.7万，血压达标率仅约三成",
+   "summary": "年报首次整合透析前CKD到移植全病程数据，约48%早期患者属高风险；透析盛行率年变化率2023年首次转负，专家称若再持续数年台湾有望摆脱“洗肾王国”之名。",
+   "src": "联合报",
+   "url": "https://udn.com/news/story/7266/9922638",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "爱尔兰恩尼斯新透析中心将于圣诞前开业",
+   "summary": "位于Clare Technology Park的20台机位透析中心，每周可提供约120个治疗时段，减少克莱尔郡患者赴利默里克治疗。",
+   "src": "Clare Herald",
+   "url": "https://clareherald.com/news/health-news/new-dialysis-unit-in-ennis-to-open-before-christmas",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "阿根廷：透析机构威胁12月30日起停收PAMI新患者，要求调整费率",
+   "summary": "全国透析中心称若PAMI不上调治疗费率将停止接收新患者；PAMI回应保证在治及新增患者治疗不中断，并否认拖欠。",
+   "src": "El Cronista",
+   "url": "https://www.cronista.com/economia-politica/pami-en-alerta-contactos-para-frenar-la-decision-de-los-centros-de-dialisis-de-frenar-el-ingreso-de-pacientes/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "JAMA IM：去除种族因素后，美国透析机构SMR排名明显变化",
+   "summary": "分析6895家机构数据，去掉标准化死亡比风险校正中的种族变量后，服务黑人及弱势人群较多的机构排名改善最大。",
+   "src": "Renal & Urology News",
+   "url": "https://www.renalandurologynews.com/news/removing-race-dialysis-mortality-model-shift-facility-rankings-treatment-irsk/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "某院透析制水设备耗材更换（ME4-2000配套活性炭、树脂、反渗膜）二次谈判，预算4.5万元",
+   "summary": "第二次院内谈判采购ME4-2000血透制水设备更换用的活性炭、树脂和反渗膜，单包预算4.5万元，12月8日报名截止。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-654291127.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "维修案例",
+   "region": "中国大陆",
+   "title": "开阳县人民医院费森尤斯血透机及水处理设备维保采购，预算25.5万元",
+   "summary": "覆盖24台4008S、16台5008S透析机和1台Aqua B Plus水处理设备，竞争性磋商，12月11日截止。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-654254483.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "石家庄华北医疗健康集团采购血液透析用纯水设备1套",
+   "summary": "谈判采购，要求质保3年，进口设备生产日期距到货不超6个月。",
+   "src": "建设招标网",
+   "url": "https://bidding.jszhaobiao.cn/notice-detail-334709779.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "开化县人民医院血透水处理系统中标：杭州之江水处理，30.16万元",
+   "summary": "杭州之江水处理设备有限公司中标，总价30.16万元，评审得分96.8。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261205_27824410.htm",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "重庆医科大学附属大学城医院水处理设备竞争性谈判（肾内科）",
+   "summary": "12月3日起报名至12月7日，采购方式为竞争性谈判，使用科室为肾脏内科。",
+   "src": "重庆医科大学附属大学城医院",
+   "url": "https://www.uhcmu.com/info/1048/13799.htm",
+   "added": "2026-12-06"
   }
  ]
 }
