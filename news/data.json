@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "date": "2026-10-08",
@@ -70,26 +70,6 @@
    "src": "MBS 新闻",
    "url": "https://topics.smt.docomo.ne.jp/article/mbs_news/nation/mbs_news-2994593",
    "added": "2026-10-11"
-  },
-  {
-   "date": "2026-10-07",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "台中荣总扩大居家透析，配合 2035 年居家透析 18% 目标",
-   "summary": "台湾提出 2035 年居家透析比例达 18%。台中荣总腹膜透析患者自 2024 年起年增逾 10%，现照护 302 人，并导入远程监测系统实时掌握透析数据。",
-   "src": "台湾人民报",
-   "url": "https://www.peponews.tw/2026/10/07/287540/",
-   "added": "2026-10-11"
-  },
-  {
-   "date": "2026-10-07",
-   "cat": "水处理设备",
-   "region": "日本",
-   "title": "熊本地震教训：透析诊所断水时缺少大容量储水",
-   "summary": "日本 One Step 公司公布熊本地震时向 3 家透析诊所紧急送去充气式储水罐的经历，指出断水时即使有供水车，诊所缺乏储水容器也难接收足够透析用水，建议医疗机构把储水纳入断水预案。",
-   "src": "产经新闻/PR TIMES",
-   "url": "https://www.sankei.com/pressrelease/prtimes/Z46LGIKTZ5NKFOHMDD4LS75KFM/",
-   "added": "2026-10-12"
   },
   {
    "date": "2026-10-09",
@@ -4510,6 +4490,106 @@
    "src": "重庆医科大学附属大学城医院",
    "url": "https://www.uhcmu.com/info/1048/13799.htm",
    "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "科索沃米特罗维察与吉兰医院新装30台血透机",
+   "summary": "卫生部长宣布两家医院各装15台新血透机，替换部分已用逾20年的旧机。新机可实时监测治疗参数、更精确控制超滤，并带有整合安全机制。",
+   "src": "Albeu",
+   "url": "https://albeu.com/english/vitia-announces-installation-of-30-new-hemodialysis-machines-in-mitrovica-and-gjilan/1129913/",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "哥斯达黎加圣胡安德迪奥斯医院15台血透机整体更换，供应商负责维保",
+   "summary": "该院血透室15台设备全部换新，采用厂家出借设备、保留所有权并承担维护与维修的模式，为该国公立体系首例；科室服务65名患者，每月约750次治疗。",
+   "src": "Costa Rican Times",
+   "url": "https://www.costaricantimes.com/san-juan-dios-dialysis-machines/80111",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "观察研究：肾动脉栓塞可减少多囊肾血透患者囊肿感染住院",
+   "summary": "研究显示，接受血透的ADPKD患者经肾动脉栓塞后，肾体积缩小越明显，囊肿感染及相关住院天数越少。",
+   "src": "Infectious Disease Advisor",
+   "url": "https://www.infectiousdiseaseadvisor.com/news/adpkd-kidney-disease-embolization-fewer-cyst-infections-treatment-risk/",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "台大医院“透析守护者”AI可提前30分钟预警透析中低血压",
+   "summary": "该系统基于近200万笔透析数据预测未来30分钟低血压风险并提示参数调整方向；导入后透析中低血压发生率由16.42%降至13.09%，相对下降约20.3%。",
+   "src": "Yahoo新闻",
+   "url": "https://tw.news.yahoo.com/%E9%86%AB%E7%99%82%E7%A7%91%E6%8A%802%E5%B1%95-ai%E6%8F%90%E5%89%8D%E9%A0%90%E8%AD%A6%E6%B4%97%E8%85%8E%E4%BD%8E%E8%A1%80-%E6%80%A5%E8%A8%BA10%E7%A7%92%E5%88%A4%E6%96%B7%E9%87%8D%E7%97%87%E9%A2%A8%E9%9A%AA-072641934.html",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "东京慈惠会医大：猪肾移植人体临床试验目标2年内开展",
+   "summary": "横尾隆教授团队11月30日已完成韩国基因改造猪肾空运至日本并移植给猴子的手术，称为国际首例，并表示希望两年内启动人体临床试验。",
+   "src": "日本テレビ NNN",
+   "url": "https://news.ntv.co.jp/category/society/5f32528f27a24cd0913cd1ef5f71808c",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "西北大学第一医院血透制水设备采购发布更正公告",
+   "summary": "该院血液透析用制水设备（YXZB-32）招标文件技术参数与性能指标于12月4日更正，投标人需重新获取文件。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gzgg/202612/t20261204_27822321.htm",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "芜湖市中医医院血透中心供水系统改造第三次招标",
+   "summary": "该项目因前两次未成交已进入第三次采购，工期30个日历天，12月10日开标。",
+   "src": "自来水工程项目网",
+   "url": "https://www.cnwater.com.cn/bid/cc002492bdbcec1dba0b369e99c2ee22.html",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "绍兴市中医院血透制水设备耗材采购及更换询价",
+   "summary": "医院就血液透析用制水设备耗材及更换服务发布询价（议价）公告。",
+   "src": "国家招标网",
+   "url": "http://www.gjzb.org.yunliyun.com:8088/g-bid-650106880--81263360.html",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "贵州医科大学附属医院中央纯水系统反渗透膜耗材谈判，限价16.52万元",
+   "summary": "项目针对谊利YLRO-3000M2中央纯水设备，采购匹配的反渗透膜等耗材，12月10日谈判。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261204_654241839.html",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "南宁市邕宁区人民医院血透科水处理系统升级改造市场调研，预算19.5万元",
+   "summary": "医院就血液透析科水处理系统升级改造开展市场调研，估价19.5万元。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-654026851.html",
+   "added": "2026-12-07"
   }
  ]
 }
