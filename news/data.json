@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
-  {
-   "date": "2026-10-08",
-   "cat": "行业动态",
-   "title": "费森尤斯医疗 CEO 突然离任",
-   "summary": "费森尤斯医疗 CEO Helen Giza 卸任，原监事会成员 Shervin Korangy 于 10 月 12 日接任。公司称 FME25+ 转型已削减约 12 亿欧元成本，下一阶段转向增长与创新；宣布当日美股 ADR 跌 7.7%。",
-   "src": "Business-News-Today",
-   "url": "https://business-news-today.com/fresenius-medical-care-names-shervin-korangy-ceo-after-e1-2bn-transformation-reset/",
-   "added": "2026-10-11",
-   "region": "全球"
-  },
-  {
-   "date": "2026-10-08",
-   "cat": "行业动态",
-   "title": "费森尤斯调整中国业务：停产停售 4008A，退出中国腹透",
-   "summary": "将聚焦 5008S CAREsystem、multiFiltratePRO 等高端产品。2026年上半年国内血透设备加权均价同比降 11.90%，4008A 在其在华血透销量中仅占 3.28%，主力机型 4008S V10 占 87.79%。已装机型的现有义务继续履行。",
-   "src": "费森尤斯医疗官网 / 制药网",
-   "url": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-refines-china-commercial-strategy-with-focus-on-long-term-growth-and-market-leadership/",
-   "added": "2026-10-11",
-   "region": "中国大陆"
-  },
-  {
-   "date": "2026-10-08",
-   "cat": "政策与招采",
-   "title": "厦大附属中山医院新血透中心启用，设备达 133 台",
-   "summary": "在原 99 台基础上新增 34 台，成为福建省最大单中心血透基地，年血透 7 万余例次。",
-   "src": "中新网福建",
-   "url": "https://www.fj.chinanews.com.cn/news/2026/2026-10-08/591791.html",
-   "added": "2026-10-11",
-   "region": "中国大陆"
-  },
   {
    "date": "2026-10-10",
    "cat": "政策与招采",
@@ -40,26 +10,6 @@
    "url": "https://www.yiliaozhaobiao.com/news-2a32a5affac2fc2400fc94a27d8fe622/",
    "added": "2026-10-11",
    "region": "中国大陆"
-  },
-  {
-   "date": "2026-10-08",
-   "cat": "政策与招采",
-   "title": "北京平谷采购血透机和血滤机，预算 132 万元",
-   "summary": "招标文件 10月9日—14日获取，2026年10月29日 09:30 开标。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-6619c24d51e4fab6258965643cd4abd5/",
-   "added": "2026-10-11",
-   "region": "中国大陆"
-  },
-  {
-   "date": "2026-10-08",
-   "cat": "研究进展",
-   "title": "FDA 受理拜耳非奈利酮用于非糖尿病 CKD 的补充申请",
-   "summary": "KERENDIA（finerenone）拟扩展至不伴糖尿病的慢性肾病成人患者。",
-   "src": "Business Wire / FT",
-   "url": "https://markets.ft.com/data/announce/detail?dockey=600-202610080230BIZWIRE_USPRX____20261007_BW583229-1",
-   "added": "2026-10-11",
-   "region": "全球"
   },
   {
    "date": "2026-10-10",
@@ -4590,6 +4540,166 @@
    "src": "千里马招标网",
    "url": "https://www.qianlima.com/bid-654026851.html",
    "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun Dialog+ 配套Streamline血路管一类召回，已致17人受伤",
+   "summary": "FDA将B. Braun用于Dialog+血透系统的Streamline血路管（型号SL-2010M2096，3个批号）更新为最严重的一类召回，原因是连接件缺陷。截至目前无死亡报告，建议隔离并停用受影响批次。",
+   "src": "effectivemedicine.org / FDA",
+   "url": "https://www.effectivemedicine.org/2026/12/05/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-for-dialog/",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA早期警示：Outset Tablo血透机需整机纠正，涉感染与停机风险",
+   "summary": "Outset Medical于11月10日通知客户，建议所有Tablo控制台在继续使用前完成纠正，涉及超滤器监测等三类问题，可能导致血流感染、热原反应或治疗延误。暂无严重伤亡报告。",
+   "src": "The Beltway Report / FDA",
+   "url": "https://thebeltwayreport.com/2026/12/fda-flags-correction-for-outset-medicals-tablo-dialysis-machines-over-infection-risk/",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "法国ANSM通报：PrisMax血液滤过设备发布安全措施",
+   "summary": "法国药品管理局通报GE/Baxter PrisMax V3控制单元和V2 Row型号的现场安全措施，具体内容待厂家通告细则。",
+   "src": "The Medical Gazette",
+   "url": "https://themedicalgazette.com/article/france-safety-measure-for-prismax-hemofiltration-952/",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "约旦伊尔比德Yarmouk医院透析科因水箱污染疑似阳性停诊",
+   "summary": "约旦一家医院透析科自上周日起停止运行，起因是水箱检测出污染；后续连续多日复检均为阴性，初次结果被判断可能为假阳性。",
+   "src": "جراءة نيوز",
+   "url": "https://garaanews.com/article/348159",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "科威特首次允许私立机构提供家庭血液透析",
+   "summary": "科威特卫生部第392/2026号部长令规定，持牌私立机构可在专科护理监督下提供家庭血透，须使用经FDA批准的家用设备，并对服务商经验和护理人员提出明确门槛。",
+   "src": "Times Kuwait",
+   "url": "https://timeskuwait.com/private-healthcare-sector-to-offer-home-dialysis-services-for-first-time",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "马拉维拟采购60台透析机，患者团体提醒耗材与人手同样关键",
+   "summary": "马拉维计划为四家中心医院采购60台透析机，患者组织欢迎但强调缺少耗材和专业人员机器也难以发挥作用。",
+   "src": "allAfrica / Nyasa Times",
+   "url": "https://allafrica.com/stories/202612070268.html",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "深圳石岩人民医院血透装置中标：山外山SWS-6000×2，37.8万元",
+   "summary": "深圳市宝安区石岩人民医院血液透析装置项目由卫通科技中标，山外山SWS-6000两套，单价18.9万元。",
+   "src": "远东招标采购交易网",
+   "url": "http://szyd11.com/tender/win/detail?TenderId=24549",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "肥东县撮镇中心卫生院血透机中标：威高DBB-EXA×6，104.8万元",
+   "summary": "安徽肥东县撮镇镇中心卫生院采购单泵血透机6台，威高日机装DBB-EXA ESS SA，单价9.98万元，国药控股合肥中标。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261205_27823991.htm",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "清远清新区人民医院采购费森尤斯4008S×8台，单价13.4万元",
+   "summary": "清远市清新区人民医院（二次）采购结果公布，血透机为费森尤斯4008S V10共8台，合计约107.6万元，整个包中标142.8万元。",
+   "src": "okmao",
+   "url": "https://www.okmao.com/qysd/Info_2260281_107_0.html",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "大宁县医疗集团透析设备中标：山外山SWS-6000A×2+SWS-6000血滤机×1",
+   "summary": "山西大宁县医疗集团采购血透机单价12.9万元、血液透析滤过机26.8万元，总价52.6万元。",
+   "src": "智联标讯",
+   "url": "https://sx.zhiliaobiaoxun.com/article/122439706",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "海安市人民医院拟采购20台血透机，预算280万元，12月15日截止",
+   "summary": "江苏海安市人民医院竞争性磋商，不接受进口产品，质保不少于5年，面向中小企业。",
+   "src": "医械网",
+   "url": "https://www.yixie.net/mobile/news/show-3703.html",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "尼普洛推出国产逆行式带涤纶套透析导管“UK Shinretro”",
+   "summary": "尼普洛11月30日起销售固定尿激酶的紧急血管通路留置导管，是首个国产逆行式类型，可在留置时调整出口位置，补充原有顺行式UK带套导管。",
+   "src": "薬事日報",
+   "url": "https://www.yakuji.co.jp/entry142604.html",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "日本肾脏学会发布《CKD饮食疗法标准2026年版》，12年来首次修订",
+   "summary": "新版对非透析CKD患者不再对钾做一律限制，新增蔬果章节，并提出个体化管理；透析患者的饮食基准本次未变。",
+   "src": "糖尿病リソースガイド",
+   "url": "https://dm-rg.net/news/f9a553bf-1d4a-4add-8872-516b899cdd1d",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "慈惠医大跨国空运猪肾移植猴子成功，计划两年内开展人体试验",
+   "summary": "研究团队将韩国基因改造猪肾空运到日本并移植给猴，据称为全球首例跨国空运移植，目标2年内进入人体临床试验。",
+   "src": "日テレNEWS",
+   "url": "https://news.ntv.co.jp/category/society/b70061c37c6a40279d92dab27ab4c1cc",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "《2026台湾肾病年报》：新发透析率6年降12.1%，盛行率首度负增长",
+   "summary": "国卫院与台湾肾脏医学会发布年报，年龄标准化新发透析率由每百万315人降至277人，总透析人数逾9万，血透占九成；CKD患者血压达标率仅32.6%。",
+   "src": "联合报",
+   "url": "https://udn.com/news/story/7266/9921833",
+   "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "政策与招采",
+   "region": "台湾",
+   "title": "台湾肾脏医学会年会聚焦“透析医疗韧性”，探讨灾害时区域联防",
+   "summary": "卫福部长石崇良表示支持透析医疗韧性计划；会议讨论物资供应、院所备援与居家治疗三个环节，应对地震台风等区域性灾害。",
+   "src": "PeoPo公民新闻",
+   "url": "https://www.peopo.org/news/866504",
+   "added": "2026-12-08"
   }
  ]
 }
