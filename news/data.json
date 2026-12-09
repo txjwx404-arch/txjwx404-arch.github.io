@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "date": "2026-10-10",
@@ -22,16 +22,6 @@
    "added": "2026-10-11"
   },
   {
-   "date": "2026-10-09",
-   "cat": "研究进展",
-   "region": "台湾",
-   "title": "台湾肾脏科医师：逾半数透析患者受尿毒性瘙痒困扰",
-   "summary": "洪永祥医师指出，瘙痒与皮肤干燥、中大分子毒素蓄积、过敏、高磷及神经调节异常有关，建议与医生讨论增加血液滤过或改用高通量膜，并排查抗凝剂、透析器过敏等因素。",
-   "src": "自由健康网",
-   "url": "https://health.ltn.com.tw/article/breakingnews/5598803",
-   "added": "2026-10-12"
-  },
-  {
    "date": "2026-10-10",
    "cat": "水处理设备",
    "region": "中国大陆",
@@ -49,16 +39,6 @@
    "summary": "采购 1 套国产血透用水处理系统，要求一体化双级反渗主机，并配反渗水供水管路及高温热消毒装置；11 月 2 日投标截止。",
    "src": "医疗招标网",
    "url": "https://www.yiliaozhaobiao.com/news-9e6ddc26d4a4644e624e510be66a5016/",
-   "added": "2026-10-12"
-  },
-  {
-   "date": "2026-10-09",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "衢州华埠镇中心卫生院血透水机二次采购：费森尤斯 AquaB plus 中标",
-   "summary": "中标产品为费森尤斯 AquaB plus 主机加 AquaB plus B2 二级反渗组合，供应商为华润医疗器械（浙江）。",
-   "src": "建设招标网",
-   "url": "https://bidding.jszhaobiao.cn/result-detail-333213290.html",
    "added": "2026-10-12"
   },
   {
@@ -179,16 +159,6 @@
    "summary": "中标公告显示品牌为费森尤斯、型号 5008S 的血液透析滤过机 6 台，单价 19.1 万元，中标金额 114.6 万元。",
    "src": "医疗招标网",
    "url": "https://www.yiliaozhaobiao.com/news-131d2da2faa1f33923db4b9f4112b054/",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-09",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "平南县人民医院血液净化设备中标：山外山透析机/CRRT/滤过机，共 137.9 万元",
-   "summary": "中标内容含山外山 SWS-6000A 透析机 4 台（15 万元/台）、SWS-5000A 连续血液净化仪 2 台（28.5 万元/台）、SWS-6000 滤过装置 1 台（20.9 万元），总中标额 137.9 万元。",
-   "src": "标标达",
-   "url": "http://bbda.com/bidDetail/1ae2d69fea92f473b8ffa0a4f01039027fbf532084536a3941533cc220e4cf67.html",
    "added": "2026-10-13"
   },
   {
@@ -720,16 +690,6 @@
    "src": "6ix / 上交所公告",
    "url": "https://6ix.com/news/688410sws-hemodialysis-care-co-ltdannouncement-on-voluntary-disclosure-of-the-completion-of-medical-device-registration-renewal-by-wholly-owned-subsidiary",
    "added": "2026-10-18"
-  },
-  {
-   "date": "2026-10-09",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "维持性血透患者：临床检查、生物电阻抗与肺超声评估容量状态存在不一致",
-   "summary": "研究在无心衰的维持性血透患者中比较三种容量评估方法，发现结果常不一致，提示单一手段判断干体重可能不够可靠。",
-   "src": "Frontiers in Nephrology",
-   "url": "https://www.frontiersin.org/journals/nephrology/articles/10.3389/fneph.2026.2000700/full",
-   "added": "2026-10-19"
   },
   {
    "date": "2026-10-19",
@@ -4700,6 +4660,176 @@
    "src": "PeoPo公民新闻",
    "url": "https://www.peopo.org/news/866504",
    "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA将B. Braun Dialog+透析血路管列为I类召回，已关联17例严重伤害或死亡",
+   "summary": "型号SL-2010M2096的Streamline血路管在装配时漏做溶剂粘接，连接透析器的接头可能脱落或漏血，存在失血、凝血和空气进入体外循环的风险，涉及批号A2600099/A2600128/A2600136，约6.6万件。",
+   "src": "The Beltway Report / FDA",
+   "url": "https://thebeltwayreport.com/2026/12/fda-flags-dialysis-tubing-recall-after-17-injuries-linked-to-faulty-connector/",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA发布早期警示：Outset Tablo透析系统主机需三项纠正，涉及反渗膜与超滤器",
+   "summary": "Outset称Tablo主机存在超滤器管理、反渗透膜和内部接头配件三个问题，可能导致血流感染、热原反应或治疗延误；公司将上门服务，截至11月10日未报告严重伤害。",
+   "src": "Qsource ESRD Networks / FDA",
+   "url": "https://esrd.qsource.org/early-alert-outset-medical-issues-correction-for-tablo-hemodialysis-system-console/",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Vantive PRISMAX系统纠正通知：触摸屏无响应与秤相关报警可能中断治疗",
+   "summary": "加拿大卫生部12月8日公布，PRISMAX全部批次将通过更换主板和/或升级称重组件进行纠正，欧洲BfArM与法国ANSM同步登记了PrisMax V2/V3的现场安全通知。",
+   "src": "Health Canada",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/vantive-prismax-systems",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "BfArM公布Baxter/Vantive PrisMax V3、V2紧急现场安全通知",
+   "summary": "德国联邦药品和医疗器械研究所12月8日发布编号55490/26的通知，细节见厂家附件，与同期加拿大、法国的PRISMAX纠正措施相呼应。",
+   "src": "BfArM",
+   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/07/2026/55490-26_kundeninfo_en.html",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "法国ANSM登记NxStage VersiHD（GuideMe）血透机安全措施",
+   "summary": "ANSM登记了NxStage Medical针对VersiHD with GuideMe血液透析机的安全措施（编号R2636857），厂家已向相关机构发函，具体内容需向厂家咨询。",
+   "src": "The Medical Gazette / ANSM",
+   "url": "https://themedicalgazette.com/article/france-safety-measure-for-versihd-dialysis-machine-977/",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "费森尤斯/NxStage Delflex腹膜透析液因袋体微孔渗漏无法确认无菌被召回",
+   "summary": "FDA 12月4日公布，部分Delflex腹透液袋可能出现微小穿孔渗漏，无法保证无菌，风险级别为中等，用户应核对批号并联系供应商。",
+   "src": "Recall Canary / FDA",
+   "url": "https://recallcanary.com/recall/fda/nxstage-medical-delflex-peritoneal-dialysis-solution-2",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "日本透析医学会首次调查：3371家机构中725家发生过清洗药剂误加致氯气事故",
+   "summary": "因装置清洗剂补充错误产生有毒氯气，2024年广岛曾有患者入院；调查显示约半数机构不论患者是否离室都在补液，专家呼吁推广防错对策。",
+   "src": "中日新闻 / 山阴中央新报",
+   "url": "https://www.chunichi.co.jp/article/1350832",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "水处理设备",
+   "region": "日本",
+   "title": "熊本地震教训：断水导致透析缩短、患者外送，日本政府加强医疗机构供水设备",
+   "summary": "读卖新闻报道，熊本地震中医院因无法保证透析用水，出现缩短透析时间和跨县转送患者的情况；专家建议各医疗机构预设断水情景，国家也在推进供水设备整备。",
+   "src": "读卖新闻",
+   "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261208-GYS1T00115",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "埼玉医科大学研发新药，目标让CKD可治愈、减少新增透析患者",
+   "summary": "JST科学门户报道，埼玉医大肾脏内科团队基于30年基础研究开发抗纤维化新药，目标是逆转CKD进展，使新增透析患者归零，目前仍在研发阶段。",
+   "src": "Science Japan (JST)",
+   "url": "https://sj.jst.go.jp/stories/2026/s1208-01p.html",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "台大医院“透析守护者”AI可提前30分钟预警透析低血压，发生率降约两成",
+   "summary": "基于近200万笔透析数据建模，导入后透析中低血压发生率由16.42%降至13.09%，相对下降约20.3%，在2026台湾医疗科技展上展示。",
+   "src": "民报",
+   "url": "https://www.peoplenews.tw/articles/healthcare/71741",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "马偕：台湾仅约5%透析患者选腹膜透析，75岁以上仅3.6%",
+   "summary": "马偕医院称其73%腹透患者使用夜间自动腹透，腹膜炎发生率0.172次/病人年；多数患者因认识不足、担心居家无医护支援而选血透。",
+   "src": "民报 / 联合报",
+   "url": "https://www.peoplenews.tw/articles/healthcare/72248",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "河南一家医院透析用水处理机采购结果公示，成交价25万元",
+   "summary": "项目编号2026-JQ65-W3032，标的为透析用水处理机，成交价25万元，公示期自12月9日起。",
+   "src": "航年招标网",
+   "url": "https://www.hangnian.com/info-6b17ad959d70000042001962.html",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "应城市人民医院血透纯水机采购，预算79万元",
+   "summary": "采用竞争性磋商，预算79万元，12月9日至15日获取文件，响应截止12月25日。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261208_27838873.htm",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "攀枝花市中心医院反渗透水处理系统公开招标，预算70万元",
+   "summary": "12月29日开标，预算70万元，招标文件免费获取。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261207_27830055.htm",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "中山市小榄人民医院二级反渗水处理设备采购，预算61万元",
+   "summary": "要求双级反渗透、产水符合YY 0572-2015并附检测报告，整机使用年限不少于10年，用于血液净化中心。",
+   "src": "智聊标讯",
+   "url": "https://gd.zhiliaobiaoxun.com/article/122514971",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "维修案例",
+   "region": "中国大陆",
+   "title": "茅箭区人民医院血透制水设备维修维保询价结果：6.137万元/三年",
+   "summary": "公开询价成交价6.137万元，服务期三年，反映基层医院对透析水处理设备外包维保的价格水平。",
+   "src": "千里马招标网",
+   "url": "https://hbs.qianlima.com/zbcontent-655322319.html",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "研究进展",
+   "region": "中国大陆",
+   "title": "艾立本（Alebund）AP306 IIb期试验完成入组，176例血透高磷患者",
+   "summary": "全球IIb期试验在中美开展，六个剂量组对照安慰剂，比计划多入组8例，预计2027年第二季度公布顶线数据。",
+   "src": "FairsOnline / GlobeNewswire",
+   "url": "https://fairsonline.org/alebund-completes-ap306-phase-iib-enrollment-176-patients",
+   "added": "2026-12-09"
   }
  ]
 }
