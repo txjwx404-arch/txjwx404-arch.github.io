@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
-  {
-   "date": "2026-10-11",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "埃及卫生部推动透析耗材本地化生产",
-   "summary": "埃及卫生部长与国际医疗企业会谈，重点讨论肾病与透析服务合作、技术转移，以及透析耗材和技术在埃及本地生产，以减少对外部供应链的依赖。",
-   "src": "Egyptian Gazette",
-   "url": "https://egyptian-gazette.com/egypt/abdel-ghaffar-bid-to-localise-dialysis-supplies-manufacturing/",
-   "added": "2026-10-12"
-  },
   {
    "date": "2026-10-12",
    "cat": "召回与安全警示",
@@ -69,16 +59,6 @@
    "summary": "霍山县黑石渡镇卫生院血透中心 9 月投用，全县形成县城、上土市、黑石渡三点布局；全县需长期维持透析的患者 500 余人，此前留在县内治疗的 400 余人，不少患者要转多趟车去县城。",
    "src": "安徽日报/中安在线",
    "url": "https://api.app.anhuinews.com/pc/content/9651676.html",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-11",
-   "cat": "研究进展",
-   "region": "台湾",
-   "title": "高雄诊所科普：透析管路与透析膜可能释出塑胶微粒，尚无危害证据",
-   "summary": "高雄宗禾诊所转述 2026 年 JASN 观点：透析时血液反复接触大量 PVC 管路与透析膜，透析液中曾检出塑胶微粒，现行标准尚未规定上限；目前没有证据显示会增加心血管事件或死亡，仍属待研究的患者安全议题。",
-   "src": "宗禾诊所",
-   "url": "https://zonghedc.wixsite.com/zuoying/single-post/%E6%B4%97%E8%85%8E%E4%B9%9F%E8%A6%81%E6%B3%A8%E6%84%8F%E3%80%8C%E5%A1%91%E8%86%A0%E5%BE%AE%E7%B2%92%E3%80%8D%EF%BC%9F%E6%96%B0%E8%88%88%E7%9A%84%E7%97%85%E4%BA%BA%E5%AE%89%E5%85%A8%E8%AD%B0%E9%A1%8C",
    "added": "2026-10-13"
   },
   {
@@ -149,16 +129,6 @@
    "summary": "中标品牌费森尤斯，型号 multiFiltrate PRO，2 台，单价 20.8 万元，总价 41.6 万元。",
    "src": "ccgp.gov.cn",
    "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261012_27475557.htm",
-   "added": "2026-10-14"
-  },
-  {
-   "date": "2026-10-11",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "喀喇沁旗医院血透专科建设询价：透析机 4 台、血滤机 1 台，预算 73 万元",
-   "summary": "透析机 4 台预算 53.2 万元，血液滤过机 1 台 19.8 万元，合同签订后 30 日内交货，不接受联合体。",
-   "src": "ccgp.gov.cn",
-   "url": "https://www.ccgp.gov.cn/cggg/dfgg/xjgg/202610/t20261011_27468380.htm",
    "added": "2026-10-14"
   },
   {
@@ -4820,6 +4790,76 @@
    "src": "Tender Impulse",
    "url": "https://tenderimpulse.com/government-tenders/vietnam/repairing-direct-ro-water-treatment-systems-used-for-hemodialysis-machines-17128458",
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "PMDA公布涉谷工业透析监视装置NCV-5自主改修（Class II），663台",
+   "summary": "涉谷工业的多用途透析装置（透析用监视装置NCV-5）663台被列为II类自主改修：特定条件下气泡传感器可能检测不到气泡。厂家自11月9日起已开展改修作业，使用该机型的单位应确认是否已完成。",
+   "src": "m3.com（PMDA信息）",
+   "url": "https://www.m3.com/clinical/open/news/1372704",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "SAHPRA提示：卡泊芬净在CRRT中可能被聚丙烯腈（PAN）滤器膜吸附致疗效下降",
+   "summary": "南非监管机构联合多家药企发出通告：CRRT治疗中使用PAN膜滤器时，卡泊芬净可能被膜吸附而导致抗真菌治疗失败，应避免该组合。",
+   "src": "SAHPRA",
+   "url": "https://www.sahpra.org.za/document/caspofungin-containing-products-risk-of-treatment-failure-due-to-adsorption-onto-polyacrylonitrile-filter-membranes-during-continuous-renal-replacement-therapy/",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "彰化医院用SLEDD-F救回透析中心衰合并肺水肿患者",
+   "summary": "卫福部彰化医院对一名洗肾7年、透析中血压骤降并诊断心衰竭伴肺水肿的67岁患者，改用健保给付的缓慢低效率每日血液透析过滤（SLEDD-F），6～8小时降低血流速度，缓和清除水分与毒素。医师提醒透析病人心衰风险约为一般人10倍。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7266/9932215",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "凉山州第一人民医院招标：血透水处理设备、透析液供液系统等设备，预算976.5万元",
+   "summary": "凉山彝族自治州第一人民医院公开招标血液透析用水处理设备、透析液供液系统等一批医疗设备，预算976.5万元，12月31日开标。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261210_27856937.htm",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "国药北方医院透析水处理设备核心耗材更换竞价：石英砂、锰砂、活性炭、树脂、反渗透膜",
+   "summary": "内蒙古包头国药北方医院拟更换透析水处理设备的多介质滤料、活性炭、软化树脂和RO膜，要求24×72英寸罐体、碘值>1000mg/g、出水总氯<0.1mg/L，质保2年。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261210_656182537.html",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "射洪市人民医院医共体项目公开招标血液透析用制水设备",
+   "summary": "四川遂宁射洪市人民医院紧密型医共体建设项目发布血透用制水设备采购公告，12月22日开标，要求提供医疗器械注册证或备案凭证。",
+   "src": "优立链招标",
+   "url": "https://www.ulilink.com/newDetailsView?id=22f76a64facd45d42f3f7e26e17c390088f8d49cc90045d74ce32b592b9fc92c",
+   "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "南郑区新集中心卫生院血透机+水处理设备中标74.9万元，血滤机为山外山SWS-4000",
+   "summary": "陕西汉中南郑区新集中心卫生院血液透析科设备采购结果公布，总中标金额74.9万元；其中血液透析滤过机为山外山SWS-4000，单价16.8万元。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-655273954.html",
+   "added": "2026-12-11"
   }
  ]
 }
