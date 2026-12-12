@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
-  {
-   "date": "2026-10-12",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "FDA 向费森尤斯医疗 Ogden 工厂发警告信：腹透液 Delflex 漏液投诉未召回",
-   "summary": "FDA 于 8 月 25 日向费森尤斯医疗位于犹他州 Ogden 的透析液工厂发出警告信：该厂收到约 35 起、涉及约 156 袋 Delflex 腹膜透析液漏液投诉，却把风险评为最低、未及时召回，4 月才启动召回；另指其目检员资格验证用颗粒样本不具代表性。",
-   "src": "Atlas Compliance",
-   "url": "https://www.atlas-compliance.ai/blog/fresenius-fda-warning-letters-2026",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "Humacyte 人工血管 ATEV 女性透析通路 III 期结果将在 ASN 肾脏周压轴报告",
-   "summary": "Humacyte 宣布 V012 III 期中期结果入选 10 月 22 日 ASN Kidney Week 晚期突破口头报告，比较其脱细胞工程血管与自体动静脉内瘘在女性终末期肾病患者中的透析通路表现；公司计划本季度向 FDA 递交透析通路适应症补充申请。",
-   "src": "GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/10/12/3378837/0/en/humacyte-announces-phase-3-v012-trial-results-for-atev-in-women-requiring-hemodialysis-access-accepted-for-a-late-breaking-session-presentation-at-asn-kidney-week-2026.html",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "武宣县桐岭中心卫生院血透室中标：威高日机装透析机 15 台 + 康仑 DKL-NH3 水处理",
-   "summary": "中标公告显示：威高日机装 DBB-EXA ESS SE 透析机 15 台（单价 11.69 万元）、DBB-EXA S 透析滤过机 2 台（23.4 万元/台），水处理系统为康仑医疗 DKL-NH3，1 套 27.35 万元。",
-   "src": "马蜂盯标（来宾市公共资源交易中心）",
-   "url": "https://www.dingbiao.com/zhaobiao/af8ecde68c04d3bc4a4107113414376b.html",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "天津市第五中心医院招标血透中心水处理系统，预算 212 万元",
-   "summary": "天津市第五中心医院公开招标血液透析中心水处理系统及相关治疗用水处理设备，预算与最高限价均为 212 万元，专门面向中小企业、不接受进口产品，11 月 3 日开标，合同签订后 60 日内完成安装调试。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-8be8ef9ce1729e0ff65ad96d5f667231/",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "重庆永川区招标血透室设备：透析机 15 台、滤过机 4 台、水处理 1 套，限价 359.7 万元",
-   "summary": "永川区公开招标血透室设备一批，含血液透析机 15 台、血液透析滤过机 4 台和血液透析水处理设备 1 套，最高限价 359.7 万元，11 月 2 日 9:30 截标。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-803b72219f4c634fcb8ef43094cbc6ec/",
-   "added": "2026-10-13"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "行业动态",
-   "region": "中国大陆",
-   "title": "安徽霍山县第三家血透中心落地黑石渡镇，让透析患者少跑远路",
-   "summary": "霍山县黑石渡镇卫生院血透中心 9 月投用，全县形成县城、上土市、黑石渡三点布局；全县需长期维持透析的患者 500 余人，此前留在县内治疗的 400 余人，不少患者要转多趟车去县城。",
-   "src": "安徽日报/中安在线",
-   "url": "https://api.app.anhuinews.com/pc/content/9651676.html",
-   "added": "2026-10-13"
-  },
   {
    "date": "2026-10-13",
    "cat": "水处理设备",
@@ -92,16 +32,6 @@
    "added": "2026-10-14"
   },
   {
-   "date": "2026-10-12",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "重庆医大附一院采购意向：透析用水处理系统 130 万元，质保 5 年",
-   "summary": "该院 11 月采购意向列出 1 台透析用水处理系统，预算 130 万元，须满足 YY 0572-2015 与 YY 0793.2-2023，要求每半年维保，并按月测细菌、每 3 个月测内毒素、每年测化学污染物。",
-   "src": "yiliaozhaobiao.com",
-   "url": "https://www.yiliaozhaobiao.com/news-47e1b52865dafbf53ce39c69c105532e/",
-   "added": "2026-10-14"
-  },
-  {
    "date": "2026-10-13",
    "cat": "政策与招采",
    "region": "中国大陆",
@@ -119,16 +49,6 @@
    "summary": "血透机中标 55.2 万元（欧赛 Aide1 Max，6 台，单价 9.2 万）、血滤机 27 万元、双级反渗透水处理装置 47.5 万元。",
    "src": "yiliaozhaobiao.com",
    "url": "https://www.yiliaozhaobiao.com/news-97213c8a2012a26011133b3559ad6c22/",
-   "added": "2026-10-14"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "吉林大学中日联谊医院 CRRT 中标：费森尤斯 multiFiltrate PRO 2 台，41.6 万元",
-   "summary": "中标品牌费森尤斯，型号 multiFiltrate PRO，2 台，单价 20.8 万元，总价 41.6 万元。",
-   "src": "ccgp.gov.cn",
-   "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261012_27475557.htm",
    "added": "2026-10-14"
   },
   {
@@ -4860,6 +4780,156 @@
    "src": "千里马招标网",
    "url": "https://www.qianlima.com/bid-655273954.html",
    "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "日本透析学会首次调查：约两成透析机构经历洗净药剂补错致氯气事故",
+   "summary": "学会调查725家机构，装置清洗用药剂被误补入错误储罐，产生有毒氯气，部分事故波及邻近区域；学会将提出防范对策。",
+   "src": "四国新闻/共同通信",
+   "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026120900000009500",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "新潟大学等：血清白蛋白浓度越高，β2微球蛋白淀粉样纤维形成越受抑制",
+   "summary": "试管内研究发现抑制作用取决于白蛋白的“量”而非氧化等“质”，为理解透析淀粉样变与营养状态的关系提供线索，仍需临床验证。",
+   "src": "东北大学",
+   "url": "https://www.tohoku.ac.jp/japanese/2026/12/press20261209-02-amyloid.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "日本",
+   "title": "日本肾脏学会公布《CKD饮食疗法基准2026年版》，不再涵盖血透/腹透患者",
+   "summary": "时隔12年修订，不主张对CKD患者一律限钾，并新设合并肌少症时的蛋白质摄入标准；透析患者不再列为适用对象。",
+   "src": "日经Medical",
+   "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/t330/202612/595487.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "马偕16年研究：居家腹膜透析腹膜炎发生率每病人年0.172次，年龄未增加风险",
+   "summary": "研究发现延迟超过1天给予有效抗生素，再发风险约差3倍；台湾65岁以上新发透析者仅约5%选腹透。",
+   "src": "良医健康网",
+   "url": "http://health.businessweekly.com.tw/article/ARTL003020504",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "Xeltis在意大利完成aXess可吸收血管通路植入物首批商业植入",
+   "summary": "两例手术在巴里与瓦雷泽两家中心同日完成，继今夏德国之后，扩大这种可转化为自体血管的血透通路的欧洲推广。",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418859/0/en/xeltis-announces-first-commercial-implants-of-axess-in-italy.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "行业动态",
+   "region": "中国大陆",
+   "title": "天益医疗血液透析干粉获欧盟MDR认证",
+   "summary": "天益医疗（301097.SZ）公告，其血液透析干粉产品近期取得欧盟MDR（2017/745）认证证书。",
+   "src": "格隆汇/GMT Eight",
+   "url": "https://www.gmt8press.com/flash/detail/1528045",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "做空机构Viceroy盯上费森尤斯医疗：指其利润高度依赖商保患者",
+   "summary": "报告称约一成商保患者贡献主要利润，并质疑其通过美国肾脏基金会资助保费；此为做空方单方面指控。",
+   "src": "n-tv",
+   "url": "https://www.n-tv.de/wirtschaft/Leerverkaeufer-Viceroy-Research-nimmt-sich-FMC-vor-id31628940.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "铜陵郊区人民医院透析设备中标234万：山外山SWS-6000A 19台，万洁RO制水1套",
+   "summary": "中标方国药控股安徽；血透机单价8.77万元，滤过机SWS-6000单价17.9万元，制水设备杭州万洁WJ-ROII-2500A 27.6万元。",
+   "src": "铜陵市公共资源交易中心",
+   "url": "http://60.173.1.248/jyxx/003002/003002004/20261210/64ae627c-466b-4213-ba4d-6d0b7af3f222.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "同济医院血透机采购：28台预算408万，单泵限价13.5万、双泵19.5万，不接受进口",
+   "summary": "采购单泵23台、双泵5台，质保期48个月，2027年1月5日开标。",
+   "src": "湖北省成套招标",
+   "url": "https://www.hubeibidding.com/view/55661.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "鹤峰县中医院血透机竞争性磋商，预算115万",
+   "summary": "为新建血透室采购血透机，要求具备超滤控制、安全报警并适配院内透析用水系统，12月21日递交响应文件。",
+   "src": "安华招标",
+   "url": "https://www.ahzb.net/info/china/134382562.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "兰州大学第二医院双级反渗水处理系统招标，预算165万",
+   "summary": "公开招标，投标截止2027年1月7日，要求提供医疗器械注册证及进口产品授权书。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-656157646.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "吴川市人民医院水处理器RO膜、填料项目第三次磋商，预算25万",
+   "summary": "此前流标后第三次发布，12月22日递交响应文件。",
+   "src": "广东省机电设备招标中心",
+   "url": "https://www.gdebidding.com/zbxxgg/215243.jhtml",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "全椒县人民医院血透一病区制水设备（武汉启程ME4-1500）更换树脂询价，限价6000元",
+   "summary": "需更换树脂7包，要求全新原装并提供6个月质保。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261211_656283020.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "维修案例",
+   "region": "中国大陆",
+   "title": "平塘县人民医院为贝朗爱敦RO DIA II 2800水处理系统询价采购维保服务",
+   "summary": "医院为在用的贝朗RO DIA II 2800血透水处理系统招维保，12月17日前报名。",
+   "src": "安华招标",
+   "url": "https://www.ahzb.net/info/china/134406729.html",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "某院为贝朗AquaBoss RO Dia II 2450水处理系统拟购定期消毒服务",
+   "summary": "要求原厂或原厂授权资质，12月17日前报名。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-656492233.html",
+   "added": "2026-12-12"
   }
  ]
 }
