@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
-  {
-   "date": "2026-10-14",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "无醋酸透析液未改善血透患者营养与肌肉指标",
-   "summary": "《临床肾脏病杂志》随机对照试验显示，与传统低醋酸透析液相比，无醋酸透析液在蛋白质能量消耗、肌量和炎症指标上没有改善，两者安全性相当。",
-   "src": "medicaldialogues.in",
-   "url": "https://medicaldialogues.in/nephrology/news/acetate-free-dialysate-shows-no-nutritional-or-muscle-benefits-in-hemodialysis-patients-study-181256",
-   "added": "2026-10-15"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "英国团队研发透析管路压力传感器连续监测血压，获追加资助",
-   "summary": "诺丁汉大学团队在透析机管路中加装压力传感器，用于血透中持续测血压，并配合算法预测低血压；已获新资金在更大人群中验证。",
-   "src": "Kidney Research UK",
-   "url": "https://www.kidneyresearchuk.org/2026/10/14/a-new-approach-to-blood-pressure-management-in-dialysis/",
-   "added": "2026-10-15"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "咸宁市第一人民医院血液透析机采购（第二次）成交 60 万元",
-   "summary": "国药集团湖北省医疗器械有限公司中标，综合评分 91.7 分，成交金额 60 万元。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261014_27485383.htm",
-   "added": "2026-10-15"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "包头九原区社区卫生服务中心血透室设备中标：威高 DBB-EXA 5 台",
-   "summary": "血透机为威高 DBB-EXA ESS SE，5 套单价 8.8 万元；另有威高 DBB-EXA S 血滤机 1 套 19 万元。",
-   "src": "天工网",
-   "url": "https://bid.tgnet.com/Bidding/004624847691488060n1.html",
-   "added": "2026-10-15"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "试验：急性肾损伤患者间歇性血透90天死亡率高于持续治疗",
-   "summary": "一项试验显示，急性肾损伤患者90天死亡率在间歇性血透组为63.1%，持续治疗组为53.5%；该研究尚不能确定前3天之后哪种方式更优。",
-   "src": "The Clinical Times",
-   "url": "https://theclinicaltimes.com/story/2026-10-14-trial-found-more-deaths-with-intermittent-dialysis-for-acute",
-   "added": "2026-10-16"
-  },
   {
    "date": "2026-10-15",
    "cat": "行业动态",
@@ -60,16 +10,6 @@
    "src": "DaVita Newsroom",
    "url": "https://newsroom.davita.com/2026-10-15-davita-brings-new-clinical-research-to-asn-kidney-week-2026-advancing-evidence-for-the-next-era-of-kidney-care/",
    "added": "2026-10-16"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "岐阜县立多治见病院停电，外来透析患者接收暂停至下周",
-   "summary": "NHK 报道：该院部分设施自 10 月 11 日起持续停电，已暂停接收外来透析患者，预计下周恢复。院内透析患者之外的门诊透析受影响，提示透析机构供电保障的重要性。",
-   "src": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261014de59379",
-   "added": "2026-10-17"
   },
   {
    "date": "2026-10-15",
@@ -149,16 +89,6 @@
    "summary": "10/15 公告，采购内容为医院中心水处理系统的反渗透膜等一批配件，属透析用水系统常规耗材更换。",
    "src": "污水处理设备材料网",
    "url": "https://www.dowater.com/zhaobiao/2026-10-15/13485503.asp",
-   "added": "2026-10-17"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "水处理设备",
-   "region": "全球",
-   "title": "韩国 Synopex 透析用 RO 水处理机 PRO800 首供庆熙大学医院",
-   "summary": "产品把 RO 主机与碳滤、精密滤芯一体化，医院试用约一个月，评价空间效率较现有设备提升约 30%、运行噪声约 50 dB，并带一键消毒和水质检测口。公司计划年内再供 3 家大学医院。",
-   "src": "每日经济（日文版）",
-   "url": "https://www.mk.co.kr/jp/it/12175536",
    "added": "2026-10-17"
   },
   {
@@ -4970,6 +4900,176 @@
    "src": "安华招标网",
    "url": "https://www.ahzb.net/info/china/134420335.html",
    "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "召回与安全警示",
+   "region": "中国大陆",
+   "title": "瑞鹏医疗器械（成都）主动召回血液透析浓缩物，三级召回",
+   "summary": "四川省药监局发布：该公司血液透析浓缩物因酸根离子浓度检测偏离标准范围，主动召回，级别为三级，具体批次见召回事件报告表。",
+   "src": "中国质量新闻网 / 四川药监局",
+   "url": "https://www.cqn.com.cn/ms/content/2026-12/11/content_9185116.htm",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "科威特出台私立医疗机构居家血液透析管理规定",
+   "summary": "卫生部第392号部长令允许私立医院、医疗中心及居家护理公司申请居家血透许可，要求使用FDA批准的闭环居家透析机，并由专业护士监督操作，服务方需有至少3年血透经验。",
+   "src": "Alqyas",
+   "url": "https://alqyas.com/en/article/QBS_5973460",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台湾提议给腹膜透析袋“回程票”：配送透析液时顺道回收塑料耗材",
+   "summary": "卫福部医福会提出由透析液厂商送货时回收使用后的塑料袋，估计每位腹透患者年产约250公斤塑料废弃物，拟明年下半年在4家部立医院试办，仍需厘清环保与卫福法规。",
+   "src": "知新闻",
+   "url": "https://www.knews.com.tw/news/1C940454BC6D643AAB7EDE440438213B",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台澳PETALS计划：花莲慈济以透析室演练灾前72小时部署，强化居家腹透韧性",
+   "summary": "花莲慈济提出在台风等灾害前24～72小时提前联系高风险透析患者、必要时提前透析或跨院支援；业界也指出血透高耗水耗能、腹透则有大量塑料垃圾，需要回收机制。",
+   "src": "自由健康网",
+   "url": "https://health.ltn.com.tw/article/breakingnews/5671570",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "彰化医院用SLEDD-F缓慢低效率每日透析滤过救治透析中心衰竭患者",
+   "summary": "一名洗肾7年的患者透析中血压骤降并出现心衰竭、肺水肿，彰化医院改用6～8小时的SLEDD-F，血压较稳，该疗法有健保给付，适合血流动力学不稳的重症患者。",
+   "src": "经济日报",
+   "url": "https://money.udn.com/money/story/122328/9932215",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "北里大学发起企业“无水在宅透析”获乐天（Lotte）出资，举办研讨会",
+   "summary": "北里大学衍生的初创公司正推进不依赖大量水的在宅透析技术，乐天出资，研讨会介绍产学医合作实用化的进展。日本约有34万透析患者，多数需每周3次通院。",
+   "src": "KITASATO PARK",
+   "url": "https://park.kitasato-u.ac.jp/article/Kitasato-Lotte2",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "岐阜县多治见市“幸クリニック”运营法人破产，负债约3.37亿日元",
+   "summary": "该诊所提供人工透析等服务，已于8月闭院，法人11月18日被裁定破产。报道指出透析机构需要持续投入设备、水处理系统和人员，经营压力较大。",
+   "src": "JC-NET",
+   "url": "https://n-seikei.jp/2026/12/reijinkai-saiwai-clinic-fusai-2026.html",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "黑龙江：6万人口以上县域血透服务全覆盖，共配血透机2124台",
+   "summary": "黑龙江今年新增177台血透机，100家县域公立医院开展血透，组建119个质控中心，累计培训6718人次，并安排13家三级医院结对帮扶60个县。",
+   "src": "人民网黑龙江频道",
+   "url": "http://hlj.people.com.cn/n2/2026/1211/c220005-41776303.html",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "息县人民医院135万元公开招标血液透析滤过机，要求整机质保5年",
+   "summary": "项目预算135万元，投标截止2027年1月5日，要求整机质保不少于5年，30天内交货安装调试。",
+   "src": "中采网",
+   "url": "https://www.cnebuyer.com/m/view.php?aid=4158",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "咸丰县清坪镇卫生院血透设备116万中标：费森尤斯4008A×4台",
+   "summary": "该项目含单泵4台、双泵1台及水机等配套，中标116万元，单泵机采用江苏费森尤斯4008A，单价12.5万元。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261211_27866567.htm",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "吉林大学第一医院血透机中标52.5万：费森尤斯4008S V10×5台",
+   "summary": "第三次招标由长春市沛实医疗器械中标，费森尤斯4008 S Version V10，5台，单价10.5万元。",
+   "src": "中国政府采购网",
+   "url": "http://api.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261211_27863595.htm",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "宜宾市第五人民医院血透机/血滤机（第二批）180.6万成交",
+   "summary": "由宜宾市金盾科技有限公司成交，总价180.601万元，涉及血液透析机与血液透析滤过机。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261211_27865540.htm",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "安徽县域医共体血透机项目换中标人：山外山递补，金额688.7万",
+   "summary": "原中标人放弃资格，重庆山外山血液净化技术股份有限公司递补，中标金额688.7万元。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gzgg/202612/t20261211_27859436.htm",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "黄石市中医医院血液透析用制水设备竞谈成交：武汉柯瑞迪",
+   "summary": "12月10日竞争性谈判，成交单位为武汉柯瑞迪医疗用品有限公司，要求30天内交付安装，整机质保不少于5年。",
+   "src": "剑鱼标讯",
+   "url": "https://hubei.jianyu360.cn/jybx/20261211_261210113804296.html",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "芜湖市中医医院血透中心供水系统改造三次招标成交31.2万",
+   "summary": "前两次终止后，上海晨菲水务以31.2万元成交，内容为屋顶水箱变频增压供水设备。",
+   "src": "安徽省招标投标信息网",
+   "url": "https://www.ahtba.org.cn/site/trade/affiche/detail/00047465-f502-11f1-b7f6-00163e1f3e9b",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "研究进展",
+   "region": "中国大陆",
+   "title": "陕西麦科奥特MT1013治疗透析继发甲旁亢III期数据库锁定",
+   "summary": "该III期试验在107家中心入组435例维持性血透患者，对照西那卡塞，下一步揭盲；目前未公布疗效数据，也不是获批。",
+   "src": "NovaPharmaNews",
+   "url": "https://novapharmanews.com/apac/news/mt1013-phase-3-database-lock-435",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "阿根廷布宜诺斯艾利斯省透析中心资金告急，1.14万患者治疗受威胁",
+   "summary": "地区透析协会警告，拖欠付款和费率未调整使中心难以持续运营，主要支付方覆盖77%的患者。",
+   "src": "El Ciudadano de Luján",
+   "url": "https://elciudadanodelujan.com.ar/?p=12755",
+   "added": "2026-12-14"
   }
  ]
 }
