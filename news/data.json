@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
-  {
-   "date": "2026-10-17",
-   "cat": "维修案例",
-   "region": "日本",
-   "title": "日本透析工程师回忆：日机装 DBB-22B 打开除水开关后透析液压力猛降至负压报警",
-   "summary": "日本诊所工程师在博客中回忆旧款日机装 DBB-22B：开除水开关后透析液压力表打到负压并报警，查水路无泄漏，最后用空气走管路发现脱气腔里的不锈钢浮子穿孔下沉，导致排气阀常开、透析液被抽走。32 年里只遇到过这一次。",
-   "src": "透析工程师博客「メイツの日記」",
-   "url": "http://mates.blog.shinobi.jp/%E8%87%A8%E5%BA%8A%E5%B7%A5%E5%AD%A6%E6%8A%80%E5%A3%AB/",
-   "added": "2026-10-18"
-  },
   {
    "date": "2026-10-18",
    "cat": "行业动态",
@@ -19,16 +9,6 @@
    "summary": "林口长庚绿色透析团队介绍，医院已对血液透析与腹膜透析做碳盘查并经第三方 ISO 认证，主席张智翔表示，盘查是临床推动绿色医疗的依据，希望实现病人、医院与环境“三赢”。",
    "src": "联合报 元气周报",
    "url": "https://vip.udn.com/vip/story/123663/9819192?from=vipudn_xyz_subcate&present_date=2026-10-18",
-   "added": "2026-10-18"
-  },
-  {
-   "date": "2026-10-17",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "新泰市人民医院招标血透机 10 台+血透水处理机 1 台，预算 250 万元",
-   "summary": "新泰市紧密型医共体设备项目，公开招标，不接受进口产品；合同签订后 15 个工作日内供货安装调试，投标截止 2026 年 11 月 10 日 09:00。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261017_27513575.htm",
    "added": "2026-10-18"
   },
   {
@@ -5080,6 +5060,156 @@
    "src": "Tender Impulse",
    "url": "https://tenderimpulse.com/government-tenders/vietnam/maintenance-cleaning-and-disinfection-services-for-reverse-osmosis-water-filtrat-17274114",
    "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "上海市第七人民医院血液透析用水处理系统签约：上海万汀 TCH-ROII/3，90.5万元",
+   "summary": "合同于12月15日公告，供应商为上海万汀医疗器械，型号 TCH-ROII/3，单价90.5万元，公开招标方式采购。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261215_657290845.html",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "南京县域医共体血透机项目：中标结果被认定无效，山外山 SWS-6000A 19台改判中标",
+   "summary": "投诉认定原中标产品（德朗 DORA-6000R3）有两项指标不满足招标要求，原结果作废；评审第二名重庆山外山以144.4万元中标19台 SWS-6000A。",
+   "src": "信网",
+   "url": "https://www.qdxin.cn/xin/2026/399584.html",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "十堰茅箭区人民医院透析制水设备维修维保询价成交：6.137万元/三年",
+   "summary": "该院血透制水设备三年维修维保项目公开询价，湖北奋辉商贸成交，价格6.137万元，为期三年。",
+   "src": "茅箭区人民医院",
+   "url": "https://www.mjqrmyy.com/news_detail/587.html",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "丹东市第一医院竞争性谈判采购医用反渗透纯水机，预算20万元",
+   "summary": "项目为竞争性谈判，预算20万元，12月23日开标，要求供应商派技术人员现场讲解。",
+   "src": "丹东市第一医院",
+   "url": "https://www.dandongfirsthospital.cn/e/action/ShowInfo.php?classid=1&id=3186",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "哈密伊州区人民医院竞价采购血透制水设备，控制价40万元，要求符合 YY 0572-2015",
+   "summary": "要求产水细菌≤1 CFU/ml、内毒素≤0.125 EU/ml，12月18日报价截止，成交后限期安装调试。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261215_657652156.html",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "希腊埃夫罗斯大学医院招标透析室反渗透水处理系统，估值23.4万欧元",
+   "summary": "项目位于亚历山德鲁波利斯，工期6个月，投标截止2027年1月11日。",
+   "src": "Tendly",
+   "url": "https://tendly.eu/en/tender/1615243576-tender-11-2026-for-selection-of-contractor-for-supply-of-reverse-osmosis-water-treatment-system-for-artificial-kidney-unit",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "墨西哥普埃布拉：外包血透供应商缺耗材，380名患者转至11家私立诊所",
+   "summary": "供应商 Zdenko 供货出问题引发患者抗议，州卫生厅称本州无自有血透服务，暂由私立诊所三班制承接。",
+   "src": "Quadratin Puebla",
+   "url": "https://puebla.quadratin.com.mx/gobierno/admite-salud-fallas-en-hemodialisis-380-van-a-clinicas-privadas/",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "澳新登记数据：起始即减少透析频次（每周少于3次）与更高死亡风险相关",
+   "summary": "基于 ANZDATA 5.3万例患者（2004～2023），起始减频透析比例由3%升至11%，全因死亡风险高于每周3次。发表于 Kidney360。",
+   "src": "Healio",
+   "url": "https://www.healio.com/news/nephrology/20261216/incremental-hemodialysis-tied-to-greater-mortality-risks",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "CorMedix 与大型 Medicare Advantage 机构达成协议：2027年1月起 DefenCath 单独付费",
+   "summary": "该导管封管液将在该保险方案下对部分透析机构单独报销，不再并入 ESRD PPS 打包支付。",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420533/0/en/cormedix-therapeutics-announces-novel-agreement-with-medicare-advantage-provider-establishing-separate-payment-reimbursement-for-defencath-beginning-january-2027.html",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "日本肾脏学会时隔12年修订CKD饮食标准：不再一律限钾，透析患者不在适用范围",
+   "summary": "2026年版放宽蛋白质摄入基准、新增蔬果章节并强调个体化，同时新设肾移植患者标准；血液/腹膜透析患者不属本标准对象。",
+   "src": "PLAIN NOW",
+   "url": "https://plain-now.com/articles/6609",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日机装透析用剂（A剂）免造粒制造法获石川县知事奖",
+   "summary": "该方法把粉末原料直接装填容器、省去造粒，通过控制氯化镁干燥度保证装填精度和葡萄糖稳定性，金泽工厂2025年起量产。",
+   "src": "PR TIMES / Infoseek",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000137_000017014/",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "政策与招采",
+   "region": "日本",
+   "title": "自民党议员会议听取肾衰竭缓和医疗推进进展，透析医学会培训资料拟明年2月审批",
+   "summary": "会议在12月14日召开，听取肾衰竭患者缓和医疗综合推进项目的进度。",
+   "src": "MEDIFAX",
+   "url": "https://mf.jiho.jp/article/272426",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "旗山医院血液透析服务通过碳足迹第三方查证：每人次约13.77公斤CO2e",
+   "summary": "按ISO 14067盘查2025年数据，原料阶段约6.9、服务阶段约6.3、废弃物阶段约0.54公斤CO2e。",
+   "src": "视传媒",
+   "url": "https://media.posu.tw/uninews_view.php?lang=TS&new_sn=153145",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "医界倡议灾前72小时部署透析韧性，台湾腹膜透析仅占7.4%",
+   "summary": "花莲慈济医院拟以透析室为气候韧性示范；2023年台湾透析患者89,551人，腹透6,594人。",
+   "src": "经济日报",
+   "url": "https://money.udn.com/money/story/7307/9937604",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "居家腹膜透析塑料废弃物每年恐逾1000吨，医福会建议借配送路线回收",
+   "summary": "估算每名腹透患者年产约250公斤塑料垃圾，现多当一般垃圾焚烧。",
+   "src": "nlap",
+   "url": "https://nlap.news/zh/articles/n373/",
+   "added": "2026-12-17"
   }
  ]
 }
