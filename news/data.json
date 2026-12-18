@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
-  {
-   "date": "2026-10-18",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "联合报：林口长庚完成全台首次血透、腹透碳足迹盘查并通过第三方 ISO 认证",
-   "summary": "林口长庚绿色透析团队介绍，医院已对血液透析与腹膜透析做碳盘查并经第三方 ISO 认证，主席张智翔表示，盘查是临床推动绿色医疗的依据，希望实现病人、医院与环境“三赢”。",
-   "src": "联合报 元气周报",
-   "url": "https://vip.udn.com/vip/story/123663/9819192?from=vipudn_xyz_subcate&present_date=2026-10-18",
-   "added": "2026-10-18"
-  },
   {
    "date": "2026-10-19",
    "cat": "行业动态",
@@ -29,16 +19,6 @@
    "summary": "北达科他州格兰德福克斯7家关联医疗及商业实体于10月16日分别提交第11章破产申请，涉及透析业务。",
    "src": "Valley News Live",
    "url": "https://www.valleynewslive.com/2026/10/19/grand-forks-clinic-affiliated-dialysis-companies-file-bankruptcy/",
-   "added": "2026-10-20"
-  },
-  {
-   "date": "2026-10-18",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "前瞻：静脉用upacicalcet治疗血透继发甲旁亢III期结果将于ASN公布",
-   "summary": "PATH-1/PATH-2两项III期安慰剂对照试验结果将于10月23日以晚期突破口头报告发布，该药在透析过程中给药可保证服药依从。",
-   "src": "MedBulletins",
-   "url": "https://boletinesmedicos.com/en/nephrology/2026-10-18-viene.html",
    "added": "2026-10-20"
   },
   {
@@ -5210,6 +5190,146 @@
    "src": "nlap",
    "url": "https://nlap.news/zh/articles/n373/",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo血透机被FDA列为I类召回：电源线接口过热、可能冒烟起火",
+   "summary": "Outset Medical召回Tablo血透系统及部分TabloCart预过滤抽屉和电源线，电源线与插口连接处可能过热，出现烧焦味、火花并可能断电中断治疗。FDA通告未给出具体补救方案，建议按序列号核对并联系厂家。",
+   "src": "RecallWeekly（转自FDA）",
+   "url": "https://recallweekly.com/recalls/FDA-Device/Z-0648-2027",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo血透机另一项I类召回：软件未计热消毒次数、RO膜无更换周期",
+   "summary": "4.10版软件可能不把化学消毒中的热消毒循环计入，导致滤器使用超期才提示更换；RO膜无固定更换间隔，坏了才报警；部分内部管接头密封不当，日久可能硬化变形。",
+   "src": "RecallWeekly（转自FDA）",
+   "url": "https://recallweekly.com/recalls/FDA-Device/Z-0676-2027",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA早期预警：NxStage VersiHD触屏上的治疗流速可能自行变化",
+   "summary": "所有VersiHD及GuideMe机型均涉及：用户查看或调整参数时，触屏误触导致流速设置改变，治疗前或治疗中被发现。厂家未能复现，也未报告相关严重伤害或死亡。",
+   "src": "The Medical Gazette",
+   "url": "https://themedicalgazette.com/article/fda-early-warning-touchscreen-of-nxstage-versihd-devices-1225/",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun召回11批B3低容量血路管：粘接管接头漏血，22起严重伤害报告",
+   "summary": "FDA 12月14日通告，涉及B3-3632M3705与B3-4630M4705，肝素线接头最易漏血，约2.5万件已分发，最大失血70 mL，无死亡。这是该公司10月以来第二次血路管召回。",
+   "src": "Medicaid Monitor / FDA",
+   "url": "https://medicaidmonitor.org/articles/6c2424b0-7ccf-475d-a8a1-351d9356496f",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "中日新闻：透析施设氯气事故，4成药剂相邻存放，检测器安装率不足2%",
+   "summary": "学会调查显示问题集中在药剂罐位置与补充频率：约四成机构把不同药剂放在相邻位置，设置氯气检测器的机构不到2%。",
+   "src": "东京新闻",
+   "url": "https://www.tokyo-np.co.jp/article/533688",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "日韩台三国肾脏学会在台北TSN 2026年会签署合作备忘录",
+   "summary": "日本透析医学会、台湾肾脏医学会与韩国肾脏学会在12月5-6日会上举行联合政策论坛，并签署备忘录以扩大学术交流和联合研究。",
+   "src": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34215",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "台大团队：光电监测透析废液结合机器学习，实时估算尿毒素清除率",
+   "summary": "系统接在血透机废液端，不抽血，估算尿素氮、肌酐、尿酸、β2微球蛋白、磷等清除率；9名患者60次透析验证，尿素氮R²达0.974，仍处原型与临床先导阶段。",
+   "src": "国家新创奖",
+   "url": "https://innoaward.taiwan-healthcare.org/faq_detail.php?REFDOCID=0tq60y0udz9dqml5&REFDOCTYPID=",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "政策与招采",
+   "region": "台湾",
+   "title": "台北荣总新竹分院血液透析机租赁案（含保养与透析信息系统），预算147万元新台币",
+   "summary": "12月17日公告，最低标，公开取得报价；12月23日截止投标，24日开标。含机器租赁、保养、透析资讯系统嫁接与维护。",
+   "src": "ACE台湾招标采购网",
+   "url": "https://acebidx.com/zh-TW/docs/tender/id/6d2d550f-d65c-4a5a-9160-65c4d1ddafb3",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "郑州市第三人民医院招标血液透析用水设备：预算95万元、限价83万元",
+   "summary": "采购1套，要求第二类医疗器械注册证、不接受进口产品，整机质保不少于5年，含安装检测培训；2027年1月7日投标截止。",
+   "src": "河南省招标投标协会",
+   "url": "https://hnzbcg.cn/zhaobiao/904534.html",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "辉县市中医院透析室反渗透膜堵塞，询价更换高脱盐低压膜元件，预算2.7万元",
+   "summary": "需更换适配现有水处理设备的RO膜并冲洗、调试、水质检测，质保2年；12月22日询价开启。属公开的透析水处理故障维修采购实例。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-658005183.html",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "清远市清城区人民医院血透室水处理系统加装一套树脂罐，征集供应商",
+   "summary": "要求玻璃钢树脂罐配机械式软化多路阀，至少填充400L软化树脂，含盐桶管路安装调试；12月24日截止报名。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261217_658460070.html",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "佛山高明区人民医院血透设备与血透滤过设备二次招标，威高均中标",
+   "summary": "血液透析设备预算11万元、中标10.5万元；血液透析滤过设备预算37万元、中标35万元，均为山东威高，3家投标。",
+   "src": "广东远东招标代理",
+   "url": "http://www.gdydzb.com/Bulletins/Detail?id=33047",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "德国：2027年起居家透析启动期加成上调2.2%，另加10%",
+   "summary": "德国医保评价委员会调整头52周居家透析EBM加成（GOP 40845-40847），因2024年约定的资金量尚未用尽。德国肾科医师协会表示欢迎。",
+   "src": "德国肾科医师协会DN",
+   "url": "https://www.dnev.de/aktuelles/presse/pressemitteilung-heimdialyse-staerken/",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "加沙：透析装置清洗消毒用柠檬酸液中央库存耗尽，683名患者受影响",
+   "summary": "加沙卫生部12月16日称中央仓库已空，医院库存仅够约14天，呼吁紧急补给；联合国此前也提醒燃料和零件短缺威胁透析连续性。",
+   "src": "Libnanews",
+   "url": "https://en.libnanews.com/in-gaza-a-dialysis-product-is-missing-for-683-patients-according-to-health-authorities",
+   "added": "2026-12-18"
   }
  ]
 }
