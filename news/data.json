@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
-  {
-   "date": "2026-10-19",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "费森尤斯在ASN肾脏周公布5008X高容量HDF数据",
-   "summary": "费森尤斯称，美国超过1万次5008X CAREsystem的高容量血液透析滤过治疗中，74%达到23升以上的对流剂量目标。另有GLP-1激动剂与维持性血透死亡率的靶试验模拟研究将于10月22日壁报展示。",
-   "src": "PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/fresenius-medical-care-presents-new-evidence-and-innovations-advancing-kidney-care-at-asn-kidney-week-2026-302912336.html",
-   "added": "2026-10-20"
-  },
-  {
-   "date": "2026-10-19",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "美国格兰德福克斯诊所及关联透析公司申请破产保护",
-   "summary": "北达科他州格兰德福克斯7家关联医疗及商业实体于10月16日分别提交第11章破产申请，涉及透析业务。",
-   "src": "Valley News Live",
-   "url": "https://www.valleynewslive.com/2026/10/19/grand-forks-clinic-affiliated-dialysis-companies-file-bankruptcy/",
-   "added": "2026-10-20"
-  },
   {
    "date": "2026-10-20",
    "cat": "政策与招采",
@@ -49,26 +29,6 @@
    "summary": "湖南核康医疗中标，含费森尤斯 4008A（单价约10.6万元）18台、5008S 2台及启诚 ME4-2000 水处理1套（约43.8万元）。",
    "src": "湖南怀化公共资源交易中心",
    "url": "https://ggzy.huaihua.gov.cn/ggzyjyzx/c116113/202610/ce086dfd1a4a405bb7e1a94b1d6eb235.shtml",
-   "added": "2026-10-21"
-  },
-  {
-   "date": "2026-10-19",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "厦门血液透析系统统招分签中标357万元：德朗 DORA-6000S1 血滤机",
-   "summary": "厦门市医用设备集中采购专班二次招标结果，德朗 DORA-6000S1 单价8.5万元，多包合计数十台。",
-   "src": "十环招标网",
-   "url": "https://bid.10huan.com/2026/zb/1019/zb1792391461348208.html",
-   "added": "2026-10-21"
-  },
-  {
-   "date": "2026-10-19",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "故城县辛庄中心卫生院重新招标：透析机5台+配套20台机位水处理设备",
-   "summary": "预算80.5万元，含透析机5台、血滤机1台、满足20台透析机的制水水机1台，开标11月10日。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-7578795e3838bc6e571fe04b4aadb84c/",
    "added": "2026-10-21"
   },
   {
@@ -5330,6 +5290,146 @@
    "src": "Libnanews",
    "url": "https://en.libnanews.com/in-gaza-a-dialysis-product-is-missing-for-683-patients-according-to-health-authorities",
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo血透系统两项纠正被FDA列为I类召回：超滤器、反渗膜与接头问题",
+   "summary": "FDA于12月16日将Tablo血透系统的纠正措施定为最严重的I类召回，涉及约5412台主机：软件4.10未计入化学消毒中的热消毒次数，导致超滤器可能超期使用；反渗膜无明确使用寿命。可能引发感染、热原反应或漏透。",
+   "src": "MedicalDaily / FDA",
+   "url": "https://www.medicaldaily.com/tablo-dialysis-class-i-recall-5412-consoles-482529",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Tablo主机及预过滤抽屉电源线接口可能过热，FDA定为I类召回",
+   "summary": "Outset的Tablo主机与TabloCart电源线（PN-0005746、PN-0008460）与电源接口处可能过热，出现焦味、冒烟甚至起火，也可能突然断电中断治疗。截至11月10日未报告严重伤亡，FDA建议每次使用前检查电源线。",
+   "src": "FDA召回数据库",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223623",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA对NxStage VersiHD发布早期警示：触摸屏可能自行更改治疗流速设置",
+   "summary": "NxStage反馈VersiHD及GuideMe版循环机触摸屏出现未经用户操作而改变流速的情况，厂家尚未能复现。FDA提示用户加强监测并锁屏，屏幕不手动锁定时60秒后自动锁定。",
+   "src": "FDA早期警示",
+   "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/436d01c",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun召回11批B3低容量血路管：管路粘接处漏血，已有22例严重伤害",
+   "summary": "召回涉及无滴壶的两种型号共11批，管路泵段粘接处可能漏血，已收到21起投诉、22例失血相关严重伤害，无死亡报告。",
+   "src": "MedicalDaily / FDA",
+   "url": "https://www.medicaldaily.com/b-braun-dialysis-bloodline-recall-22-injuries-482454",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "金泽西医院首次接待台湾透析患者旅游团，上午观光下午透析",
+   "summary": "19名台湾旅客（35～87岁）在金泽西医院接受透析，配有口译常驻。该院近年大力开展旅行透析，今年已接待约40人，台湾同类旅游需求在扩大。",
+   "src": "北陆中日新闻 / 北国新闻",
+   "url": "https://www.chunichi.co.jp/article/1353866",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台湾肾脏医学会年会期间，日本、韩国、台湾肾脏学会签署学术交流合作备忘录",
+   "summary": "韩国肾脏学会在12月5～6日于台北举行的TSN 2026期间举办联合政策论坛，JSDT、TSN与KSN三方会长签署备忘录，扩大学术交流与联合研究。",
+   "src": "Korea Biomedical Review",
+   "url": "http://www.koreabiomed.com/news/articleView.html?idxno=34215",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "元气网：高容量血液透析过滤可能改善不宁腿与皮肤搔痒，需瘘管与心血管条件允许",
+   "summary": "医师引述NEJM随机试验，高容量HDF死亡率约降23%；每次4小时总对流量需至少23公升，对设备精准控制超滤、补液以及补充液水质与无菌要求较高。",
+   "src": "元气网（联合报系）",
+   "url": "https://health.udn.com/health/story/5975/9945411?from=udn-indexnewnews_ch1005",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "天门市第一人民医院血透水处理系统中标：贝朗RO Dia II 3600，188万元",
+   "summary": "成交供应商为人福医药天门有限公司，品牌贝朗，型号RO Dia II 3600，1套，单价188万元。",
+   "src": "十环招标网",
+   "url": "https://bid.10huan.com/2026/zb/1217/zb1797496391374824.html",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "盘锦市中心医院血液透析水处理设备成交：启诚（武汉启诚）",
+   "summary": "成交方为武汉启诚生物技术有限公司，品牌启诚，两种型号（Ⅱ、Ⅲ型）；金额在公告中被打码。",
+   "src": "中采购",
+   "url": "https://www.zhongcaigou.com/searchDetail/1797507015670-84269.html",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "扬州市中医院文昌路院区血透水处理设备招标，预算49万元",
+   "summary": "公开招标，预算49万元，12月25日开标。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261218_658759926.html",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "天津滨海新区传染病医院采购血透用水处理设备耗材，预算17.3万元",
+   "summary": "公开招标一批水处理耗材，预算173,280元，2027年1月7日开标，不接受进口产品。",
+   "src": "招标与采购信息网",
+   "url": "http://www.china-zbycg.com/guest/info/4/778/768.html",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "兴县人民医院血透设备及水处理设备维修保养项目中标，年费53.5万元",
+   "summary": "山西信合美顺商贸有限公司以53.5万元/年中标，涵盖血透机与水处理设备的维保。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261218_27911554.htm",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "山西省人民医院血透机中标449.5万元：贝朗11台+山外山SWS-6000S 10台",
+   "summary": "中标方国药山西；贝朗710300T单价17.5万元，山外山SWS-6000S单价25.7万元。",
+   "src": "投标客 / 中国政府采购网",
+   "url": "https://www.toubiaoke.cn/notice/2026/12/17/20134.html",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "新密市中医院血透机采购中标134万元",
+   "summary": "郑州珍可时商贸有限公司中标，质保5年，合同签订后30日内交货。",
+   "src": "河南省招标投标协会",
+   "url": "https://hnzbcg.cn/zhaobiao/904440.html",
+   "added": "2026-12-19"
   }
  ]
 }
