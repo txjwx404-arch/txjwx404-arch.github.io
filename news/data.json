@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
-  {
-   "date": "2026-10-20",
-   "cat": "政策与招采",
-   "region": "全球",
-   "title": "美国HHS发布国家肾脏护理计划：放宽透析中心设立门槛、增加竞争",
-   "summary": "HHS 10月20日公布肾脏护理国家计划，主张早期筛查、鼓励创新，并削减开设透析中心的要求以增加市场竞争，可能冲击 DaVita、费森尤斯等龙头。",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/10/20/kidney-care-plan-kennedy",
-   "added": "2026-10-21"
-  },
-  {
-   "date": "2026-10-20",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "ICRAKI试验提前终止：ICU起始间歇血透较连续治疗死亡更多",
-   "summary": "据 NephSpace 周报，ICU 急性肾损伤试验 ICRAKI 因起始间歇性血透组死亡增多而提前终止，差距大小不确定，但方向提示风险。",
-   "src": "NephSpace",
-   "url": "https://nephspace.com/weekly-oct-20/",
-   "added": "2026-10-21"
-  },
-  {
-   "date": "2026-10-20",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "溆浦县第四人民医院血透室设备中标282.8万元：费森尤斯4008A×18、5008S×2",
-   "summary": "湖南核康医疗中标，含费森尤斯 4008A（单价约10.6万元）18台、5008S 2台及启诚 ME4-2000 水处理1套（约43.8万元）。",
-   "src": "湖南怀化公共资源交易中心",
-   "url": "https://ggzy.huaihua.gov.cn/ggzyjyzx/c116113/202610/ce086dfd1a4a405bb7e1a94b1d6eb235.shtml",
-   "added": "2026-10-21"
-  },
-  {
-   "date": "2026-10-20",
-   "cat": "水处理设备",
-   "region": "全球",
-   "title": "英国Northwick Park医院授予Vantive CWP800反渗透水处理系统安装合同",
-   "summary": "Imperial College Healthcare NHS 信托将 CWP800 RO 水处理系统的供货、安装调试合同授予 Vantive，金额28.9万英镑。",
-   "src": "Bidstats",
-   "url": "https://bidstats.uk/tenders/2026/W43/880803926",
-   "added": "2026-10-21"
-  },
   {
    "date": "2026-10-21",
    "cat": "行业动态",
@@ -5430,6 +5390,176 @@
    "src": "河南省招标投标协会",
    "url": "https://hnzbcg.cn/zhaobiao/904440.html",
    "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "大阪公立大学：低白蛋白的透析患者，血锌越低呼吸道感染住院风险越高",
+   "summary": "基于大阪透析并发症研究1652名血透患者5年随访：总体上血锌与感染住院无明确关联，但白蛋白<3.5 g/dL的营养不良者，血锌越高呼吸道感染住院风险越低。提示此类患者值得检测血锌。",
+   "src": "大阪公立大学",
+   "url": "https://www.omu.ac.jp/news/12318",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "罗德控股投资北里大学系初创公司，开发“无需用水”的家庭血液透析装置",
+   "summary": "北里大学衍生企业Physiologas Technologies正在研发不依赖水源的居家血透装置，罗德（乐天）CVC出资并在研讨会上首次公开研究成果。目标是减轻每周3次、每次4小时的通院负担。",
+   "src": "KITASATO PARK",
+   "url": "https://park.kitasato-u.ac.jp/article/Kitasato-Lotte3",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "冲绳名护的超级酒店推出7晚8天“旅行透析套餐”，含诊所透析与免费接送",
+   "summary": "酒店与Affinity诊所合作，把住宿、透析治疗支持和酒店—诊所往返接送打包销售。需先向主治医生咨询，并提供诊疗信息提供书及医保资格确认材料。",
+   "src": "Traicy/Mapion",
+   "url": "https://www.mapion.co.jp/news/local/traicy-20261217385670-all/",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "鹰扬乡肾研究所与弘前大学研发出抑制肾衰竭骨弱化与动脉硬化的候选药物",
+   "summary": "青森县弘前市的研究团队与弘前大学泌尿科合作，成功制备出可抑制肾衰竭相关骨质脆弱和动脉硬化的新候选物质，尚处于研究阶段。",
+   "src": "东奥日报/47NEWS",
+   "url": "https://www.47news.jp/15392381.html",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-19",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "兵库县队列：合并房颤的血透患者使用华法林与更高全因死亡风险相关",
+   "summary": "日本观察性研究中位随访26个月，华法林使用者全因死亡风险更高，INR不达标者尤甚；未见缺血性卒中/TIA显著减少。结果为关联性，不能说明因果。",
+   "src": "Scienmag",
+   "url": "https://scienmag.com/japanese-cohort-associates-warfarin-with-higher-mortality-in-hemodialysis-patients-with-af/",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "《2026台湾肾病年报》：透析年龄标准化发生率6年降12.1%，盛行率年变化首次转负",
+   "summary": "国卫院与台湾肾脏医学会数据显示，台湾透析人数逾9万，年新增约1.2万；标准化发生率由2018年每百万315人降至2023年277人。专家称若再持续2年下降，有望摆脱“洗肾王国”之名。",
+   "src": "联合报/倡议家",
+   "url": "https://ubrand.udn.com/ubrand/story/124681/9926834",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "北医附医专家：腹膜透析是“韧性医疗”，断水断电时可自救，建议离岛偏乡先试行",
+   "summary": "专家指出复合式灾害增多，居家腹透在停水停电时更不受影响，日本已要求偏乡与地震带患者学会腹透；台湾急性肾病学会今年也提出急性腹透建议。",
+   "src": "元气网",
+   "url": "https://health.udn.com/health/story/123161/9948041",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "加纳Korle Bu医院增压泵故障致透析供水中断，当天修复后恢复",
+   "summary": "该院泌尿肾脏中心供水增压泵12月17日凌晨故障，中午前修复并测试后恢复透析，医护连夜清理积压患者。管理层称透析服务长期超负荷。",
+   "src": "The Herald Ghana",
+   "url": "https://theheraldghana.com/korle-bu-restores-dialysis-services-after-booster-pump-breakdown/",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "郑州市第三人民医院血透用水设备公开招标：预算95万元、最高限价83万元",
+   "summary": "采购血透用水设备1套，不接受进口产品，整机原厂质保不少于5年，交货期60日；2027年1月7日开标。",
+   "src": "河南省招标投标协会",
+   "url": "https://www.hnzbcg.cn/zhaobiao/904534.html",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "平潭中医院采购3支8040型RO反渗透膜，最高限价4万元",
+   "summary": "要求芳香聚酰胺卷式膜、膜面积≥37.2㎡、脱盐率≥99%、质保≥1年，需兼容现有膜壳；12月23日截止。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261218_658905468.html",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "凉山州第七人民医院血透水处理耗材（反渗膜、不锈钢膜壳、缓冲桶）二次竞争性谈判，预算5.5万元",
+   "summary": "首次未成交后重新采购，含更换、冲洗调试及配合水质检测，确保透析用水达标；12月18日至22日报名。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261218_658579930.html",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "南方医院赣州医院征集血透水处理系统咨询：产水≥5000L/h，需化学+热消毒",
+   "summary": "要求水质符合YY 0572-2015，质保≥3年，含碳罐、砂罐、软水器等配置报价，并鼓励一备一用方案单独报价。",
+   "src": "赣州市人民医院",
+   "url": "https://gzsrmyy.com/yygg/zbxx/content_33242",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "印度ESIC（Kollam）在GeM发布血透集中式RO水处理装置采购，2027年1月7日截止",
+   "summary": "采购1套血液透析用集中式反渗透净水设备，属印度国家医保机构项目。",
+   "src": "TendersOnTime",
+   "url": "https://www.tendersontime.com/india/details/centralized-ro-water-purification-plant-haemodialysis-v2-qty-1-930a74a/",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-19",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "玻利维亚丘基萨卡卫生局采购血透用便携式反渗透设备，预算4.95万玻币",
+   "summary": "用于三级医院血透水处理，12月23日截止。",
+   "src": "TendersOnTime",
+   "url": "https://www.tendersontime.com/tenders-details/acquisition-portable-reverse-osmosis-equipment-water-treatment-hemodialysis-tertiary-hospital-chuqui-93160e7/",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "联合国人权高专警告：也门塔伊兹两家透析中心因燃料、耗材和人员短缺面临关闭",
+   "summary": "塔伊兹围困与战事加剧，医疗服务受影响，两处透析中心即将停摆。",
+   "src": "联合国新闻",
+   "url": "https://news.un.org/en/story/2026/12/1169020",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "菲律宾PhilHealth将儿童自动化腹膜透析Z套餐试点延长至2027年7月31日",
+   "summary": "年度保障额约76.3万至126.9万比索，覆盖2026年8月1日起一年，设3家试点医院。",
+   "src": "PhilNews/PNA",
+   "url": "https://philnews.ph/2026/12/19/philhealth-z-benefits-children-automated-peritoneal-dialysis-2027-guide",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "DaVita研究：扩展血透(expanded HD)对血清白蛋白影响小、短暂且无临床意义",
+   "summary": "两项海报研究显示白蛋白变化轻微并可恢复，原本低白蛋白的患者恢复速度与常规血透患者相当。",
+   "src": "DaVita Newsroom",
+   "url": "https://davita.com/newsroom/stories/davita-researches-albumin-question-in-expanded-hd/",
+   "added": "2026-12-20"
   }
  ]
 }
