@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
-  {
-   "date": "2026-10-21",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "费森尤斯multiFiltratePRO在美上市：连续肾脏替代治疗获FDA许可",
-   "summary": "费森尤斯宣布其CRRT系统multiFiltratePRO及配套溶液获FDA许可，在美国面向急性肾损伤的ICU患者上市。",
-   "src": "Fresenius Medical Care",
-   "url": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-brings-kidney-care-innovation-to-critical/",
-   "added": "2026-10-22"
-  },
-  {
-   "date": "2026-10-21",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "韩国昌原一血透室14人感染丙肝，当局展开流行病学调查",
-   "summary": "患者13人和职工1人确诊丙肝，已对环境和感染者样本做基因分析，并要求全道透析机构严守手卫生、设备消毒与配药分离。",
-   "src": "亚洲经济/SBS",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008807790",
-   "added": "2026-10-22"
-  },
-  {
-   "date": "2026-10-21",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "和歌山县“透析安心邮件”1917名登记者信息可能泄露",
-   "summary": "因县所用服务企业遭非法访问，登记者姓名与电话可能外泄，知事道歉并提醒警惕冒充县政府的诈骗。",
-   "src": "读卖新闻",
-   "url": "https://www.yomiuri.co.jp/local/kansai/news/20261021-GYO1T00050/",
-   "added": "2026-10-22"
-  },
   {
    "date": "2026-10-22",
    "cat": "行业动态",
@@ -79,16 +49,6 @@
    "summary": "项目需1台可供30台透析机用水的水处理设备，投资约37万元，推荐品牌含康仑、启诚、中洋，服务期30天。",
    "src": "医疗招标网",
    "url": "https://www.yiliaozhaobiao.com/news-84baecd48f5d0e0b880e0dfe6ef9613f/",
-   "added": "2026-10-23"
-  },
-  {
-   "date": "2026-10-21",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "上饶沙溪中心医院血透室设备征集需求：预算248万元",
-   "summary": "拟采购血透机10台、血滤机1台、2吨双级反渗水处理装置及储水罐，水质须符合YY 0572，整机保修不少于3年。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-5a21b9c55196dcdb61893a6d0e05ce7a/",
    "added": "2026-10-23"
   },
   {
@@ -5560,6 +5520,126 @@
    "src": "DaVita Newsroom",
    "url": "https://davita.com/newsroom/stories/davita-researches-albumin-question-in-expanded-hd/",
    "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "南平市血透机集采成交：迈瑞M1-X 10台，总价118万元",
+   "summary": "福建南平市血透机（三次）采购结果公告：华润（南平）医药中标，迈淩M1-X血透机10台，单价11.8万元，合计118万元。",
+   "src": "ggzy.np.gov.cn",
+   "url": "https://ggzy.np.gov.cn/npztb/zfjzcg/009003/20261218/FJS-2001553202612184427895.html",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "宁德市医疗设备集采结果：血透机、血滤机等合计1144.8万元",
+   "summary": "宁德市卫健委2026年医疗设备集中采购（血透机、血滤机、电子胃肠镜）公布结果，总中标金额1144.8万元，分两个采购包。",
+   "src": "ahzb.net",
+   "url": "https://www.ahzb.net/info/china/134568409.html",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "深圳市人民医院公开征集全自动血透浓缩液集中供液系统，预算35万元",
+   "summary": "项目最高限价34.3万元，投标截止2026年12月29日，要求具备医疗器械生产或经营资质。",
+   "src": "szdhit.com",
+   "url": "https://szdhit.com/Zhaobiao-detail-id-19300.html",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "清远市中医院第二次公告血透水处理系统定期消毒服务，机型 Aquaboss RO Dia II 2450",
+   "summary": "要求原厂或原厂授权资质，报名截止12月24日，对象为1台贝朗Aquaboss RO Dia II 2450水处理机。",
+   "src": "yfbzb.com",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261218_658799508.html",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "聊城市退役军人医院血液透析设备二次竞争性磋商，预算58万元",
+   "summary": "项目第二次采购，预算58万元，响应文件2027年1月6日开启。",
+   "src": "ahzb.net",
+   "url": "https://www.ahzb.net/info/china/134594066.html",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "泾县医院二次招标透析液细菌过滤器，适配费森、日机装设备，预算400元/个",
+   "summary": "不要求原装，只需适配费森尤斯、日机装血滤设备；投标截止12月25日。",
+   "src": "ahjxyy.com",
+   "url": "http://ahjxyy.com/yydtxs.asp?newsid=6818",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "菲律宾PhilHealth将儿童自动化腹膜透析Z套餐试点延长至2027年7月31日",
+   "summary": "保险机构延长试点以完善理赔与耗材设备供应机制，并收集更多证据指导推广。",
+   "src": "pna.gov.ph",
+   "url": "https://www.pna.gov.ph/article/philhealth-extends-pilot-coverage-for-childrens-automated-peritoneal-dialysis",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "加纳Korle Bu透析中心超负荷：30台机器满载，120名患者排队",
+   "summary": "该院主透析中心30台机器全部占用，另有50台机器的附属中心需自费；近期还因供水问题影响治疗。",
+   "src": "islandmedia.org",
+   "url": "https://islandmedia.org/korle-bu-dialysis-centre-overwhelmed-as-120-patients-await-treatment",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "韩国议员提出《肾脏病预防与管理法》，透析年费用约19亿美元",
+   "summary": "法案旨在建立国家肾病管理体系，强化预防、早筛与长期照护，以应对透析患者与医保支出增长。",
+   "src": "koreabiomed.com",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34247",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "新西兰患者团体：圣诞出行受限暴露透析产能不足",
+   "summary": "Kidney Health NZ呼吁卫生部门公布并资助国家肾脏替代治疗计划，因各透析单位已满，外地患者难以安排异地透析。",
+   "src": "scoop.co.nz",
+   "url": "https://www.scoop.co.nz/stories/GE2612/S00044/christmas-travel-restrictions-expose-wider-dialysis-capacity-shortage.htm",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "俄罗斯Pharmasynthesis收购腹透液厂商Rester 70%股权",
+   "summary": "Rester年产能超100万包透析液，收购后将升级厂区、提高国产腹膜透析液产量。",
+   "src": "akm.ru",
+   "url": "https://www.akm.ru/eng/news/pharmasynthesis-acquires-70-of-shares-in-rester-company/",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "《临床泌尿器科》刊发综述：AI与ICT在透析医疗中的应用",
+   "summary": "综述指出，AI预后预测模型与实时低血压预测系统已有证据支持，数字健康干预可改善依从性，未来需外部验证与临床落地。",
+   "src": "isho.jp",
+   "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.038523930800131126",
+   "added": "2026-12-21"
   }
  ]
 }
