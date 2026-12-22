@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
-  {
-   "date": "2026-10-22",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "美国HHS发布《国家肾脏护理计划》：推动居家透析与提升竞争",
-   "summary": "HHS推出Kidney Care National Plan，重点包括预防肾衰竭、扩大居家透析、改革透析服务体系和移植体系；Becker's指出计划针对两大透析巨头约74%的市场集中度。",
-   "src": "Fierce Healthcare",
-   "url": "https://www.fiercehealthcare.com/regulatory/hhs-launches-national-kidney-plan-transform-nations-kidney-care",
-   "added": "2026-10-23"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "ASN肾脏周：钾结合剂SZC可减轻血透患者饮食限钾负担",
-   "summary": "一项多中心随机试验显示，血透患者在营养指导基础上加用环硅酸锆钠（SZC），有助缓解日常限钾的负担，结果将在ASN Kidney Week 2026公布。",
-   "src": "MedicalXpress",
-   "url": "https://medicalxpress.com/news/2026-10-potassium-binder-ease-burden-dietary.html",
-   "added": "2026-10-23"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "行业动态",
-   "region": "中国大陆",
-   "title": "山外山透析液过滤器获NMPA三类注册证",
-   "summary": "重庆山外山的透析液过滤器SWS-EF210获首次注册，配套血透装置使用，可滤除透析液中的细菌、内毒素和微粒，使用寿命900小时/160次，有效期至2031年10月。",
-   "src": "中财网",
-   "url": "https://cfi.net.cn/p20261022001472.html",
-   "added": "2026-10-23"
-  },
   {
    "date": "2026-10-23",
    "cat": "水处理设备",
@@ -42,26 +12,6 @@
    "added": "2026-10-23"
   },
   {
-   "date": "2026-10-22",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "盐都燕舞血液透析中心采购水处理机：产水≥1800L/h，约37万元",
-   "summary": "项目需1台可供30台透析机用水的水处理设备，投资约37万元，推荐品牌含康仑、启诚、中洋，服务期30天。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-84baecd48f5d0e0b880e0dfe6ef9613f/",
-   "added": "2026-10-23"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "广东县域医共体设备更新第二批：血液透析用水处理设备列入招标计划",
-   "summary": "广东省卫健委发布采购计划，将血液透析用水处理设备纳入县域医共体设备更新（第二批），采用公开招标，预算未公开。",
-   "src": "环众标讯",
-   "url": "https://bidxun.com/detail/39938704",
-   "added": "2026-10-23"
-  },
-  {
    "date": "2026-10-23",
    "cat": "研究进展",
    "region": "全球",
@@ -69,26 +19,6 @@
    "summary": "V012三期中期分析（前80例）显示，女性植入ATEV者首年平均无导管天数220天，对照内瘘为129天，达到优效终点；功能性通路建立中位1.7个月对5.3个月。",
    "src": "GlobeNewswire",
    "url": "https://www.globenewswire.com/news-release/2026/10/23/3387207/0/en/humacyte-at-asn-kidney-week-phase-3-trial-built-for-women-shows-atev-advantage-over-fistula-getting-patients-off-catheters-months-sooner.html",
-   "added": "2026-10-24"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "费森尤斯任命Shervin Korangy为新任CEO",
-   "summary": "费森尤斯医疗宣布Shervin Korangy出任CEO，称将聚焦创新、扩大服务可及性并推动长期增长。",
-   "src": "Home Dialysis Central",
-   "url": "https://homedialysis.org/news-and-research/news/industry-updates",
-   "added": "2026-10-24"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "费森尤斯multiFiltratePRO在美推出：自动化枸橼酸抗凝CRRT系统",
-   "summary": "该系统获FDA批准并配套两种枸橼酸/氯化钙溶液，面向ICU急性肾损伤患者，集成泵并按Ci-Ca方案自动调速。",
-   "src": "BioSpace",
-   "url": "https://www.biospace.com/press-releases/fresenius-medical-care-brings-kidney-care-innovation-to-critical-care-patients-with-u-s-launch-of-multifiltratepro",
    "added": "2026-10-24"
   },
   {
@@ -192,16 +122,6 @@
    "added": "2026-10-26"
   },
   {
-   "date": "2026-10-22",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "中铁十二局中心医院谈判采购透析用水处理设备及集中供液系统：限价85.2万元",
-   "summary": "该院拟采购血液透析机用水处理设备1套和血液透析集中供液系统1套，最高限价85.2万元，合同后30天内交货。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-3f6dfdb9257073210a34ece0c91593b7/",
-   "added": "2026-10-26"
-  },
-  {
    "date": "2026-10-23",
    "cat": "政策与招采",
    "region": "中国大陆",
@@ -249,26 +169,6 @@
    "summary": "普安县人民医院对血液透析机和血液透析滤过机的全保（全面保修）维保服务经院内挂网采购，已于10月22日定标，供应商信息未公开。",
    "src": "医疗招标网",
    "url": "https://www.yiliaozhaobiao.com/news-bf6251a34a31eefc6a39a4890557d4cf/",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "水处理设备",
-   "region": "全球",
-   "title": "挪威卑尔根医院群招标更换透析用RO水处理装置，估值140万挪威克朗",
-   "summary": "挪威 Sykehusinnkjøp 为 Helse Bergen 公开招标更换透析科反渗透（RO）装置，估值约140万挪威克朗，投标截止11月23日。",
-   "src": "Anbudsregisteret（TED）",
-   "url": "https://anbudsregisteret.no/anbud/730096-2026-norway-laboratory-optical-and-precision-equipments-excl-glasses-ro",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-22",
-   "cat": "政策与招采",
-   "region": "台湾",
-   "title": "台北市立联合医院中兴院区招标连续性血液净化仪，预算140万新台币",
-   "summary": "台北市立联合医院中兴院区肾脏内科公开招标连续性血液净化仪，预算140万元新台币，10月27日截止投标、28日开标，12月24日前交货验收。",
-   "src": "台湾政府电子采购网（acebidx）",
-   "url": "https://acebidx.com/zh-TW/docs/tender/id/aab83b96-5451-4e5a-8d6b-8807fa238f3d",
    "added": "2026-10-26"
   },
   {
@@ -5640,6 +5540,166 @@
    "src": "isho.jp",
    "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.038523930800131126",
    "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun低容量B3血路管召回：11批次渗漏，22例严重伤害",
+   "summary": "FDA发布早期警示：B. Braun召回适用于15–26公斤患者的B3低容量血路管11个批号，粘接处（多在肝素管接口）可能粘合不足而漏血，已报告22例严重伤害、无死亡，单次最大失血约70毫升。",
+   "src": "insights.citeline.com / FDA",
+   "url": "https://pharmadevicenews.com/fda-issues-alert-over-b-braun-b3-dialysis-bloodline-recall-following-22-serious-injuries/",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA将Outset Tablo电源线校正列为I类召回",
+   "summary": "FDA于12月18日将Tablo血透系统电源线连接处过热问题定为最严重的I类召回；设备不下架，但要求每次使用前检查电源线并确保插接到位，目前未报告严重伤害或死亡。",
+   "src": "Goulter Compliance / FDA",
+   "url": "https://compliance.goultergroup.com/sweeps/compliance/2026-12-20/fda-rates-outset-tablo-power-cord-correction-the-most-serious-recall-type",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "日本透析学会首次调查：透析装置清洗药剂补错，725家机构发生氯气事故",
+   "summary": "日本透析医学会等对3371家机构的调查显示，约2成（725家）经历过因误加清洗药液（碱性消毒液与酸性除垢液混合）产生有毒氯气的事故，2024年广岛曾有患者住院。",
+   "src": "47NEWS",
+   "url": "https://47news.jp/15349572.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "AGC强化透析用碳酸氢钠（重曹）大灾害时的稳定供应",
+   "summary": "AGC与运输公司把运输透析剂原料碳酸氢钠的车辆，在全部对象路线上预先登记为“限制排除车辆”，大地震等导致主干道管制时可免重新审批、迅速运送。",
+   "src": "AGC",
+   "url": "https://www.agc.com/news/detail/1212907_2148.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "山口大学PET研究：透析患者心肌血流储备低，死亡风险约4倍",
+   "summary": "对207例透析患者平均随访约4年，48%死亡；心肌血流储备（MFR）较低者死亡风险显著更高，界值约1.59，且与大动脉僵硬、外周动脉阻力两种血管异常独立相关。",
+   "src": "QLifePro",
+   "url": "https://www.qlifepro.com/news/20261221/dialysis-mfr-pet.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-19",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "金泽西病院首次接待台湾透析患者旅游团",
+   "summary": "石川县金泽西病院12月15日首次接收来自台湾的透析患者团体游客，提供旅行透析服务；县内旅行/出差透析医院在增加，但海外团体接待仍属少见。",
+   "src": "中日BIZ",
+   "url": "http://biz.chunichi.co.jp/news/article/10/135139",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "林口长庚为洗腎病友举办一站式预立医疗决定专场",
+   "summary": "林口长庚与基金会合作，配合透析时段，让6组洗腎家庭一天内完成病主法讲解、预立医疗照护咨询与预立医疗决定签署，并针对时间、费用、时机三道门槛。",
+   "src": "tyenews",
+   "url": "https://tyenews.com/2026/12/1443431/",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "2025台湾肾病年报：居家腹膜透析5年存活率近7成，高龄使用率仍低",
+   "summary": "台湾透析人口约9万；腹透1年存活97.9%、5年近7成，但65岁以上仅约5%选用腹透。马偕称新进腹透患者53%优先选自动腹透。",
+   "src": "联合报 / UDN",
+   "url": "https://ubrand.udn.com/ubrand/story/124681/9929910?form=udn_ch2_common3_cate",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "乐生医院成立腹膜透析团队，完善社区肾友照护",
+   "summary": "卫福部乐生医院完成腹透医护培训并建立患者教育与跨院合作机制，配合政府推动居家腹膜透析。",
+   "src": "健康医疗网 / Yahoo",
+   "url": "https://tw.news.yahoo.com/%E8%85%B9%E8%86%9C%E9%80%8F%E6%9E%90%E5%9C%A8%E5%AE%B6%E5%B0%B1%E8%83%BD%E5%81%9A-%E6%A8%82%E7%94%9F%E9%86%AB%E9%99%A2%E7%99%BC%E6%8F%AE%E5%9C%B0%E5%8D%80%E9%86%AB%E9%99%A2%E7%89%B9%E8%89%B2-%E5%AE%8C%E5%96%84%E7%A4%BE%E5%8D%80%E8%85%8E%E5%8F%8B%E7%85%A7%E8%AD%B7%E7%B6%B2-010000293.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "吉林大学第一医院血液透析机采购公开招标，预算99万元",
+   "summary": "吉林大学第一医院发布血液透析机采购公开招标公告，预算99万元，2027年1月13日开标。",
+   "src": "ccgp.gov.cn",
+   "url": "http://ccgp.gov.cn/cggg/zygg/gkzb/202612/t20261221_27917662.htm",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "沈阳大东区前进社区卫生服务中心血透设备中标102.65万元",
+   "summary": "中标品牌含费森尤斯4008Aevo、5008S透析设备及康伦血透水处理系统等，中标商沈阳康润祥商贸。",
+   "src": "ccgp.gov.cn",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261221_27916943.htm",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "万载县人民医院西院血透设备第三次采购成交68.08万元",
+   "summary": "成交品牌为德朗DORA-6000S3（2台，单价11.3万）与DORA-6000R3（6台，单价7.58万），成交商江西骏雁达科技。",
+   "src": "ccgp.gov.cn",
+   "url": "http://api.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261221_27916219.htm",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "开化县人民医院血透水处理系统合同公告：30.16万元",
+   "summary": "杭州之江水处理设备有限公司中标，合同金额30.16万元，30日内到货、再30日内安装完成。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261221_659335588.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "景宁县人民医院血透水处理机项目中标46.8万元",
+   "summary": "宁波中基国际招标代理，杭州得文贸易中标，金额46.8万元。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261221_659361790.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "巨鹿县医院血透水处理设备中标60万元",
+   "summary": "邢台顺洁医疗器械中标，金额60万元，交货期30日历天。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261221_659175535.html",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "凤阳县中医院为康德威KDW-1800水处理机询价更换耗材",
+   "summary": "采购活性炭、树脂、石英砂各1罐（1865罐体）及5支8040反渗膜，限价4万元，12月28日截止。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261221_659243830.html",
+   "added": "2026-12-22"
   }
  ]
 }
