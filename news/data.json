@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
-  {
-   "date": "2026-10-23",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "上海浦东新区血透用制水设备公开招标：最高限价165万元",
-   "summary": "浦东新区卫生财务资产与工程安全事务中心招标1套血透制水设备，预算200万元，11月5日开标，要求30天内交付安装调试。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261023_27547357.htm",
-   "added": "2026-10-23"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "Humacyte人工血管ATEV三期结果：女性透析通路优于动静脉内瘘",
-   "summary": "V012三期中期分析（前80例）显示，女性植入ATEV者首年平均无导管天数220天，对照内瘘为129天，达到优效终点；功能性通路建立中位1.7个月对5.3个月。",
-   "src": "GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/10/23/3387207/0/en/humacyte-at-asn-kidney-week-phase-3-trial-built-for-women-shows-atev-advantage-over-fistula-getting-patients-off-catheters-months-sooner.html",
-   "added": "2026-10-24"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "研究进展",
-   "region": "中国大陆",
-   "title": "翰森制药戈西卡肽用于血透继发性甲旁亢：三期数据发布于ASN",
-   "summary": "戈西卡肽三期及长期安全性研究显示疗效明确，胃肠道不良事件发生率较低，在ASN肾脏周以壁报形式公布。",
-   "src": "翰森制药",
-   "url": "https://www.hspharm.com/news/news-detail-513521.htm",
-   "added": "2026-10-24"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "upacicalcet三期PATH-1/2：血透继发甲旁亢静脉钙敏剂达主要终点",
-   "summary": "Pathalys在ASN肾脏周公布两项三期结果，透析后给药27周，疗效优于安慰剂，并同步发表于JASN；低钙血症发生率较低（0.8%～2%）。",
-   "src": "Pathalys / PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/pathalys-pharma-presents-positive-data-from-pivotal-phase-3-studies-of-upacicalcet-in-featured-oral-presentation-at-asn-kidney-week-2026-302918517.html",
-   "added": "2026-10-25"
-  },
   {
    "date": "2026-10-24",
    "cat": "研究进展",
@@ -52,26 +12,6 @@
    "added": "2026-10-25"
   },
   {
-   "date": "2026-10-23",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "钾结合剂SZC可减轻血透患者饮食限钾负担",
-   "summary": "183例随机试验显示，在营养咨询基础上加用环硅酸锆钠，8周后与限钾饮食相关的生活质量改善更明显。",
-   "src": "News-Medical / ASN",
-   "url": "https://www.news-medical.net/news/20261022/Potassium-binder-helps-dialysis-patients-manage-dietary-restrictions.aspx",
-   "added": "2026-10-25"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "英国SIMPLIFIED试验：大剂量维生素D对透析患者无总体获益",
-   "summary": "剑桥牵头的大型透析试验总体未见益处，仅在非白人患者和男性中有值得关注的信号，研究者呼吁继续研究。",
-   "src": "剑桥大学医院 CUH",
-   "url": "https://www.cuh.nhs.uk/news/calls-dialysis-research-following-results-landmark-uk-trial/",
-   "added": "2026-10-25"
-  },
-  {
    "date": "2026-10-24",
    "cat": "研究进展",
    "region": "日本",
@@ -79,16 +19,6 @@
    "summary": "554例ICU患者随机试验，MAKE90未证明不劣效，死亡HR 1.30，试验提前终止；结论不适用于慢性透析。",
    "src": "Lab Science（日文）",
    "url": "https://lab.main.jp/science/posts/icraki-acute-kidney-injury-initial-dialysis-modality/",
-   "added": "2026-10-25"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "福岛县广野町「ふたば肾・泌尿器科诊所」11月2日开业，设30张透析床",
-   "summary": "由医疗法人杏顺会运营，设人工透析内科、泌尿器科，周一至周五开诊。",
-   "src": "福岛民报",
-   "url": "https://www.minpo.jp/articles/-/257916",
    "added": "2026-10-25"
   },
   {
@@ -109,96 +39,6 @@
    "summary": "浙江淳安县第二人民医院采购1套血透水处理设备，预算与最高限价均为35万元，要求提供医疗器械注册或备案证明，11月13日14:30开标。",
    "src": "中国政府采购网",
    "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261024_27556734.htm",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "通用医疗西安医院谈判采购双级反渗透水处理系统：最高限价35万元",
-   "summary": "通用医疗西安医院采购1套双级反渗透水处理系统，最高限价35万元，采购文件发售至10月27日。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-1e495dc4c710fd04e802e32bf4754ed9/",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "甘南县医共体透析设备中标475万元：威高日机装 DBB-EXA 血透机30台",
-   "summary": "甘南县人民医院医共体共享中心透析设备二次招标结果：中标475万元，含威高日机装 DBB-EXA ESS E 血透机30台（单价14.3万元）和 DBB-EXA S 血滤机2台（单价23万元）。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-110c67af0df1a36a810af7384496d6cb/",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "粤北人民医院血液透析机二次成交89.64万元",
-   "summary": "粤北人民医院血液透析机项目二次采购公布成交结果，成交金额89.64万元，供应商为广州九州通医疗器械有限公司。",
-   "src": "广东远东招标代理",
-   "url": "http://www.gdydzb.com/Bulletins/Detail?id=32602",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "瑞昌市中医医院单泵血透机、双泵血滤机三次成交：山外山26.5万元",
-   "summary": "瑞昌市中医医院单泵血透机与双泵血滤机项目经三次采购成交，供应商为重庆山外山，成交价26.5万元。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261023_27555705.htm",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "铜陵市义安区人民医院血液透析滤过机中标22.38万元：贝朗1台",
-   "summary": "铜陵市义安区人民医院采购血液透析滤过机1台，品牌为贝朗，中标价22.38万元，供应商为安徽天星医疗科技。",
-   "src": "铜陵市公共交易中心",
-   "url": "https://ggzyjyzx.tl.gov.cn/jyxx/003006/003006002/20261023/b0300d7c-266d-4f16-9f66-afc9973ccd4d.html",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "维修案例",
-   "region": "中国大陆",
-   "title": "普安县人民医院血透机、血滤机全保服务采购完成定标",
-   "summary": "普安县人民医院对血液透析机和血液透析滤过机的全保（全面保修）维保服务经院内挂网采购，已于10月22日定标，供应商信息未公开。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-bf6251a34a31eefc6a39a4890557d4cf/",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "政策与招采",
-   "region": "台湾",
-   "title": "乐生医院公开取得报价：洗腎室专用清洁剂，预算60万新台币",
-   "summary": "卫福部乐生医院采购洗腎室专用清洁剂，预算约60万元新台币，履约期2年，11月4日截止投标。",
-   "src": "台湾政府电子采购网（acebidx）",
-   "url": "https://acebidx.com/zh-TW/docs/tender/id/92168d27-cd91-4c5a-9947-1fb2acf684ef",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "蔷琵台风停班：国泰、北医等医院洗腎照常；健保署开放例外就医",
-   "summary": "台风蔷琵来袭当天，风传媒整理显示国泰医院、北医附医洗腎照常。健保署另表示，受灾民众健保卡遗失或损毁可例外就医、重开慢笺。",
-   "src": "风传媒 / 卫福部",
-   "url": "https://www.storm.mg/lifestyle/11175262",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-23",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "台风30号逼近熊本：多家透析诊所调整10月26日透析日程",
-   "summary": "熊本县宇城市等地诊所因台风30号接近，把10月26日的透析改到25日进行，也有诊所暂定照常并提醒视情况变更。事后该台风已减弱为温带低气压。",
-   "src": "うきクリニック",
-   "url": "http://www.uki-clinic.com/%e5%8f%b0%e9%a2%a830%e5%8f%b7%e3%81%ab%e3%82%88%e3%82%8b%e9%80%8f%e6%9e%90%e8%a8%ba%e7%99%82%e6%97%a5%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
    "added": "2026-10-26"
   },
   {
@@ -5700,6 +5540,206 @@
    "src": "乙方宝",
    "url": "https://www.yfbzb.com/inviteBid/detail/20261221_659243830.html",
    "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "贝朗B3低容量透析血路管召回：已报告22例严重伤害",
+   "summary": "贝朗（B. Braun）召回11个批次、适用于15–26公斤患者的B3低容量血透管路，原因是粘接接头可能漏血。FDA已发布早期预警，截至12月8日报告22例严重伤害、无死亡，最大单次失血约70毫升。",
+   "src": "MassDevice",
+   "url": "https://www.massdevice.com/b-braun-recalls-leaking-pediatric-hemodialysis-bloodline-sets",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "NxStage VersiHD居家透析机触摸屏可能自行改变流速，FDA发预警",
+   "summary": "FDA 12月17日就NxStage VersiHD发布早期预警：有报告称触摸屏上的治疗流速设置在无人操作时发生变化。厂家12月3日已致信用户，要求每次使用后立即锁定触摸屏，目前未确认有严重伤害或死亡。",
+   "src": "Medical Daily",
+   "url": "https://www.medicaldaily.com/fda-nxstage-versihd-touchscreen-flow-rate-alert-482663",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA将Outset Tablo电源线过热定为I类召回",
+   "summary": "FDA 12月18日把Outset Tablo血透系统电源线连接处过热的纠正措施列为最严重的I类召回，涉及透明头和灰头两种电源线。临床要求每次治疗前检查电源线，连接处发热则不得使用。",
+   "src": "TML",
+   "url": "https://tml.news/stories/fda-class-one-outset-tablo-power-cord-overheating/",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "Outset对Tablo全线更换滤器与反渗膜、检查内部接头",
+   "summary": "Outset通知所有Tablo主机：软件4.10版未计入部分热消毒循环，超滤器可能超期使用；反渗膜此前没有固定更换周期，今后改为每年更换；部分内部接头密封件用错，可能硬化漏液。厂家称这些问题可能导致血流感染或发热反应。",
+   "src": "OpenClassActions",
+   "url": "https://openclassactions.com/recalls/outset-tablo-filter-membrane-correction.php",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "NxStage DELFLEX腹膜透析液因包装袋渗漏风险被FDA列为II类召回",
+   "summary": "NxStage 12月16日公布DELFLEX腹透液（2.5%葡萄糖，低镁低钙）召回，主袋可能有微孔渗漏而影响无菌，在美国全国分销，批次自11月13日起。",
+   "src": "FederalFeed（转载FDA）",
+   "url": "https://federalfeed.com/nxstage-medical-issues-drug-recall-for-peritoneal-dialysis-solution",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "日本学会首次调查：透析装置清洗事故多发，补液失误曾产生有毒气体",
+   "summary": "据日刊药业/MTJ报道，日本学会首次对透析装置清洗环节开展事故调查，发现多起事故，其中因清洗液补充失误产生有毒气体的案例受到关注。详细数据需登录原文。",
+   "src": "日刊药业 MTJ",
+   "url": "https://nk.jiho.jp/adtext/307738",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "兵库医科大：新标准AWGS2025判定的肌少症使老年血透患者死亡风险约升2.3倍",
+   "summary": "在THRIVE-D队列403例65岁以上门诊血透患者中，按AWGS2025诊断为肌少症者死亡风险约为无肌少症者的2.3倍，低身体功能单独也显著增加风险。",
+   "src": "QLifePro",
+   "url": "https://www.qlifepro.com/news/20261222/awgs2025.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "召回与安全警示",
+   "region": "台湾",
+   "title": "新北诊所洗肾机警报被忽略致患者失血死亡，护理师判刑6个月",
+   "summary": "新北地院认定护理师在血透机静脉压过低报警时未检查导管接头便解除警报重启，患者管路脱落大量失血死亡，以过失致死判刑6个月，可易科罚金，可上诉。",
+   "src": "东森新闻/中央社",
+   "url": "https://news.ebc.net.tw/news/society/586960",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "林口长庚为透析病友办一站式预立医疗决定专场",
+   "summary": "林口长庚配合透析时段，让未满65岁病友及家属一天内完成病主法讲解、ACP咨商与AD签署，已协助6组家庭，强调签署不等于放弃透析。",
+   "src": "Yahoo奇摩/自由时报",
+   "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%8F%A3%E9%95%B7%E5%BA%9A%E6%89%93%E9%80%A0-%E7%AB%99%E5%BC%8F-%E9%A0%90%E7%AB%8B%E9%86%AB%E7%99%82%E8%AB%AE%E5%95%86-%E9%BC%93%E5%8B%B5%E8%85%8E%E5%8F%8B%E7%B0%BD%E9%A0%90%E7%AB%8B%E9%86%AB%E7%99%82%E6%B1%BA%E5%AE%9A-021746473.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "西北大学第一医院血透制水设备129.5万元中标，康德威GYKDW-MH Max 2",
+   "summary": "陕西星赛新材中标，品牌康德威，型号GYKDW-MH Max 2，1套，金额129.5万元，综合得分94.76。",
+   "src": "陕西省政府采购网",
+   "url": "https://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2026/8a69c811a27c933301a29cfafbf72cc3.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "广东县域医共体设备更新：科尔顿Y-3000血透水处理设备36.5万元中标",
+   "summary": "广东省县域医共体第二批血液透析用水处理设备项目，湖南科尔顿水务以单套36.5万元中标，型号Kertone Y-3000。",
+   "src": "智料标讯",
+   "url": "https://gd.zhiliaobiaoxun.com/article/124770538",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "哈密伊州区人民医院血透制水设备36.2万元成交，启诚ME4-1000",
+   "summary": "新疆璟琦盛商贸以36.2万元成交，品牌启诚，型号ME4-1000，1台。",
+   "src": "智料标讯",
+   "url": "https://xj.zhiliaobiaoxun.com/article/124954771",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "枞阳县中医院15台威高日机装血透机153万元中标",
+   "summary": "安徽丰原铜陵医药中标，品牌威高日机装，型号DBB-EXA ESS A，15台，单价10.2万元，合计153万元。",
+   "src": "铜陵市公共资源交易中心",
+   "url": "https://ggzyjyzx.tl.gov.cn/jyxx/003002/003002004/20261221/d9d6975d-0663-4d49-9844-6f4b94e24f5e.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "连山县医共体3台费森尤斯4008S透析机50.94万元中标",
+   "summary": "广州铭创进出口中标，品牌费森尤斯，型号4008S Version V10，3套，单价16.98万元。",
+   "src": "中国招标服务网",
+   "url": "https://china-zbservice.com/jieguo/t20261221_27915318.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "天津市第三中心医院血液透析滤过机招标，预算175万元",
+   "summary": "东丽院区采购5台血透滤过机，最高限价175万元，2027年1月13日开标，中标方须在通知后15日内送货安装。",
+   "src": "中采网",
+   "url": "https://www.cnebuyer.com/com/20265889.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "杭州富阳区一院招标18台血透/血滤设备，预算184万元",
+   "summary": "采购单泵血透机10台、双泵血滤机4台，预算184万元，2027年1月7日截标。",
+   "src": "东方财富网",
+   "url": "https://caifuhao.eastmoney.com/news/20261220183425327513000",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "行业动态",
+   "region": "中国大陆",
+   "title": "杭州团队家用血透样机通过验收，探索透析液再生",
+   "summary": "培福生科技基于透析液再生技术的家用血透设备原型机通过验收，目标是净化后循环使用透析液，降低对大体量水处理的依赖；仍处于初步可行性验证阶段。",
+   "src": "大众财经网",
+   "url": "https://www.dzcjw.com/health/2026/1221/221480.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "西班牙加的斯：血透服务商破产，安达卢西亚启动应急计划",
+   "summary": "Hemodialisis Linense进入债权人程序并多次违约，当地卫生部门启动应急计划，在拉利内亚医院腾出空间，由公立体系接手保障患者。",
+   "src": "Europa Press",
+   "url": "https://www.europapress.es/esandalucia/cadiz/noticia-junta-activa-plan-contingencia-garantizar-hemodialisis-campo-gibraltar-cadiz-20261222193800.html",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "委内瑞拉El Tigre透析中心反渗透装置再度故障，约30名患者治疗受阻",
+   "summary": "该中心反渗透水处理装置12月22日再次停机，多数患者自上周四起未透析，需等待从邻州赶来的技术员，当地没有备用方案。",
+   "src": "El Tiempo",
+   "url": "https://eltiempove.com/averia-en-planta-de-osmosis-amenaza-con-suspender-dialisis-en-el-tigre/",
+   "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "全球",
+   "title": "印尼BPJS局长呼吁医院推行血透三班制",
+   "summary": "约1200家合作血透中心中仅约12%实行三班制，BPJS希望通过排班优化缓解排队，同时不缩短治疗时间。",
+   "src": "Detik News",
+   "url": "https://news.detik.com/berita/d-8808095/perluas-akses-cuci-darah-dirut-bpjs-kesehatan-dorong-3-shift-pelayanan",
+   "added": "2026-12-23"
   }
  ]
 }
