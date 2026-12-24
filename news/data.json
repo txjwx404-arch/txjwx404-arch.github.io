@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
-  {
-   "date": "2026-10-24",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "RENEW-HD：便携式血透设备研究数据公布",
-   "summary": "单臂开放研究中，每2小时治疗平均spKt/V为0.74，周标准化Kt/V约2.19，体液与电解质指标总体稳定，将进入约500次的自主使用阶段以支持居家认证。",
-   "src": "HCPLive",
-   "url": "https://www.hcplive.com/view/renew-hd-portable-hemodialysis-data-with-karin-gerritsen-md-phd",
-   "added": "2026-10-25"
-  },
-  {
-   "date": "2026-10-24",
-   "cat": "研究进展",
-   "region": "日本",
-   "title": "ICRAKI试验（NEJM）：重症AKI首次透析，间歇法未能证明不劣于持续法",
-   "summary": "554例ICU患者随机试验，MAKE90未证明不劣效，死亡HR 1.30，试验提前终止；结论不适用于慢性透析。",
-   "src": "Lab Science（日文）",
-   "url": "https://lab.main.jp/science/posts/icraki-acute-kidney-injury-initial-dialysis-modality/",
-   "added": "2026-10-25"
-  },
-  {
-   "date": "2026-10-24",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "瑞安市人民医院血透水处理系统中标109.8万元：金宝 CWP 100 WRO 106 H",
-   "summary": "瑞安市人民医院血透水处理系统（1套）二次招标结果公布，中标价109.8万元，品牌型号为金宝 CWP 100 WRO 106 H。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261024_27556963.htm",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-24",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "淳安县第二人民医院公开招标血透水处理设备：预算35万元，11月13日开标",
-   "summary": "浙江淳安县第二人民医院采购1套血透水处理设备，预算与最高限价均为35万元，要求提供医疗器械注册或备案证明，11月13日14:30开标。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261024_27556734.htm",
-   "added": "2026-10-26"
-  },
   {
    "date": "2026-10-25",
    "cat": "行业动态",
@@ -49,26 +9,6 @@
    "summary": "Yahoo!ニュース原创特稿回顾7月28日熊本地震后，基础设施中断使透析等治疗受阻，并讨论医院赤字背景下的灾害应对。此处仅据导语与标题概括。",
    "src": "Yahoo!ニュース",
    "url": "https://news.yahoo.co.jp/pickup/6600072",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-24",
-   "cat": "研究进展",
-   "region": "日本",
-   "title": "富山新闻：透析中的肾脏康复运动可提高患者生存率",
-   "summary": "北陆富山新闻「医疗新世纪」专栏报道透析期间以运动为中心的肾脏康复，并介绍其对生存率的验证（全文需订阅，此处据标题与导语概括）。",
-   "src": "富山新闻",
-   "url": "https://www.hokkoku.co.jp/articles/tym/2269134",
-   "added": "2026-10-26"
-  },
-  {
-   "date": "2026-10-24",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "Ardelyx真实世界数据：透析患者启用tenapanor后血磷下降",
-   "summary": "在1400多名透析高磷血症成人中，无论是否联用磷结合剂，启用tenapanor 6个月后血磷均下降，调整后平均降幅0.80–1.55 mg/dL；180日时仍在用药者约60–70%。",
-   "src": "Investing.com / Ardelyx",
-   "url": "https://jp.investing.com/news/company-news/article-93CH-1724110",
    "added": "2026-10-26"
   },
   {
@@ -5740,6 +5680,116 @@
    "src": "Detik News",
    "url": "https://news.detik.com/berita/d-8808095/perluas-akses-cuci-darah-dirut-bpjs-kesehatan-dorong-3-shift-pelayanan",
    "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo 电源线过热风险被FDA列为I类召回",
+   "summary": "FDA 12月18日把此前11月19日的早期预警升级为I类：Tablo 主机及预过滤抽屉推车电源线接头松动可致发热，可能烫伤或断电中断治疗。该措施为更新使用说明，设备不撤出。",
+   "src": "Health Agent Update",
+   "url": "https://healthagentupdate.com/post/tablo-dialysis-correction-classified-most-serious-by-fda-2026-12-21",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "NxStage DELFLEX 2.5%葡萄糖腹透液因包装袋渗漏被FDA列为II类召回",
+   "summary": "FDA 12月16日公布，该腹透液主袋印字区可能出现细小穿孔渗漏，存在无菌性无法保证的风险，召回状态进行中。",
+   "src": "FDA召回数据库镜像",
+   "url": "https://agents.datacensus.org/recalls/fda/d-0198-2027",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "新潟县：十日町病院将新建人工透析病床，承接十日町诊所约120名患者",
+   "summary": "县病院局12月补正预算设定债务负担上限6.61亿日元，改造西病区一部分，预计2028年2月完工、4月启用。",
+   "src": "北陸工業新聞",
+   "url": "https://www.senmonshi.com/areanews/2026/12/22/a14458",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "日本",
+   "title": "2027年度护理报酬改定报告草案：拟新设接收透析入住者的综合评价加算",
+   "summary": "12月21日审议报告（案）提出，对有透析医疗机构协作体制、接收需要透析者的老健设施及护理医疗院，把含接送在内的支援整体纳入加算，并重整特别通院接送加算。单位数预计2027年1月前后答申。",
+   "src": "ヒトケア",
+   "url": "https://hitori-cm.com/r9/",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "召回与安全警示",
+   "region": "台湾",
+   "title": "新北诊所护理师未查导管即解除警报，患者失血死亡，判刑6个月",
+   "summary": "机器静脉压骤降并报警停泵时，护理师未检查导管与血路接头就解除警报重启，导致接头松脱期间持续失血。法院依过失致死判6个月，可易科罚金，可上诉。",
+   "src": "中天新闻网",
+   "url": "https://ctinews.com/news/items/MyWkMyA9x6",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "奇美医院：AI人工胰脏帮助腹膜透析糖尿病患者血糖达标率由42%升至75%",
+   "summary": "一名66岁腹透患者因高血糖致脱水效果差、一年住院208天，使用闭环胰岛素泵后未再住院，也不再需额外血透。",
+   "src": "联合新闻网",
+   "url": "https://udn.com/news/story/7266/9955276",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "景宁县人民医院血透水处理机46.8万元成交",
+   "summary": "景宁畲族自治县人民医院（县域医共体）2026年血透水处理机项目由杭州得文贸易以46.8万元中标。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261222_27925978.htm",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "开化县人民医院血透水处理系统合同30.16万元",
+   "summary": "医共体强基工程项目，合同12月16日签订，要求30日内到货、到货后30日内安装。",
+   "src": "千里马",
+   "url": "https://www.qianlima.com/bid-659335588.html",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "扶沟县人民医院血液透析水处理设备招标，预算248万元",
+   "summary": "2027年1月13日开标，招标文件12月23日至30日获取。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261223_27928916.htm",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "同心县人民医院血液透析浓缩物集中供液系统招标，预算90万元",
+   "summary": "2027年1月11日开标，属透析中心配套的集中供液系统。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261221_27919166.htm",
+   "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "蔚县第二人民医院透析中心设备招标，预算100万元",
+   "summary": "2027年1月14日开标，招标文件12月24日至30日免费获取。",
+   "src": "河北招标网",
+   "url": "https://www.ahzb.net/info/china/134661464.html",
+   "added": "2026-12-24"
   }
  ]
 }
