@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
-  {
-   "date": "2026-10-25",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "Yahoo特稿：熊本地震后断水致透析告急，探访受灾医院的现实",
-   "summary": "Yahoo!ニュース原创特稿回顾7月28日熊本地震后，基础设施中断使透析等治疗受阻，并讨论医院赤字背景下的灾害应对。此处仅据导语与标题概括。",
-   "src": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/pickup/6600072",
-   "added": "2026-10-26"
-  },
   {
    "date": "2026-10-26",
    "cat": "政策与招采",
@@ -5790,6 +5780,116 @@
    "src": "河北招标网",
    "url": "https://www.ahzb.net/info/china/134661464.html",
    "added": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "政策与招采",
+   "region": "日本",
+   "title": "厚生劳动省药价表新增透析剂：扶桑药品キンダリー透析剂4E与5E药价不同",
+   "summary": "据厚劳省2026年12月15日版注射药药价表，6月至12月新收载的人工透析液共3个编码，药价分别为1,687、1,769和1,873日元；扶桑药品的キンダリー4E为1,873日元，5E为1,769日元，尼普洛的透析液套装也在11月收载。",
+   "src": "ヘルスル",
+   "url": "https://www.healthle.jp/pharma-media/reports/news-fy-nhi-dialysate-20261204",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "国家医保局通报：湖南邵阳试点慢性肾病透析全流程管理",
+   "summary": "邵阳市医保、卫健联动，建立透析准入“双签字”、三级质控体系和18项质量指标监测，全市48家血透定点机构完成数据采集改造。试点以来新增透析患者同比下降3.65%，腹透占比上升。",
+   "src": "国家医疗保障局",
+   "url": "https://www.nhsa.gov.cn/art/2026/12/24/art_14_23749.html",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "广西中医药大学第二附属医院血透水处理及热消毒系统62.2万元签约",
+   "summary": "合同于12月18日签订，中标方为四川易力达净水设备有限公司，品牌力达，型号LDM-IV-C，采用公开招标，90日内安装验收。",
+   "src": "智拓标讯",
+   "url": "https://gx.zhiliaobiaoxun.com/article/124831511",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "兵团医院肾病内科制水机及集中供液系统中标，评审报价70.83万元",
+   "summary": "新疆普惠医疗器械中标，品牌启诚，水处理型号ME4-2000，配套QC-CCDS集中供液系统。",
+   "src": "采购与招标网",
+   "url": "https://yzb.caigou2003.com/detail/2135297763364569089",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "蒙城县中医院肾透析室设备合同：透析水处理系统单价119.98万元",
+   "summary": "合同总额158.565万元，含RO Dia II2100透析用水处理系统1套及A粉1000人份（单价8.95元），45天内交付。",
+   "src": "智拓标讯",
+   "url": "https://ln.zhiliaobiaoxun.com/article/125127228",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "平泉镇卫生院基层血透能力提升项目89.9万元中标，含制水设备、山外山血透机",
+   "summary": "河北恒升华泰中标，设备含捷创血液透析用制水设备及山外山血透机、血透滤过设备。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261224_27936351.htm",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "资中县人民医院血透机等设备招标，预算390万元",
+   "summary": "四川资中县人民医院公开招标血液透析机等一批设备，预算390万元，2027年1月13日开标。",
+   "src": "四川招标网",
+   "url": "https://www.ahzb.net/info/china/134638738.html",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "广西某院10台贝朗血透滤过机合同404.74万元",
+   "summary": "合同12月21日签订，含贝朗血液透析滤过机10台（单价24.99万元），并包含血透机、集中供液及透析用水处理系统，采购单位名称被隐去。",
+   "src": "千里马招标网",
+   "url": "https://qianlima.com/bid-660321385.html",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "英国马恩岛Ramsey肾科中心再度推迟重开，预计1月4日当周恢复透析",
+   "summary": "因专业工程支持延误及检测安全检查耗时，原定12月重开的北部透析点推迟。",
+   "src": "Manx Radio",
+   "url": "https://www.manxradio.com/news/isle-of-man-news/manx-care-apologises-for-further-delay-to-reopening-of-ramsey-renal-unit/",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "西班牙阿尔赫西拉斯血透患者平安夜抗议：透析服务商破产，拟改用救护车转运",
+   "summary": "安达卢西亚政府因承包商Hemodiálisis Linense进入破产重整启动应急计划，新场地预计需8至12个月，患者反对长途转运。",
+   "src": "8Directo",
+   "url": "https://www.8directo.com/algeciras/la-desesperacion-de-los-pacientes-de-hemodialisis-les-lleva-a-concentrarse-en-pleno-24-en-algeciras",
+   "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "印度Lord’s Mark将向美国出口30台Renalyx AI透析机",
+   "summary": "孟买Lord’s Mark Industries计划12月26日发运30台Renalyx RX-T-21，称是印度首次向美国出口透析机。",
+   "src": "Sahyadri Startups",
+   "url": "https://sahyadristartups.com/news/renalyx-rx-t-21-ai-dialysis-machines/",
+   "added": "2026-12-25"
   }
  ]
 }
