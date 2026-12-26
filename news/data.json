@@ -1,86 +1,6 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
-  {
-   "date": "2026-10-26",
-   "cat": "政策与招采",
-   "region": "全球",
-   "title": "HHS发布美国《肾脏护理国家计划》，拟增强透析市场竞争",
-   "summary": "计划指出两大公司占约74%的透析市场，将考虑降低新进入者门槛、扩大居家透析以促进创新。两大透析服务商已发表回应。",
-   "src": "HCI Innovation Group",
-   "url": "https://www.hcinnovationgroup.com/population-health-management/chronic-illness/news/55414406/dialysis-providers-respond-to-hhs-kidney-care-national-plan",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "X9穿刺辅助系统获FDA突破性器械认定，完成第二项临床研究",
-   "summary": "该研究性设备辅助动静脉内瘘血透穿刺，ACCESS-2研究纳入10名患者、完成多次透析治疗。",
-   "src": "BioSpace",
-   "url": "https://www.biospace.com/press-releases/x9-receives-fda-breakthrough-device-designation-for-investigational-dialysis-cannulation-system-and-completes-second-clinical-study",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "Kidney Week：每周三次透析中给药的vadadustat治疗贫血有效",
-   "summary": "与标准促红素类药物相比，可降低透析患者死亡或住院的复合终点风险。",
-   "src": "Renal and Urology News",
-   "url": "https://www.renalandurologynews.com/reports/vadadustat-hemodialysis-anemia-effective-treatment-risk-thrice-weekly/",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "JASN发表PATH-1/2：透析后注射upacicalcet可降低继发甲旁亢患者iPTH",
-   "summary": "两项III期试验共768名血透患者，27周后约四成达标，安慰剂组不足两成。",
-   "src": "Lonevi",
-   "url": "https://lonevi.com/articles/path-trials-upacicalcet-secondary-hyperparathyroidism-haemodialysis-2026",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "海南省第二人民医院血液透析用水处理设备采购项目发布合同公告",
-   "summary": "项目编号YCT2026-146，为血透水处理设备采购的成交结果公示。",
-   "src": "海南医院招标网",
-   "url": "http://www.e120.org.cn/fz_22.html",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "安福县医共体资源共享中心招标血透机、血滤机、水处理设备，预算363.6万元",
-   "summary": "江西吉安安福县公开招标，含血透机、血滤机与水处理设备打包采购。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261026_27562468.htm",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "固镇县刘集中心卫生院血液净化及水处理设备合同公告：9台血透机共139.8万元",
-   "summary": "单台血透机约11.2万元，30日内供货安装调试。",
-   "src": "马蜂盯标",
-   "url": "https://www.dingbiao.com/zhaobiao/aa400f268191ed69158a8dc6642e3147.html",
-   "added": "2026-10-27"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "邹平市人民医院血液透析机采购公开招标，预算75万元",
-   "summary": "山东滨州邹平市人民医院发布血液透析机公开招标。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261026_27565262.htm",
-   "added": "2026-10-27"
-  },
   {
    "date": "2026-10-27",
    "cat": "召回与安全警示",
@@ -102,16 +22,6 @@
    "added": "2026-10-28"
   },
   {
-   "date": "2026-10-26",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "犍为县中医医院血透室水处理系统整体搬迁并更换反渗透膜，预算4万元",
-   "summary": "项目为院内询价，涉及开能康德威CNKDW-2400和KDW-D1200两台水处理设备的搬迁与RO膜更换，整体报价，低价成交。",
-   "src": "yiliaozhaobiao.com",
-   "url": "https://www.yiliaozhaobiao.com/news-3fd03fe15403c553b171ff2e5e940273/",
-   "added": "2026-10-28"
-  },
-  {
    "date": "2026-10-27",
    "cat": "水处理设备",
    "region": "中国大陆",
@@ -119,26 +29,6 @@
    "summary": "采购内容主要是FME-RO膜AquaA 8040和离子交换树脂等耗材，采用竞争性谈判，属二次公告。",
    "src": "乙方宝",
    "url": "https://m.yfbzb.com/inviteBid/detail/20261027_642090934.html",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "淮阴区刘老庄中心卫生院血透室水处理系统耗材更换询价，约6万元",
-   "summary": "该卫生院对血透室水处理系统耗材更换项目询价采购，总投资约6万元。",
-   "src": "乙方宝",
-   "url": "https://m.yfbzb.com/inviteBid/detail/20261026_641920766.html",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "广东县域医共体设备更新（第二批）发布血液透析用水处理设备招标",
-   "summary": "公告属广东省县域医共体医疗设备更新项目，采购血液透析用水处理设备，正文需登录查看细节。",
-   "src": "中国医院招标网",
-   "url": "http://www.e120.org.cn.yunliyun.com/g-hospital-641319280--80164910.html",
    "added": "2026-10-28"
   },
   {
@@ -249,16 +139,6 @@
    "summary": "国防部军医局/国军台中总医院公告三年期洗腎委外服务车案，最低标，预算962.4万元新台币，11月11日17:00截止投标。",
    "src": "AI标案雷达",
    "url": "https://tenderrader.com/t/3.5.11/NC15103P088",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-26",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "泰州市卫健委血液透析滤过机中标：山外山SWS-6000共13台，合计180.18万元",
-   "summary": "泰州市卫健委血透滤过机项目由重庆山外山中标，型号SWS-6000，13台，单价13.86万元，总价180.18万元。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261026_27560372.htm",
    "added": "2026-10-29"
   },
   {
@@ -5890,6 +5770,126 @@
    "src": "Sahyadri Startups",
    "url": "https://sahyadristartups.com/news/renalyx-rx-t-21-ai-dialysis-machines/",
    "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "B. Braun召回11批儿童用B3低容量血路管：粘接处可能渗漏，已报告22例严重伤害",
+   "summary": "B. Braun Medical对11批小儿用透析血路管启动召回，因粘接管路接头可能渗漏；截至12月8日共报告22例严重伤害、无死亡。FDA于12月18日发布早期警示，加拿大卫生部同步列为I类召回。",
+   "src": "All Things Medtech / FDA",
+   "url": "https://www.allthingsmedtech.com/news/b-braun-b3-low-volume-bloodlines-pediatric-dialysis-recall-leaking-joints",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "政策与招采",
+   "region": "日本",
+   "title": "日本透析医学会公布2025年末统计：患者33.17万人，连续4年下降",
+   "summary": "JSDT年报显示2025年末慢性透析患者331,682人，较上年减少5,732人；HDF患者占67.0%，居家血透759人，感染超过心衰成为首位死因。",
+   "src": "J-STAGE《透析会誌》",
+   "url": "https://www.jstage.jst.go.jp/article/jsdt/59/12/59_640/_article/-char/ja",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本透析医学会通报：2026年统计调查文件误寄及下载系统缺陷",
+   "summary": "JSDT称有2家机构收到装有他院调查文件的USB，且下载系统认证缺陷导致6次以他院身份登录，其中1次实际下载了他院文件；系统已修复并联系相关机构删除。",
+   "src": "日本透析医学会",
+   "url": "https://www.jsdt.or.jp/info/4937.html",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "日本透析医会推出“残药”宣传海报，呼吁透析室多职种协作减少剩药",
+   "summary": "日本透析医会Green Dialysis工作组制作海报，鼓励在候诊区与透析室张贴，促进医生、护士、药师与患者沟通以解决透析患者的剩药问题。",
+   "src": "日本透析医会",
+   "url": "https://touseki-ikai.or.jp/2026/12/25/green-dialysis-poster",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "研究进展",
+   "region": "台湾",
+   "title": "台湾肾脏医学会与国卫院发布《2026台湾肾病年报》：CKD患者血压达标率仅32.6%",
+   "summary": "年报首次纳入早期至晚期CKD照护数据：血脂达标82.6%、血糖56.2%，血压最低仅32.6%，学会提醒患者每天量血压并记录。",
+   "src": "康健杂志",
+   "url": "https://www.commonhealth.com.tw/article/95049",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台湾腹膜透析推广：马偕称75岁以上仅3.6%选腹透，自动腹透占新进患者53%",
+   "summary": "马偕医院介绍自动腹膜透析可利用夜间治疗，减少每年逾150趟往返；台湾约5%透析患者采用腹透，居家腹透一年存活率97.9%。",
+   "src": "经济日报",
+   "url": "https://money.udn.com/money/story/122328/9927428",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "旗山医院血液透析服务通过碳足迹第三方查验：每人次约13.77公斤CO₂e",
+   "summary": "旗山医院依ISO 14067盘查2025年血透服务，原料取得约6.9公斤、服务提供约6.3公斤、废弃物处理约0.54公斤CO₂e。",
+   "src": "视传媒",
+   "url": "http://nvns.net/news_view.php?new_csn=1471&new_sn=153145",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "阳春市人民医院透析水处理系统等设备448万元中标，贝朗RO Dia II 3600",
+   "summary": "广东广弘医药中标，标的为贝朗RO Dia II 3600透析水处理系统与ECOMix Revolution，合计448万元。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261225_660820479.html",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "扬州市中医院文昌路院区血透水处理设备48万元中标",
+   "summary": "蒲公英医疗科技扬州有限公司以48万元中标该院血透水处理设备采购项目。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261225_660633630.html",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "苏北人民医院血液透析用水处理系统招标：预算165万元，不接受进口",
+   "summary": "江苏省苏北人民医院采购1套血透水处理系统，预算165万元，不接受进口产品，2027年1月19日开标。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261225_27950055.htm",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "东辽县人民医院透析室水处理设备升级、滤料与膜更换、纯水管路整体更换20.4万元中标",
+   "summary": "项目包含水处理软件升级、滤料与膜元件更换消毒及纯水管路整体更换，15天内完成，中标20.4万元。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-660592059.html",
+   "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "汉中市人民医院血透设备二次采购中标：血透机/血透滤过机169.5万元，合计259.08万元",
+   "summary": "合同包1为血液透析机与滤过机，西安共融医疗中标169.5万元；合同包2含血透制水设备与集中供液系统，总中标金额259.08万元。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261225_27948816.htm",
+   "added": "2026-12-26"
   }
  ]
 }
