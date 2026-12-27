@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
-  {
-   "date": "2026-10-27",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "FDA早期警示：贝朗Dialog+配套Streamline血路管多个批号漏做溶剂涂覆步骤",
-   "summary": "贝朗10月20日通知客户，Dialog+透析机用Streamline血路管（型号SL-2010M2096）三个批号组装时漏了溶剂涂覆，透析器接头可能脱落或渗漏，有失血、凝血和进气风险。截至10月10日无严重伤亡报告，FDA尚未做正式分级，建议隔离相关批号。",
-   "src": "FDA",
-   "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-removes-streamline-bloodline-set-dialog",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "MassDevice报道贝朗血路管召回：漏涂溶剂或致接头脱落",
-   "summary": "媒体跟进FDA早期警示，问题批号共三个，可能在透析中造成接头脱落或渗漏，贝朗已建议医疗机构自查库存。",
-   "src": "MassDevice",
-   "url": "https://www.massdevice.com/b-braun-recalls-dialysis-bloodlines-over-missed-manufacturing-step/",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "六安市人民医院血透室水处理设备配件采购（二次），预算20万元",
-   "summary": "采购内容主要是FME-RO膜AquaA 8040和离子交换树脂等耗材，采用竞争性谈判，属二次公告。",
-   "src": "乙方宝",
-   "url": "https://m.yfbzb.com/inviteBid/detail/20261027_642090934.html",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "DaVita研究：约一半漏诊透析源于当天健康问题，主动联系可使54%改约",
-   "summary": "Kidney Week上DaVita数据显示，漏掉透析多因当天出现健康问题；诊所跟进联系后，54%患者重新预约。",
-   "src": "Healio",
-   "url": "https://www.healio.com/news/nephrology/20261027/dialysis-clinic-outreach-can-increase-rescheduling-missed-treatments",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "美国司法部：德州SNG透析中心支付约200万美元，了结疫情补助金欺诈指控",
-   "summary": "SNG旗下六家透析中心被指向疫情期间的医疗服务提供者救济基金提交虚假申请，同意支付约200万美元和解。",
-   "src": "DOJ via Forth",
-   "url": "https://www.forth.news/lists/doj/CgTWqHg1ChkNkxPZKMSs8",
-   "added": "2026-10-28"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "费森尤斯6008 CAREsystem发布紧急现场安全通告：超滤曲线运行中改时间会报错",
-   "summary": "德国BfArM公布费森尤斯6008 CAREsystem的紧急现场安全通告。通告提示：超滤(UF)曲线运行期间若修改治疗时间，可能触发报错；临床必须使用曲线时，应先完全停止UF计时和曲线，改好时间后再重选（曲线1/2至少2小时，曲线3至少3.5小时）并重启UF计时。",
-   "src": "德国BfArM",
-   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/07/2026/49772-26_kundeninfo_en.html",
-   "added": "2026-10-29"
-  },
   {
    "date": "2026-10-28",
    "cat": "政策与招采",
@@ -102,16 +42,6 @@
    "added": "2026-10-29"
   },
   {
-   "date": "2026-10-27",
-   "cat": "行业动态",
-   "region": "日本",
-   "title": "じんラボ调查：透析患者就业困难，夜间透析点减少",
-   "summary": "日本透析患者支援组织じんラボ向国会议员反馈“就业与生活”调查：约八成人因透析遇到就业不利，近半数在职者靠夜间透析，但夜间透析机构有缩减或停办；53.8%受访者家庭年收入在400万日元以下。",
-   "src": "じんラボ",
-   "url": "https://www.jinlab.jp/research/se_worklife_lecture2.html",
-   "added": "2026-10-29"
-  },
-  {
    "date": "2026-10-28",
    "cat": "行业动态",
    "region": "台湾",
@@ -142,46 +72,6 @@
    "added": "2026-10-29"
   },
   {
-   "date": "2026-10-27",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "英山县人民医院血透机中标90.5万元：费森尤斯2台、山外山血滤机3台",
-   "summary": "英山县人民医院项目中标总价90.5万元，含费森尤斯(苏州)血液透析机2台(单价13.9万元)、山外山(重庆)血液透析滤过机3台(单价20.9万元)。",
-   "src": "十环招标网",
-   "url": "https://bid.10huan.com/2026/zb/1027/zb1793066886351908.html",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "定襄县人民医院血透室增设设备中标61.8万元：威高日机装DBB-EXA系列",
-   "summary": "定襄县医疗集团项目中标价61.8万元，品牌威高日机装，血液透析滤过机1台(22.8万元)、血液透析机3台(各13万元)。",
-   "src": "医疗招标网",
-   "url": "https://www.yiliaozhaobiao.com/news-c459353d1e9d6b626a84e30ecb2cf8ec/",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "金华市中医医院血液透析机采购成交49.2万元：6台，单价8.2万元",
-   "summary": "金华市中医医院血液透析机采购项目成交总价49.2万元，共6台，单价8.2万元，品牌型号详见附件。",
-   "src": "中国招投标信息网",
-   "url": "http://www.caztb.cn/news/show.php?itemid=954525",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "政策与招采",
-   "region": "中国大陆",
-   "title": "洛阳市东方人民医院竞争性磋商采购血透机12台、床旁血滤机1台，预算186万元",
-   "summary": "项目预算和最高限价均为186万元，采购血液透析机12台和持续性床旁血滤机1台，不接受进口产品，质保≥3年，11月11日开标。",
-   "src": "中招联合招标采购平台",
-   "url": "https://365trade.com.cn/zhwzb/888215.jhtml",
-   "added": "2026-10-29"
-  },
-  {
    "date": "2026-10-28",
    "cat": "水处理设备",
    "region": "中国大陆",
@@ -200,16 +90,6 @@
    "src": "铜陵市公共资源交易中心",
    "url": "http://ggzyjyzx.tl.gov.cn/jyxx/003002/003002001/20261028/83006d60-96fb-4b73-9373-f5fb3edce02a.html",
    "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "cat": "召回与安全警示",
-   "region": "全球",
-   "title": "FDA早期预警：贝朗Dialog+配套Streamline血路管3批次连接器粘接不良",
-   "summary": "贝朗因装配时漏掉溶剂涂布步骤，型号SL-2010M2096的3个批次（A2600099、A2600128、A2600136）透析器接头可能脱落或漏血、进气。贝朗10月20日已建议停用并退回，截至10月10日未报告严重伤害。",
-   "src": "MPO",
-   "url": "https://www.mpo-mag.com/breaking-news/assembly-error-prompts-b-braun-bloodline-set-recall/",
-   "added": "2026-10-30"
   },
   {
    "date": "2026-10-28",
@@ -5890,6 +5770,156 @@
    "src": "中国政府采购网",
    "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261225_27948816.htm",
    "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "印度J&K药监部门通报：百特进口腹透液Dianeal PD-2一批次无菌检验不合格",
+   "summary": "查克什米尔邦药监部门检测发现，百特泰国工厂生产、百特印度进口的2.5%葡萄糖腹膜透析液（Dianeal PD-2）一个批次的性状和无菌检查不符合印度药典，已通报中央药监机构CDSCO。",
+   "src": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/baxters-imported-peritoneal-dialysis-fluid-fails-sterility-and-description-tests-jk-alerts-cdsco/articleshow/137055255.cms",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "俄罗斯拟将医疗器械赋码试点扩大到血透/腹透设备及耗材",
+   "summary": "俄工贸部提议把赋码试点延长一年，第四阶段自3月1日起纳入血液透析机、腹透设备及管路、滤器、导管、浓缩液等耗材；企业自愿参加，无需修改注册资料。",
+   "src": "Potok/The Insider",
+   "url": "https://potok.media/en/news/2026/12/25/russia-dialysis-equipment-labeling-trial",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "阿尔巴尼亚2026年医保为1624名患者支付约25万次血透",
+   "summary": "阿尔巴尼亚强制医保基金称，全国15个中心、10个区提供全额报销的血透服务，全年约资助25万次治疗。",
+   "src": "CDS News/ATA",
+   "url": "https://cdsnews.com/article/albania-funds-250-000-hemodialysis-sessions-in-2026-643793",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本透析医会公布熊本地震募捐结果：4302万日元已全额拨付灾区透析设施",
+   "summary": "日本透析医会通报，令和8年熊本地震募捐共收4302万日元，其中3450万拨给熊本县透析联络协议会，750万拨给JHAT，其余用于临床工程技士会等。",
+   "src": "日本透析医会",
+   "url": "https://touseki-ikai.or.jp/touseki/wp-content/uploads/2026-kumamoto-earthquake-support-report.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "日本透析医学会杂志59卷12号：危机管理委员会报告透析灾害对策中与广域、行政的协作",
+   "summary": "JSDT杂志12月号同时刊出灾害对策报告，梳理透析灾害应对中与广域医疗圈及行政部门的联动要点。",
+   "src": "J-STAGE",
+   "url": "https://www.jstage.jst.go.jp/article/jsdt/59/12/59_716/_article/-char/ja",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台北医学大学学生以“圣诞接管挑战”游戏化方案推广居家腹膜透析教育",
+   "summary": "该方案与Vantive合作，通过模拟接管成功即点亮圣诞树，缓解患者对感染和自行操作的焦虑；据健保统计台湾透析患者近10万人。",
+   "src": "健康医疗网",
+   "url": "https://www.healthnews.com.tw/article/70794",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-26",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "丰原医院病例：腹泻加服止痛药致急性肾损伤，紧急血透5天后脱离透析",
+   "summary": "80岁患者因脱水合并服用消炎止痛药出现急性肾损伤和高血钾，经血液透析后第5天脱离透析；医师提醒慢病患者生病期间需重新评估用药。",
+   "src": "世界新闻网",
+   "url": "https://www.worldjournal.com/wj/story/121238/9955028",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "杭州师范大学附属医院血透水处理系统招标，预算245万元",
+   "summary": "杭州第289期医疗设备公开招标中的一标，为多床透析提供反渗水，要求国产、符合国家透析用水要求；2027年1月13日开标。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/inviteBid/detail/20261224_660506784.html",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "天津市第四中心医院反渗透水处理设备招标，预算110万元",
+   "summary": "公开招标，2027年1月15日开标，标书售价300元。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261225_27951386.htm",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "大连某院血液透析用水处理装置竞争性谈判成交，28万元",
+   "summary": "2026年医疗设备第二批次第24包（血液透析用水处理装置）公示预中标价28万元。",
+   "src": "航年招标网",
+   "url": "https://www.hangnian.com/info-6b2e2d8c2900000098006932.html",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "辉县市中医院透析室反渗透膜堵塞，询价更换高脱盐低压型RO膜",
+   "summary": "因透析水处理系统反渗透膜堵塞，采购配套RO膜并含安装、冲洗、调试、水质检测，膜质保2年（第三次询价）。",
+   "src": "剑鱼标讯",
+   "url": "https://www.jianyu360.cn/nologin/content/SEEY1cAdClYLDY7RH9xZHU8PjMZHjB0AWNgKT8CPC4wd2Bzcg1UCcY.html",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "景宁县人民医院血透水处理机项目签订合同",
+   "summary": "景宁畲族自治县人民医院（县域医共体）2026年医疗设备血透水处理机项目合同公告，供应商为杭州得文贸易有限公司。",
+   "src": "智标云/浙江公共资源交易平台",
+   "url": "https://bid.webtrn.cn/tender/6b2e2b71fdb08ec3538b8866",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "鹤岗市兴山人民医院透析室设备成交113.37万元，含血透机4台",
+   "summary": "透析室设备采购项目由鹤岗市安柏医疗器械经销有限公司以113.37万元成交，标的含血液透析机4台等。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261225_27945392.htm",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "建湖县人民医院血透机17台合同150.25万元，单价8.75万元",
+   "summary": "南京亿康商贸有限公司供货，30天内履约，采购方式为公开招标。",
+   "src": "盐城市财政局",
+   "url": "https://czj.yancheng.gov.cn/art/2026/12/25/art_20185_36056.html",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "枞阳县中医院威高日机装DBB-EXA血透机15台中标153万元",
+   "summary": "单价10.2万元，供应商为安徽丰原铜陵医药有限公司。",
+   "src": "铜陵市公共交易中心",
+   "url": "http://ggzyjyzx.tl.gov.cn/jyxx/003002/003002004/20261221/d9d6975d-0663-4d49-9844-6f4b94e24f5e.html",
+   "added": "2026-12-27"
   }
  ]
 }
