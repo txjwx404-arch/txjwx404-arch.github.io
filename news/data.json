@@ -1,106 +1,6 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
-  {
-   "date": "2026-10-28",
-   "cat": "政策与招采",
-   "region": "全球",
-   "title": "CMS发布2027年ESRD预付费制度终稿：透析机构基础支付升至297.52美元",
-   "summary": "美国CMS公布2027年终末期肾病预付费制度(ESRD PPS)终稿，基础支付提高到297.52美元，预计2027年增加约2.4亿美元(+2.7%)，同时更新质量激励标准。",
-   "src": "Bloomberg Law",
-   "url": "https://news.bloomberglaw.com/health-law-and-business/hhs-raises-dialysis-reimbursements-updates-quality-standards",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "英国CQC将斯卡伯勒NHS透析中心评为“不合格”并列入特别措施",
-   "summary": "英国医疗监管机构CQC检查发现该费森尤斯运营的血透中心存在治疗延误、下机延迟、环境卫生不佳、人员和培训不足、用药安全等问题，评级为不合格；运营方表示不认同报告结论，期待复查。",
-   "src": "BBC News",
-   "url": "https://www.bbc.com/news/articles/c8y567732dr2o",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "研究进展",
-   "region": "日本",
-   "title": "横滨市立大学Y-QOL研究：SZC联合营养指导改善血透患者限钾相关生活质量",
-   "summary": "横滨市立大学的随机对照试验显示，血透高钾患者在营养指导基础上加用SZC，可改善与限钾饮食相关的生活质量评分，成果在ASN Kidney Week 2026作为重点课题发表。",
-   "src": "横滨市立大学",
-   "url": "https://www.yokohama-cu.ac.jp/news/2026/20261028furuta.html",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "研究进展",
-   "region": "日本",
-   "title": "日本单中心十年经验：门诊直接起始每周1～2次递增式血透可行",
-   "summary": "发表于BMC Nephrology的回顾性描述研究介绍了日本一家中心的十年实践：残余肾功能较好的患者直接以每周1次或2次门诊血透起始，频次按残余肾功能调整，证明运营上可行。",
-   "src": "bioengineer.org",
-   "url": "https://bioengineer.org/ten-year-single-center-program-shows-direct-outpatient-start-of-once-or-twice-weekly-incremental-hemodialysis-is-operationally-feasible/",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "北荣台东分院用AI打造洗腎照护：手机拍洗腎机屏幕即可转成电子记录",
-   "summary": "台东荣总规划五项功能：每日洗腎病人信息整合、跨院病程汇整、AI临床决策辅助、每月洗腎记录自动整理，以及手机拍照识别洗腎机数据（护理人员确认后使用），无需整批更换设备；玉里分院也在探索无纸化洗腎照护。",
-   "src": "PChome新闻",
-   "url": "https://news.pchome.com.tw/healthcare/newstaiwandigi/20261029/index-79320378401900279012.html",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "政策与招采",
-   "region": "台湾",
-   "title": "卫福部台东医院公开招标洗腎机，预算250万新台币",
-   "summary": "卫福部台东医院于10月28日公告“洗腎机”公开招标，预算250万元新台币；截止时间等详情需到政府电子采购网查看。",
-   "src": "AI标案雷达",
-   "url": "https://tenderrader.com/t/A.21.100.46/11512",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "政策与招采",
-   "region": "台湾",
-   "title": "国军台中总医院招标115-117年度洗腎委外服务车，预算962.4万新台币",
-   "summary": "国防部军医局/国军台中总医院公告三年期洗腎委外服务车案，最低标，预算962.4万元新台币，11月11日17:00截止投标。",
-   "src": "AI标案雷达",
-   "url": "https://tenderrader.com/t/3.5.11/NC15103P088",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "如东县岔河镇中心卫生院谈判采购血液透析用水处理设备：预算25万元",
-   "summary": "该院谈判采购1套血透用水处理设备，预算25万元、最高限价21万元，需在江苏海外电子招投标平台获取文件。",
-   "src": "乙方宝",
-   "url": "https://m.yfbzb.com/inviteBid/detail/20261028_642480851.html",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "铜陵市郊区人民医院血透机、滤过机、水处理系统采购需求公示，征求意见至10月31日",
-   "summary": "铜陵市郊区区域医疗服务能力提升项目采购需求公示，涵盖血液透析机、滤过机和水处理系统等设备，意见反馈截止2026年10月31日17:00。",
-   "src": "铜陵市公共资源交易中心",
-   "url": "http://ggzyjyzx.tl.gov.cn/jyxx/003002/003002001/20261028/83006d60-96fb-4b73-9373-f5fb3edce02a.html",
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "Kidney Week：女性用无细胞组织工程血管做透析通路，无导管天数优于内瘘",
-   "summary": "Humacyte的3期中期数据显示，起始透析用导管的女性中，ATEV组12个月内约220天无导管，内瘘组约129天，且感染更少。",
-   "src": "Renal and Urology News",
-   "url": "https://www.renalandurologynews.com/reports/acellular-tissue-dialysis-vessel-women-fare-better-treatment-risk",
-   "added": "2026-10-30"
-  },
   {
    "date": "2026-10-29",
    "cat": "政策与招采",
@@ -349,16 +249,6 @@
    "summary": "Region Midtjylland 公告采购透析用水及浓缩液混合设备与浓缩液，投标截止12月9日。",
    "src": "GlobalTenders",
    "url": "https://www.globaltenders.com/tender-detail/purchase-of-dialysis-water-and-concentrate-m-6cYkBUCkd6pTVx9F",
-   "added": "2026-11-02"
-  },
-  {
-   "date": "2026-10-28",
-   "cat": "政策与招采",
-   "region": "全球",
-   "title": "美国CMS发布2027年ESRD支付终稿：基础费率297.52美元",
-   "summary": "CMS 10月28日发布终稿，2027年起透析基础费率升至297.52美元/次，预计设施总支付增约2.7%；居家透析培训附加费由95.60升至138美元。",
-   "src": "JBizNews / Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22194/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system",
    "added": "2026-11-02"
   },
   {
@@ -5920,6 +5810,16 @@
    "src": "铜陵市公共交易中心",
    "url": "http://ggzyjyzx.tl.gov.cn/jyxx/003002/003002004/20261221/d9d6975d-0663-4d49-9844-6f4b94e24f5e.html",
    "added": "2026-12-27"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本患者团体问卷：透析对就业冲击大，46%减少工作、25%离职或无法工作",
+   "summary": "一般社团法人ピーペック对221名透析患者的网络调查（共同通信报道）显示，30～50岁就业率低于全国平均，54%家庭年收入在400万日元以下，73%领取残疾年金。每次透析含候诊需5～7小时，患者呼吁完善社会保障与合理便利。",
+   "src": "新潟日报（共同通信）",
+   "url": "https://www.niigata-nippo.co.jp/articles/-/969489",
+   "added": "2026-12-28"
   }
  ]
 }
