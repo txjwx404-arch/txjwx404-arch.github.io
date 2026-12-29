@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
-  {
-   "date": "2026-10-29",
-   "cat": "政策与招采",
-   "region": "全球",
-   "title": "CMS终稿：2027年美国透析医保支付上调2.7%，基础费率297.52美元/次",
-   "summary": "CMS发布终稿，2027年透析机构基础费率升至297.52美元，较今年增加15.81美元，预计向约7600家机构支付约70亿美元。磷结合剂并入打包支付，低量机构调整门槛由4000次提高到8000次。",
-   "src": "Healthcare Finance News",
-   "url": "https://www.healthcarefinancenews.com/news/cms-more-doubles-dialysis-payment-increase-2027",
-   "added": "2026-10-31"
-  },
-  {
-   "date": "2026-10-29",
-   "cat": "研究进展",
-   "region": "全球",
-   "title": "NEJM ICRAKI试验：重症AKI间歇性血透90天死亡率高于CRRT，试验因安全信号提前终止",
-   "summary": "554例重症急性肾损伤患者随机分组，间歇血透未达到对CRRT的非劣效，90天主要不良肾脏事件发生率78.1%对71.6%。结果可能影响ICU治疗方式选择。",
-   "src": "vellito / NEJM",
-   "url": "https://vellito.com/nephrology/392164/intermittent-hemodialysis-falls-short-of-continuous-therapy-in-critically-ill-aki-trial",
-   "added": "2026-10-31"
-  },
   {
    "date": "2026-10-30",
    "cat": "研究进展",
@@ -32,26 +12,6 @@
    "added": "2026-10-31"
   },
   {
-   "date": "2026-10-29",
-   "cat": "行业动态",
-   "region": "全球",
-   "title": "英国CQC将费森尤斯运营的Scarborough透析中心评为“不足”并列入特别措施",
-   "summary": "CQC在4月检查后，对该独立血透单位的安全性、有效性和领导力评为不足，其余两项为需改进，已进入特别措施监管。",
-   "src": "CQC",
-   "url": "https://www.cqc.org.uk/press-release/cqc-rates-scarborough-nhs-dialysis-unit-inadequate",
-   "added": "2026-10-31"
-  },
-  {
-   "date": "2026-10-29",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "东南大学附属中大医院透析用水处理公开招标：预算150万元",
-   "summary": "项目在江苏南京，招标文件10月29日至11月5日发售，11月19日开标。",
-   "src": "中国政府采购网",
-   "url": "http://www.ccgp.gov.cn/cggg/zygg/gkzb/202610/t20261029_27581396.htm",
-   "added": "2026-10-31"
-  },
-  {
    "date": "2026-10-30",
    "cat": "水处理设备",
    "region": "中国大陆",
@@ -59,16 +19,6 @@
    "summary": "维保含威力生WSL-ROII/3血透制水系统，内容涵盖更换滤芯、活性炭、石英砂、软化树脂、反渗膜，以及整机检修与管路消毒，公告期至11月3日。",
    "src": "医疗招标网",
    "url": "https://www.yiliaozhaobiao.com/news-7173728c54ae0956d5505d0553f5610b/",
-   "added": "2026-10-31"
-  },
-  {
-   "date": "2026-10-29",
-   "cat": "水处理设备",
-   "region": "中国大陆",
-   "title": "成都市第二人民医院血液透析用水等检测服务比选：预算4.12万元/年",
-   "summary": "检测服务期三年，血液透析用水每点位限价2500元，项目含铝、总氯、铜、铅等多项指标。",
-   "src": "检测招标网",
-   "url": "https://www.jiancezhaobiao.com/news-dfc21ae9048c48b3328fe8c95960b13e/",
    "added": "2026-10-31"
   },
   {
@@ -5820,6 +5770,136 @@
    "src": "新潟日报（共同通信）",
    "url": "https://www.niigata-nippo.co.jp/articles/-/969489",
    "added": "2026-12-28"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "贝朗B3低容量血路管召回：11批次接头处可能漏血，22例严重伤害",
+   "summary": "FDA于12月18日发布早期警示：B3小儿低容量血液透析血路管在泵管段粘接处（多为肝素线接头）可能漏血，已有21起投诉、22例严重伤害，最大失血70 mL，未报告死亡。涉及两个型号共11批，需核对批号后停用。",
+   "src": "Harm Report",
+   "url": "https://www.harmreport.com/news/b-braun-b3-dialysis-bloodline-early-alert",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-26",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "Outset Tablo透析机电源线过热被FDA定为I类召回",
+   "summary": "FDA于12月18日将Tablo电源线接头过热风险升级为I类召回：插头未插紧时接头可能发热，造成烫伤或断电、治疗中断。属于“纠正”性措施，设备继续使用，但需每次使用前检查电源线并按新说明操作。",
+   "src": "Jones Law",
+   "url": "https://joneslawpsc.com/blog/tablo-home-dialysis-machine-recalls-class-i-what-patients-should-know/",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "召回与安全警示",
+   "region": "全球",
+   "title": "FDA对NxStage VersiHD透析机发早期警示：触摸屏治疗设置会自行改变",
+   "summary": "FDA于12月17日针对NxStage VersiHD透析机发布早期警示，原因是有报告称触摸屏上的治疗设置在无人触碰时发生变化。截至目前未报告严重伤害或死亡。",
+   "src": "GoLocalRaleigh（转述FDA）",
+   "url": "https://www.golocalraleigh.com/posts/fda-recall-watch-heraeus-guidewires-now-class-i-in-expanded-recall-and-nxstage-dialysis-machines-get-an-early-alert",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本临床工学技士会发布《透析相关装置清洗剂处理建议书》",
+   "summary": "日本临床工学技士会12月28日公开建议书，对透析机等装置所用清洗/消毒剂的处理方式提出规范建议，放在其“血液净化报告”栏目下，可供透析室设备管理参考。",
+   "src": "日本临床工学技士会",
+   "url": "https://ja-ces.or.jp/info-ce/261228_1",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "研究进展",
+   "region": "日本",
+   "title": "横滨市立大学开发LIFT法：仅凭常规检验数据估算透析患者体液量",
+   "summary": "该方法用透析前后尿酸与尿素动态推算细胞外液量和正常体液量对应体重，无需生物电阻抗仪。61例患者与BCM对比，细胞外液量相关性强、平均差+0.22 L；细胞内液量偏差较大，需多中心验证。",
+   "src": "QLifePro",
+   "url": "https://www.qlifepro.com/news/20261228/body-fluid-volume.html",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "政策与招采",
+   "region": "台湾",
+   "title": "台湾健保署2027年1月1日起扩大给付tolvaptan，延缓多囊肾进入透析",
+   "summary": "健保署将tolvaptan用于eGFR大于25且病情快速恶化的18至55岁ADPKD成人，预估每年约358人受惠，目的是延后末期肾病与透析的时间。",
+   "src": "自由时报/中央社",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5685932",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "行业动态",
+   "region": "台湾",
+   "title": "台湾腹膜透析废弃袋每年超千吨，专家建议借配送路线回收",
+   "summary": "据估算每名腹透患者一年产生约250公斤塑料废弃物，全台约7000至8000名居家腹透患者合计超过1000公吨，目前多按一般垃圾焚烧。专家建议由透析液配送业者回程收袋、给患者回收激励并对接合格处理厂。",
+   "src": "倡议家/中央社",
+   "url": "https://ubrand.udn.com/ubrand/story/123648/9941127?from=udn-indexnewnews_ch8011",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "国家医保局推介湖南邵阳透析全流程管理试点",
+   "summary": "国家医保局官网12月24日刊发邵阳做法：编印肾病手册、严控透析准入，并上线8项智能监管规则，用数智化手段替代事后查账，释放透析监管走向全流程精细化的信号。",
+   "src": "医药魔方ByDrug",
+   "url": "https://bydrug.pharmcube.com/news/detail/6a14dddcf3fa7508b97aa3ef68f28fda",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "瑞安市人民医院单泵血透机和双泵血滤机成交504.5万元",
+   "summary": "12月28日公告，浙江物产中大医药有限公司中标，标的含山外山血液净化的单泵血透机和双泵血滤机。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261228_27954520.htm",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "蒙城县第二人民医院血透机成交41万元，威高中标",
+   "summary": "12月28日成交公示，山东威高血液净化制品股份有限公司成交，金额41万元。",
+   "src": "乙方宝",
+   "url": "https://www.yfbzb.com/winbid/detail/20261228_661204898.html",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "万载县西院血透设备（第三次）询价成交68.08万元，德朗DORA-6000系列",
+   "summary": "合同含德朗DORA-6000S3两台（单价11.3万元）和DORA-6000R3六台（单价7.58万元），2026年12月23日签订。",
+   "src": "千里马招标网",
+   "url": "https://www.qianlima.com/bid-661443432.html",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "铜陵郊区人民医院合同：血透制水设备WJ-ROII-2500A单价27.6万元",
+   "summary": "合同同时含山外山SWS-6000A血透机19台（单价8.77万元）和SWS-6000血滤机1台，制水设备为1套WJ-ROII-2500A。",
+   "src": "建强金项",
+   "url": "https://www.coopaa.com/notice-47966782.html",
+   "added": "2026-12-29"
+  },
+  {
+   "date": "2026-12-27",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "西班牙科尔多瓦纪念透析水污染事故30周年，单日12406人肾脏筛查创纪录",
+   "summary": "30年前该市一透析单元水处理故障致38名患者患病；纪念日当天全市24小时内完成12406次肾脏检查，1086人被标记需随访。",
+   "src": "Plausible Post",
+   "url": "https://plausiblepost.com/news/cordoba-anniversary-screening-sets-record-with-12406-kidney-checks",
+   "added": "2026-12-29"
   }
  ]
 }
