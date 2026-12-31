@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
-  {
-   "date": "2026-10-31",
-   "cat": "研究进展",
-   "region": "日本",
-   "title": "横滨荣共济医院报告Kocuria心包炎后成功脱离血透病例",
-   "summary": "重症中暑致AKI需血透的患者并发大量心包积液，经心包穿刺引流和抗菌治疗后脱离透析，提示应重视静脉淤血评估。",
-   "src": "横滨市立大学",
-   "url": "http://www.yokohama-medicine.org/news/",
-   "added": "2026-11-01"
-  },
-  {
-   "date": "2026-10-31",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "台湾卫福部推医疗永续：居家腹膜透析减少往返，透析耗材回收将研议试办",
-   "summary": "卫福部称居家腹膜透析可把病人每月往返医院次数从13次降到1次；并与环境部建立交流平台，研议透析耗材等医疗用品的回收再利用及试办，需兼顾感染控制。",
-   "src": "三立新闻网",
-   "url": "https://www.setn.com/news/1931445",
-   "added": "2026-11-02"
-  },
-  {
-   "date": "2026-10-31",
-   "cat": "行业动态",
-   "region": "台湾",
-   "title": "台北荣总台东分院规划AI洗肾辅助系统：手机拍照识别透析机数据",
-   "summary": "该院计划让护理人员用手机拍下透析机屏幕，由系统识别数据并整理病程记录，经护理人员确认后使用，以减少抄写和重复输入。",
-   "src": "今日在地",
-   "url": "https://localtoday.tw/taitung/news/a_mvwbrctd_sdsqpviw",
-   "added": "2026-11-02"
-  },
   {
    "date": "2026-11-01",
    "cat": "研究进展",
@@ -5850,6 +5820,96 @@
    "src": "Docplexus",
    "url": "https://www.docplexus.com/posts/imported-peritoneal-dialysis-fluid-fails-sterility-and-description-tests-j-k-regulator-alerts-cdsco",
    "added": "2026-12-30"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "召回与安全警示",
+   "region": "日本",
+   "title": "日本临床工学技士会与血液净化技术学会发布「透析相关装置清洗剂处理提言书」，强调防误投入",
+   "summary": "提言书基于全国3371家机构调查：21.5%的机构曾发生清洗剂误投入导致氯气产生的事故，65%的药剂补充由一人单独完成。两学会强烈建议引入防止误投入的设备与双人确认等措施。",
+   "src": "note（临床工学技士笔记）",
+   "url": "https://note.com/ce_diary/n/neeceb2fb3c35",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "国家卫健委：全国6万人口以上县均已能提供血透，基层新增360家血透室",
+   "summary": "国家卫健委12月30日通报，今年在乡镇卫生院和社区卫生服务中心建成360家血透室，中央财政每家补助100万元；全国已有1100多个基层机构可做血透，年内服务超34万人次，13个血透空白县已补齐。",
+   "src": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757363.shtml",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "湖北省人民医院血透水处理系统中标208万元，启诚ME4-5000；威高日机装血透机48台等同标",
+   "summary": "水处理及集中供液包由国药器械武汉中标208.02万元，品牌启诚、型号ME4-5000。同项目单泵血透机为威高日机装DBB-EXA（48台，单价12.39万元），双泵为重庆山外山SWS-4000（32台，单价17.5万元）。",
+   "src": "中国政府采购网",
+   "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261230_27974488.htm",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "水处理设备",
+   "region": "中国大陆",
+   "title": "攀枝花市中心医院反渗透水处理系统二次招标，预算70万元",
+   "summary": "该项目首次招标后重新发布，预算70万元，合同签订后20天内到货并完成安装调试，2027年1月21日开标。",
+   "src": "中国政府采购网",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261230_27972793.htm",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "水处理设备",
+   "region": "全球",
+   "title": "西班牙阿斯图里亚斯：Carmen y Severo Ochoa医院血透超纯水系统招标，26.98万欧元",
+   "summary": "卫生部门将供货、安装、调试与验证血透超纯水制备及分配系统的采购权限下放给第二卫生区，工期6个月，公告刊于12月30日官方公报。",
+   "src": "FactBox（阿斯图里亚斯官方公报）",
+   "url": "https://factbox.net/s/sanidad-delega-en-el-rea-ii-la-contrataci-n-del-agua-de-hemodi-lisis_en",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "行业动态",
+   "region": "日本",
+   "title": "日本推进猪肾异种移植：2028年启动人体试验，患者有望摆脱透析",
+   "summary": "明治大学系企业计划2028年开展人体治验，合作医院为德洲会湘南镰仓总医院与北海道大学医院，2027年春将建成取肾专用设施；日本等待肾移植者达1.55万人，平均等待约15年。",
+   "src": "日本电视台NNN",
+   "url": "https://topics.smt.docomo.ne.jp/article/ntv_news24/nation/ntv_news24-2026122906555715",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "研究进展",
+   "region": "全球",
+   "title": "沙特多中心研究：血透VTE患者用阿哌沙班比华法林出血更少",
+   "summary": "480例维持性血透患者中，阿哌沙班组复合出血事件25.0%，华法林组45.5%，大出血2.4%对15.7%。属回顾性队列研究，仅显示关联。",
+   "src": "Medical News Stream",
+   "url": "https://medicalnewsstream.com/news/apixaban-linked-to-less-bleeding-than-warfarin-in-patients-with-vte-on-hemodialysis",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "行业动态",
+   "region": "全球",
+   "title": "科索沃普里兹伦医院收到25台新血透机，三家医院共更换55台",
+   "summary": "卫生部长称新设备替换已用约20年的旧机，此前米特罗维察和吉兰已装30台，旨在改善患者就近透析条件。",
+   "src": "CDS News / Albeu",
+   "url": "https://cdsnews.com/article/prizren-hospital-receives-25-hemodialysis-machines-668380",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "政策与招采",
+   "region": "中国大陆",
+   "title": "青岛市第八人民医院血透及透析滤过机二次招标中标132.8万元",
+   "summary": "该项目二次招标后于12月29日公示中标结果，总中标金额132.8万元。",
+   "src": "中国政府采购网",
+   "url": "http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261229_27967123.htm",
+   "added": "2026-12-31"
   }
  ]
 }
